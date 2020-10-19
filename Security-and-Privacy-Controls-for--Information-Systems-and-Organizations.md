@@ -9,18 +9,6 @@
 This publication is available free of charge from:
 [https://doi.org/10.6028/NIST.SP.800-53r5](https://doi.org/10.6028/NIST.SP.800-53r5)
 
-
-## NIST Special Publication 800-53
-
-## Revision 5
-
-# Security and Privacy Controls for Information Systems and Organizations
-
-**JOINT TASK FORCE**
-
-This publication is available free of charge from:
-[https://doi.org/10.6028/NIST.SP.800-53r5](https://doi.org/10.6028/NIST.SP.800-53r5)
-
 **September 2020**
 
 
