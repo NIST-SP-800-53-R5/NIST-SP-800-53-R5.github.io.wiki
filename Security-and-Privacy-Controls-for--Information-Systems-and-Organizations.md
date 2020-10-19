@@ -17,7 +17,7 @@ This publication is available free of charge from:
 # Security and Privacy Controls for Information Systems and Organizations
 
 **JOINT TASK FORCE**
-```
+
 This publication is available free of charge from:
 [https://doi.org/10.6028/NIST.SP.800-53r5](https://doi.org/10.6028/NIST.SP.800-53r5)
 
@@ -30,7 +30,7 @@ Wilbur L. Ross, Jr., Secretary
 National Institute of Standards and Technology
 
 _Walter Copan, NIST Director and Under Secretary of Commerce for Standards and Technology_
-```
+
 
 ```
 _________________________________________________________________________________________________
