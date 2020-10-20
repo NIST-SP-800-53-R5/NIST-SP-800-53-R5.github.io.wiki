@@ -15,13 +15,13 @@ The selection, design, and implementation of security and privacy controls<sup>(
 
 ***
 
-<sup>(1)</sup> An _information system_ is a discrete set of information resources organized for the collection, processing, maintenance, use, sharing, dissemination, or disposition of information [OMB A-130].
-<sup>(2)</sup> The term _organization_ describes an entity of any size, complexity, or positioning within an organizational structure (e.g., a federal agency or, as appropriate, any of its operational elements).
-<sup>(3)</sup> The two terms _information security_ and _security_ are used synonymously in this publication.
-<sup>(4)</sup> [OMB A-130] defines _security_ and _privacy controls_.
-<sup>(5)</sup> Controls provide safeguards and countermeasures in systems security and privacy engineering processes to reduce risk during the system development life cycle.
-<sup>(6)</sup> Organizational operations include mission, functions, image, and reputation.
-<sup>(7)</sup> Security and privacy control effectiveness addresses the extent to which the controls are implemented correctly, operating as intended, and producing the desired outcome with respect to meeting the designated security and privacy requirements.
+<sup>(1)</sup> An _information system_ is a discrete set of information resources organized for the collection, processing, maintenance, use, sharing, dissemination, or disposition of information [OMB A-130].<br>
+<sup>(2)</sup> The term _organization_ describes an entity of any size, complexity, or positioning within an organizational structure (e.g., a federal agency or, as appropriate, any of its operational elements).<br>
+<sup>(3)</sup> The two terms _information security_ and _security_ are used synonymously in this publication.<br>
+<sup>(4)</sup> [OMB A-130] defines _security_ and _privacy controls_.<br>
+<sup>(5)</sup> Controls provide safeguards and countermeasures in systems security and privacy engineering processes to reduce risk during the system development life cycle.<br>
+<sup>(6)</sup> Organizational operations include mission, functions, image, and reputation.<br>
+<sup>(7)</sup> Security and privacy control effectiveness addresses the extent to which the controls are implemented correctly, operating as intended, and producing the desired outcome with respect to meeting the designated security and privacy requirements.<br>
 
 The answers to these questions are not given in isolation but rather in the context of a risk
 management process for the organization that identifies, assesses, responds to, and monitors
