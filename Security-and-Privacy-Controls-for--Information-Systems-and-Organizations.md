@@ -232,7 +232,7 @@ No representation is made or implied by ITL that licenses are not required to av
 ***
 
 **`USE OF EXAMPLES IN THIS PUBLICATION`**<br>
-Throughout this publication, examples are used to illustrate, clarify, or explain certain items in chapter sections, controls, and control enhancements. These examples are illustrative in nature and are not intended to limit or constrain the application of controls or control enhancements by organizations.
+`Throughout this publication, examples are used to illustrate, clarify, or explain certain items in chapter sections, controls, and control enhancements. These examples are illustrative in nature and are not intended to limit or constrain the application of controls or control enhancements by organizations.`
 
 ***
 
