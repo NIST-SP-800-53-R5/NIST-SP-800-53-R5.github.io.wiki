@@ -63,3 +63,350 @@ This publication provides a catalog of security and privacy controls for informa
 
 Assurance; availability; computer security; confidentiality; control; cybersecurity; FISMA; information security; information system; integrity; personally identifiable information; Privacy Act; privacy controls; privacy functions; privacy requirements; Risk Management Framework; security controls; security functions; security requirements; system; system security.
 
+***
+
+### Acknowledgements
+
+This publication was developed by the Joint Task Force Interagency Working Group. The group includes representatives from the civil, defense, and intelligence communities. The National Institute of Standards and Technology wishes to acknowledge and thank the senior leaders from the Department of Commerce, Department of Defense, the Office of the Director of National Intelligence, the Committee on National Security Systems, and the members of the interagency working group whose dedicated efforts contributed significantly to this publication.
+
+**Department of Defense**
+Dana Deasy La’Naia Jones
+_Chief Information Officer_
+
+John Sherman
+Principal Deputy CIO
+
+Mark Hakun
+Deputy CIO for Cybersecurity and DoD SISO
+
+Kevin Dulany
+Director, Cybersecurity Policy and Partnerships
+
+**Office of the Director of National Intelligence**
+La’Naia Jones
+Acting Chief Information Officer
+
+Cynthia Mendoza
+Acting Deputy Chief Information Officer
+
+Ben Phelps
+Acting Director, Cybersecurity Group and IC CISO
+
+Vacant
+Director, Security Coordination Center
+
+**National Institute of Standards and Technology**
+Charles H. Romine
+Director, Information Technology Laboratory
+
+Kevin Stine
+Acting Cybersecurity Advisor, ITL
+
+Matthew Scholl
+Chief, Computer Security Division
+
+Kevin Stine
+Chief, Applied Cybersecurity Division
+
+Ron Ross
+FISMA Implementation Project Leader
+
+**Committee on National Security Systems**
+Mark G. Hakun
+Chair
+
+Susan Dorr
+Co-Chair
+
+Kevin Dulany
+Tri-Chair—Defense Community
+
+Chris Johnson
+Tri-Chair—Intelligence Community
+
+Vicki Michetti
+Tri-Chair—Civil Agencies
+
+
+**Joint Task Force Working Group**
+Victoria Pillitteri McKay Tolboe Dorian Pappas Kelley Dempsey
+NIST, JTF Leader DoD Intelligence Community NIST
+Ehijele Olumese Lydia Humphries Daniel Faigin Naomi Lefkovitz
+The MITRE Corporation Booz Allen Hamilton Aerospace Corporation NIST
+Esten Porter Julie Nethery Snyder Christina Sames Christian Enloe
+The MITRE Corporation The MITRE Corporation The MITRE Corporation NIST
+David Black Rich Graubart Peter Duspiva Kaitlin Boeckl
+The MITRE Corporation The MITRE Corporation Intelligence Community NIST
+Eduardo Takamura Ned Goren Andrew Regenscheid Jon Boyens
+NIST NIST NIST NIST
+```
+
+```
+_________________________________________________________________________________________________
+```
+```
+iv
+```
+This publication is available free of charge from:
+
+https://doi.org/10.6028/NIST.SP.
+
+- 53r
+
+```
+In addition to the above acknowledgments, a special note of thanks goes to Jeff Brewer, Jim
+Foti, and the NIST web team for their outstanding administrative support. The authors also wish
+to recognize Kristen Baldwin, Carol Bales, John Bazile, Jennifer Besceglie, Sean Brooks, Ruth
+Cannatti, Kathleen Coupe, Keesha Crosby, Charles Cutshall, Ja’Nelle DeVore, Jennifer Fabius, Jim
+Fenton, Hildy Ferraiolo, Ryan Galluzzo, Robin Gandhi, Mike Garcia, Paul Grassi, Marc Groman,
+Matthew Halstead, Kevin Herms, Scott Hill, Ralph Jones, Martin Kihiko, Raquel Leone, Jason
+Marsico, Kirsten Moncada, Ellen Nadeau, Elaine Newton, Michael Nieles, Michael Nussdorfer,
+Taylor Roberts, Jasmeet Seehra, Joe Stuntz, Jeff Williams, the professional staff from the NIST
+Computer Security Division and Applied Cybersecurity Division, and the representatives from
+the Federal CIO Council, Federal CISO Council, Federal Privacy Council, Control Baseline
+Interagency Working Group, Security and Privacy Collaboration Working Group, and Federal
+Privacy Council Risk Management Subcommittee for their ongoing contributions in helping to
+improve the content of the publication. Finally, the authors gratefully acknowledge the
+contributions from individuals and organizations in the public and private sectors, both
+nationally and internationally, whose insightful and constructive comments improved the
+overall quality, thoroughness, and usefulness of this publication.
+```
+```
+HISTORICAL CONTRIBUTIONS TO NIST SPECIAL PUBLICATION 800-
+```
+```
+The authors wanted to acknowledge the many individuals who contributed to previous versions
+of Special Publication 800-53 since its inception in 2005. They include Marshall Abrams, Dennis
+Bailey, Lee Badger, Curt Barker, Matthew Barrett, Nadya Bartol, Frank Belz, Paul Bicknell, Deb
+Bodeau, Paul Brusil, Brett Burley, Bill Burr, Dawn Cappelli, Roger Caslow, Corinne Castanza, Mike
+Cooper, Matt Coose, Dominic Cussatt, George Dinolt, Randy Easter, Kurt Eleam, Denise Farrar,
+Dave Ferraiolo, Cita Furlani, Harriett Goldman, Peter Gouldmann, Tim Grance, Jennifer Guild,
+Gary Guissanie, Sarbari Gupta, Priscilla Guthrie, Richard Hale, Peggy Himes, Bennett Hodge,
+William Hunteman, Cynthia Irvine, Arnold Johnson, Roger Johnson, Donald Jones, Lisa Kaiser,
+Stuart Katzke, Sharon Keller, Tom Kellermann, Cass Kelly, Eustace King, Daniel Klemm, Steve
+LaFountain, Annabelle Lee, Robert Lentz, Steven Lipner, William MacGregor, Thomas Macklin,
+Thomas Madden, Robert Martin, Erika McCallister, Tim McChesney, Michael McEvilley, Rosalie
+McQuaid, Peter Mell, John Mildner, Pam Miller, Sandra Miravalle, Joji Montelibano, Douglas
+Montgomery, George Moore, Rama Moorthy, Mark Morrison, Harvey Newstrom, Sherrill Nicely,
+Robert Niemeyer, LouAnna Notargiacomo, Pat O’Reilly, Tim Polk, Karen Quigg, Steve Quinn,
+Mark Riddle, Ed Roback, Cheryl Roby, George Rogers, Scott Rose, Mike Rubin, Karen Scarfone,
+Roger Schell, Jackie Snouffer, Ray Snouffer, Murugiah Souppaya, Gary Stoneburner, Keith
+Stouffer, Marianne Swanson, Pat Toth, Glenda Turner, Patrick Viscuso, Joe Weiss, Richard
+Wilsher, Mark Wilson, John Woodward, and Carol Woody.
+```
+
+```
+_________________________________________________________________________________________________
+```
+```
+v
+```
+This publication is available free of charge from:
+
+https://doi.org/10.6028/NIST.SP.
+
+- 53r
+
+**Patent Disclosure Notice**
+
+```
+NOTICE: The Information Technology Laboratory (ITL) has requested that holders of patent
+claims whose use may be required for compliance with the guidance or requirements of this
+publication disclose such patent claims to ITL. However, holders of patents are not obligated to
+respond to ITL calls for patents and ITL has not undertaken a patent search in order to identify
+which, if any, patents may apply to this publication.
+```
+```
+As of the date of publication and following call(s) for the identification of patent claims whose
+use may be required for compliance with the guidance or requirements of this publication, no
+such patent claims have been identified to ITL.
+```
+```
+No representation is made or implied by ITL that licenses are not required to avoid patent
+infringement in the use of this publication.
+```
+
+```
+_________________________________________________________________________________________________
+```
+```
+vi
+```
+This publication is available free of charge from:
+
+https://doi.org/10.6028/NIST.SP.
+
+- 53r
+
+```
+RISK MANAGEMENT
+Organizations must exercise due diligence in managing information security and privacy risk. This
+is accomplished, in part, by establishing a comprehensive risk management program that uses
+the flexibility inherent in NIST publications to categorize systems, select and implement security
+and privacy controls that meet mission and business needs, assess the effectiveness of the
+controls, authorize the systems for operation, and continuously monitor the systems. Exercising
+due diligence and implementing robust and comprehensive information security and privacy risk
+management programs can facilitate compliance with applicable laws, regulations, executive
+orders, and governmentwide policies. Risk management frameworks and risk management
+processes are essential in developing, implementing, and maintaining the protection measures
+necessary to address stakeholder needs and the current threats to organizational operations
+and assets, individuals, other organizations, and the Nation. Employing effective risk-based
+processes, procedures, methods, and technologies ensures that information systems and
+organizations have the necessary trustworthiness and resiliency to support essential mission and
+business functions, the U.S. critical infrastructure, and continuity of government.
+```
+
+```
+_________________________________________________________________________________________________
+```
+```
+vii
+```
+This publication is available free of charge from:
+
+https://doi.org/10.6028/NIST.SP.
+
+- 53r
+
+```
+COMMON SECURITY AND PRIVACY FOUNDATIONS
+In working with the Office of Management and Budget to develop standards and guidelines
+required by FISMA, NIST consults with federal agencies, state, local, and tribal governments, and
+private sector organizations to improve information security and privacy, avoid unnecessary and
+costly duplication of effort, and help ensure that its publications are complementary with the
+standards and guidelines used for the protection of national security systems. In addition to a
+comprehensive and transparent public review and comment process, NIST is engaged in a
+collaborative partnership with the Office of Management and Budget, Office of the Director of
+National Intelligence, Department of Defense, Committee on National Security Systems, Federal
+CIO Council, and Federal Privacy Council to establish a Risk Management Framework (RMF) for
+information security and privacy for the Federal Government. This common foundation provides
+the Federal Government and their contractors with cost-effective, flexible, and consistent ways
+to manage security and privacy risks to organizational operations and assets, individuals, other
+organizations, and the Nation. The framework provides a basis for the reciprocal acceptance of
+security and privacy control assessment evidence and authorization decisions and facilitates
+information sharing and collaboration. NIST continues to work with public and private sector
+entities to establish mappings and relationships between the standards and guidelines
+developed by NIST and those developed by other organizations. NIST anticipates using these
+mappings and the gaps they identify to improve the control catalog.
+```
+
+```
+_________________________________________________________________________________________________
+```
+```
+viii
+```
+This publication is available free of charge from:
+
+https://doi.org/10.6028/NIST.SP.
+
+- 53r
+
+```
+DEVELOPMENT OF INFORMATION SYSTEMS, COMPONENTS, AND SERVICES
+With a renewed emphasis on the use of trustworthy, secure information systems and supply
+chain security, it is essential that organizations express their security and privacy requirements
+with clarity and specificity in order to obtain the systems, components, and services necessary
+for mission and business success. Accordingly, this publication provides controls in the System
+and Services Acquisition (SA) and Supply Chain Risk Management (SR) families that are directed
+at developers. The scope of the controls in those families includes information system, system
+component, and system service development and the associated developers whether the
+development is conducted internally by organizations or externally through the contracting and
+acquisition processes. The affected controls in the control catalog include SA-8, SA- 10 , SA- 11 ,
+SA- 15 , SA-16, SA-17, SA- 20 , SA-21, SR-3, SR-4, SR-5, SR-6, SR-7, SR-8, SR-9, and SR- 11.
+```
+
+```
+_________________________________________________________________________________________________
+```
+```
+ix
+```
+This publication is available free of charge from:
+
+https://doi.org/10.6028/NIST.SP.
+
+- 53r
+
+```
+INFORMATION SYSTEMS — A BROAD-BASED PERSPECTIVE
+As we push computers to “the edge,” building an increasingly complex world of interconnected
+systems and devices, security and privacy continue to dominate the national dialogue. There is
+an urgent need to further strengthen the underlying systems, products, and services that we
+depend on in every sector of the critical infrastructure to ensure that those systems, products,
+and services are sufficiently trustworthy and provide the necessary resilience to support the
+economic and national security interests of the United States. NIST Special Publication 800-53,
+Revision 5, responds to this need by embarking on a proactive and systemic approach to develop
+and make available to a broad base of public and private sector organizations a comprehensive
+set of security and privacy safeguarding measures for all types of computing platforms, including
+general purpose computing systems, cyber-physical systems, cloud systems, mobile systems,
+industrial control systems, and Internet of Things (IoT) devices. Safeguarding measures include
+both security and privacy controls to protect the critical and essential operations and assets of
+organizations and the privacy of individuals. The objective is to make the systems we depend on
+more penetration resistant to attacks, limit the damage from those attacks when they occur,
+and make the systems resilient, survivable, and protective of individuals’ privacy.
+```
+
+```
+_________________________________________________________________________________________________
+```
+```
+x
+```
+This publication is available free of charge from:
+
+https://doi.org/10.6028/NIST.SP.
+
+- 53r
+
+```
+CONTROL BASELINES
+The control baselines that have previously been included in NIST Special Publication 800-53 have
+been relocated to NIST Special Publication 800-53B. Special Publication 800-53B contains control
+baselines for federal information systems and organizations. It provides guidance for tailoring
+control baselines and for developing overlays to support the security and privacy requirements
+of stakeholders and their organizations. CNSS Instruction 1253 provides control baselines and
+guidance for security categorization and security control selection for national security systems.
+```
+
+```
+_________________________________________________________________________________________________
+```
+```
+xi
+```
+This publication is available free of charge from:
+
+https://doi.org/10.6028/NIST.SP.
+
+- 53r
+
+```
+USE OF EXAMPLES IN THIS PUBLICATION
+Throughout this publication, examples are used to illustrate, clarify, or explain certain items in
+chapter sections, controls, and control enhancements. These examples are illustrative in nature
+and are not intended to limit or constrain the application of controls or control enhancements
+by organizations.
+```
+
+```
+_________________________________________________________________________________________________
+```
+```
+xii
+```
+This publication is available free of charge from:
+
+https://doi.org/10.6028/NIST.SP.
+
+- 53r
+
+```
+FEDERAL RECORDS MANAGEMENT COLLABORATION
+Federal records management processes have a nexus with certain information security and
+privacy requirements and controls. For example, records officers may be managing records
+retention, including when records will be deleted. Collaborating with records officers on the
+selection and implementation of security and privacy controls related to records management
+can support consistency and efficiency and ultimately strengthen the organization’s security and
+privacy posture.
+```
