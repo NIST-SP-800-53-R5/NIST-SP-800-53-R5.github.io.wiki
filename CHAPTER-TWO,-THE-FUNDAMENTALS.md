@@ -159,7 +159,7 @@ Security and privacy controls described in this publication have a well-defined 
 <span style="color:#000000">Assessment, Authorization, and Monitoring</span>
     </td>
     <td style="background-color:#bad1e0">
-<span style="color:#000000">PS/span>
+<span style="color:#000000">PS</span>
     </td>
     <td colspan="2" style="background-color:#bad1e0">
 <span style="color:#000000">Personnel Security</span>
@@ -173,7 +173,7 @@ Security and privacy controls described in this publication have a well-defined 
 <span style="color:#000000">Configuration Management</span>
     </td>
     <td style="background-color:#bad1e0">
-<span style="color:#000000">PT/span>
+<span style="color:#000000">PT</span>
     </td>
     <td colspan="2" style="background-color:#bad1e0">
 <span style="color:#000000">PII Processing and Transparency</span>
@@ -187,7 +187,7 @@ Security and privacy controls described in this publication have a well-defined 
 <span style="color:#000000">Contingency Planning</span>
     </td>
     <td style="background-color:#bad1e0">
-<span style="color:#000000">RA/span>
+<span style="color:#000000">RA</span>
     </td>
     <td colspan="2" style="background-color:#bad1e0">
 <span style="color:#000000">Risk Assessment</span>
@@ -201,7 +201,7 @@ Security and privacy controls described in this publication have a well-defined 
 <span style="color:#000000">Identification and Authentication</span>
     </td>
     <td style="background-color:#bad1e0">
-<span style="color:#000000">SA/span>
+<span style="color:#000000">SA</span>
     </td>
     <td colspan="2" style="background-color:#bad1e0">
 <span style="color:#000000">System and Services Acquisition</span>
@@ -215,7 +215,7 @@ Security and privacy controls described in this publication have a well-defined 
 <span style="color:#000000">Incident Response</span>
     </td>
     <td style="background-color:#bad1e0">
-<span style="color:#000000">SC/span>
+<span style="color:#000000">SC</span>
     </td>
     <td colspan="2" style="background-color:#bad1e0">
 <span style="color:#000000">System and Communications Protection</span>
@@ -229,7 +229,7 @@ Security and privacy controls described in this publication have a well-defined 
 <span style="color:#000000">Maintenance</span>
     </td>
     <td style="background-color:#bad1e0">
-<span style="color:#000000">SI/span>
+<span style="color:#000000">SI</span>
     </td>
     <td colspan="2" style="background-color:#bad1e0">
 <span style="color:#000000">System and Information Integrity</span>
@@ -239,7 +239,7 @@ Security and privacy controls described in this publication have a well-defined 
 <span style="color:#000000">MP</span>
     </td>
     <td colspan="2" style="background-color:#bad1e0">
-<span style="color:#000000">Media Protection/span>
+<span style="color:#000000">Media Protection</span>
     </td>
     <td style="background-color:#bad1e0">
 <span style="color:#000000">SR/span>
