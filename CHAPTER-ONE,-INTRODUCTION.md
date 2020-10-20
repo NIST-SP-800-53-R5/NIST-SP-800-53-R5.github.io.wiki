@@ -3,59 +3,26 @@
 ## INTRODUCTION
 THE NEED TO PROTECT INFORMATION, SYSTEMS, ORGANIZATIONS, AND INDIVIDUALS
 
-Modern information systems<sup>(1)></sup> can include a variety of computing platforms (e.g., industrial control systems, general purpose computing systems, cyber-physical systems, super computers, weapons systems, communications systems, environmental control systems, medical devices, embedded devices, sensors, and mobile devices such as smart phones and tablets). These platforms all share a common foundation—computers with complex hardware, software and firmware providing a capability that supports the essential mission and business functions of organizations. (2)
-```
-```
-Security controls are the safeguards or countermeasures employed within a system or an
-organization to protect the confidentiality, integrity, and availability of the system and its
-information and to manage information security^3 risk. Privacy controls are the administrative,
-technical, and physical safeguards employed within a system or an organization to manage
-privacy risks and to ensure compliance with applicable privacy requirements.^4 Security and
-privacy controls are selected and implemented to satisfy security and privacy requirements
-levied on a system or organization. Security and privacy requirements are derived from
-applicable laws, executive orders, directives, regulations, policies, standards, and mission needs
-to ensure the confidentiality, integrity, and availability of information processed, stored, or
-transmitted and to manage risks to individual privacy.
-```
-```
-The selection, design, and implementation of security and privacy controls^5 are important tasks
-that have significant implications for the operations^6 and assets of organizations as well as the
-welfare of individuals and the Nation. Organizations should answer several key questions when
-addressing information security and privacy controls:
-```
-- What security and privacy controls are needed to satisfy security and privacy requirements
-    and to adequately manage mission/business risks or risks to individuals?
+Modern information systems<sup>(1)</sup> can include a variety of computing platforms (e.g., industrial control systems, general purpose computing systems, cyber-physical systems, super computers, weapons systems, communications systems, environmental control systems, medical devices, embedded devices, sensors, and mobile devices such as smart phones and tablets). These platforms all share a common foundation—computers with complex hardware, software and firmware providing a capability that supports the essential mission and business functions of organizations. <sup>(2)</sup>
+
+Security controls are the safeguards or countermeasures employed within a system or an organization to protect the confidentiality, integrity, and availability of the system and its information and to manage information security<sup>(3)</sup> risk. Privacy controls are the administrative, technical, and physical safeguards employed within a system or an organization to manage privacy risks and to ensure compliance with applicable privacy requirements.<sup>(4)</sup> Security and privacy controls are selected and implemented to satisfy security and privacy requirements levied on a system or organization. Security and privacy requirements are derived from applicable laws, executive orders, directives, regulations, policies, standards, and mission needs to ensure the confidentiality, integrity, and availability of information processed, stored, or transmitted and to manage risks to individual privacy.
+
+The selection, design, and implementation of security and privacy controls<sup>(5)</sup> are important tasks that have significant implications for the operations<sup>(6)</sup> and assets of organizations as well as the welfare of individuals and the Nation. Organizations should answer several key questions when addressing information security and privacy controls:
+
+- What security and privacy controls are needed to satisfy security and privacy requirements and to adequately manage mission/business risks or risks to individuals?
 - Have the selected controls been implemented or is there a plan in place to do so?
-- What is the required level of assurance (i.e., grounds for confidence) that the selected
-    controls, as designed and implemented, are effective?^7
+- What is the required level of assurance (i.e., grounds for confidence) that the selected controls, as designed and implemented, are effective?<sup>(7)</sup>
 
-(^1) An _information system_ is a discrete set of information resources organized for the collection, processing,
-maintenance, use, sharing, dissemination, or disposition of information [OMB A-130].
-(^2) The term _organization_ describes an entity of any size, complexity, or positioning within an organizational structure
-(e.g., a federal agency or, as appropriate, any of its operational elements).
-(^3) The two terms _information security_ and _security_ are used synonymously in this publication.
-(^4) [OMB A-130] defines _security_ and _privacy controls_.
-(^5) Controls provide safeguards and countermeasures in systems security and privacy engineering processes to reduce
-risk during the system development life cycle.
-(^6) Organizational operations include mission, functions, image, and reputation.
-(^7) Security and privacy control effectiveness addresses the extent to which the controls are implemented correctly,
-operating as intended, and producing the desired outcome with respect to meeting the designated security and
-privacy requirements.
+***
 
+<sup>(1)</sup> An _information system_ is a discrete set of information resources organized for the collection, processing, maintenance, use, sharing, dissemination, or disposition of information [OMB A-130].
+<sup>(2)</sup> The term _organization_ describes an entity of any size, complexity, or positioning within an organizational structure (e.g., a federal agency or, as appropriate, any of its operational elements).
+<sup>(3)</sup> The two terms _information security_ and _security_ are used synonymously in this publication.
+<sup>(4)</sup> [OMB A-130] defines _security_ and _privacy controls_.
+<sup>(5)</sup> Controls provide safeguards and countermeasures in systems security and privacy engineering processes to reduce risk during the system development life cycle.
+<sup>(6)</sup> Organizational operations include mission, functions, image, and reputation.
+<sup>(7)</sup> Security and privacy control effectiveness addresses the extent to which the controls are implemented correctly, operating as intended, and producing the desired outcome with respect to meeting the designated security and privacy requirements.
 
-```
-_________________________________________________________________________________________________
-```
-```
-CHAPTER ONE PAGE 2
-```
-This publication is available free of charge from:
-
-https://doi.org/10.6028/NIST.SP.800
-
-- 53r5
-
-```
 The answers to these questions are not given in isolation but rather in the context of a risk
 management process for the organization that identifies, assesses, responds to, and monitors
 security and privacy risks arising from its information and systems on an ongoing basis.^8 The
