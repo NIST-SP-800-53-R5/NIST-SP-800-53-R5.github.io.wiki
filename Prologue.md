@@ -6,7 +6,7 @@ _“...For operational plans development, the combination of threats, vulnerabil
 
 “...Leaders at all levels are accountable for ensuring readiness and security to the same degree as in any other domain..."
 
-**THE NATIONAL STRATEGY FOR CYBERSPACE OPERATIONS**
+**THE NATIONAL STRATEGY FOR CYBERSPACE OPERATIONS**<br>
 OFFICE OF THE CHAIRMAN, JOINT CHIEFS OF STAFF, U.S. DEPARTMENT OF DEFENSE
 
 ***
@@ -17,5 +17,5 @@ The promise of these new applications often stems from their ability to create, 
 
 “...When systems process personal information, whether by collecting, analyzing, generating, disclosing, retaining, or otherwise using the information, they can impact privacy of individuals. System designers need to account for individuals as stakeholders in the overall development of the solution....Designing for privacy must connect individuals’ privacy desires with system requirements and controls in a way that effectively bridges the aspirations with development....”
 
-**THE NATIONAL PRIVACY RESEARCH STRATEGY**
+**THE NATIONAL PRIVACY RESEARCH STRATEGY**<br>
 NATIONAL SCIENCE AND TECHNOLOGY COUNCIL, NETWORKING AND INFORMATION TECHNOLOGY RESEARCH AND DEVELOPMENT PROGRAM
