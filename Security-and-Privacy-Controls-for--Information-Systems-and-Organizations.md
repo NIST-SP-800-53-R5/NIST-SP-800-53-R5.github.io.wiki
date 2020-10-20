@@ -208,160 +208,33 @@ No representation is made or implied by ITL that licenses are not required to av
 
 ***
 
-**`RISK MANAGEMENT`**
+**`RISK MANAGEMENT`**<br>
 `Organizations must exercise due diligence in managing information security and privacy risk. This is accomplished, in part, by establishing a comprehensive risk management program that uses the flexibility inherent in NIST publications to categorize systems, select and implement security and privacy controls that meet mission and business needs, assess the effectiveness of the controls, authorize the systems for operation, and continuously monitor the systems. Exercising due diligence and implementing robust and comprehensive information security and privacy risk management programs can facilitate compliance with applicable laws, regulations, executive orders, and governmentwide policies. Risk management frameworks and risk management processes are essential in developing, implementing, and maintaining the protection measures necessary to address stakeholder needs and the current threats to organizational operations and assets, individuals, other organizations, and the Nation. Employing effective risk-based processes, procedures, methods, and technologies ensures that information systems and organizations have the necessary trustworthiness and resiliency to support essential mission and business functions, the U.S. critical infrastructure, and continuity of government.`
 
-```
-_________________________________________________________________________________________________
-```
-```
-vii
-```
-This publication is available free of charge from:
+***
 
-https://doi.org/10.6028/NIST.SP.
+**`COMMON SECURITY AND PRIVACY FOUNDATIONS`**<br>
+`In working with the Office of Management and Budget to develop standards and guidelines required by FISMA, NIST consults with federal agencies, state, local, and tribal governments, and private sector organizations to improve information security and privacy, avoid unnecessary and costly duplication of effort, and help ensure that its publications are complementary with the standards and guidelines used for the protection of national security systems. In addition to a comprehensive and transparent public review and comment process, NIST is engaged in a collaborative partnership with the Office of Management and Budget, Office of the Director of National Intelligence, Department of Defense, Committee on National Security Systems, Federal CIO Council, and Federal Privacy Council to establish a Risk Management Framework (RMF) for information security and privacy for the Federal Government. This common foundation provides the Federal Government and their contractors with cost-effective, flexible, and consistent ways to manage security and privacy risks to organizational operations and assets, individuals, other organizations, and the Nation. The framework provides a basis for the reciprocal acceptance of security and privacy control assessment evidence and authorization decisions and facilitates information sharing and collaboration. NIST continues to work with public and private sector entities to establish mappings and relationships between the standards and guidelines developed by NIST and those developed by other organizations. NIST anticipates using these mappings and the gaps they identify to improve the control catalog.`
 
-- 53r
+***
 
-```
-COMMON SECURITY AND PRIVACY FOUNDATIONS
-In working with the Office of Management and Budget to develop standards and guidelines
-required by FISMA, NIST consults with federal agencies, state, local, and tribal governments, and
-private sector organizations to improve information security and privacy, avoid unnecessary and
-costly duplication of effort, and help ensure that its publications are complementary with the
-standards and guidelines used for the protection of national security systems. In addition to a
-comprehensive and transparent public review and comment process, NIST is engaged in a
-collaborative partnership with the Office of Management and Budget, Office of the Director of
-National Intelligence, Department of Defense, Committee on National Security Systems, Federal
-CIO Council, and Federal Privacy Council to establish a Risk Management Framework (RMF) for
-information security and privacy for the Federal Government. This common foundation provides
-the Federal Government and their contractors with cost-effective, flexible, and consistent ways
-to manage security and privacy risks to organizational operations and assets, individuals, other
-organizations, and the Nation. The framework provides a basis for the reciprocal acceptance of
-security and privacy control assessment evidence and authorization decisions and facilitates
-information sharing and collaboration. NIST continues to work with public and private sector
-entities to establish mappings and relationships between the standards and guidelines
-developed by NIST and those developed by other organizations. NIST anticipates using these
-mappings and the gaps they identify to improve the control catalog.
-```
+**`DEVELOPMENT OF INFORMATION SYSTEMS, COMPONENTS, AND SERVICES`**<br>
+`With a renewed emphasis on the use of trustworthy, secure information systems and supply chain security, it is essential that organizations express their security and privacy requirements with clarity and specificity in order to obtain the systems, components, and services necessary for mission and business success. Accordingly, this publication provides controls in the System and Services Acquisition (SA) and Supply Chain Risk Management (SR) families that are directed at developers. The scope of the controls in those families includes information system, system component, and system service development and the associated developers whether the development is conducted internally by organizations or externally through the contracting and acquisition processes. The affected controls in the control catalog include SA-8, SA-10, SA-11, SA-15, SA-16, SA-17, SA-20, SA-21, SR-3, SR-4, SR-5, SR-6, SR-7, SR-8, SR-9, and SR-11.`
 
-```
-_________________________________________________________________________________________________
-```
-```
-viii
-```
-This publication is available free of charge from:
+***
 
-https://doi.org/10.6028/NIST.SP.
+**`INFORMATION SYSTEMS — A BROAD-BASED PERSPECTIVE`**<br>
+`As we push computers to “the edge,” building an increasingly complex world of interconnected systems and devices, security and privacy continue to dominate the national dialogue. There is an urgent need to further strengthen the underlying systems, products, and services that we depend on in every sector of the critical infrastructure to ensure that those systems, products, and services are sufficiently trustworthy and provide the necessary resilience to support the economic and national security interests of the United States. NIST Special Publication 800-53, Revision 5, responds to this need by embarking on a proactive and systemic approach to develop and make available to a broad base of public and private sector organizations a comprehensive set of security and privacy safeguarding measures for all types of computing platforms, including general purpose computing systems, cyber-physical systems, cloud systems, mobile systems, industrial control systems, and Internet of Things (IoT) devices. Safeguarding measures include both security and privacy controls to protect the critical and essential operations and assets of organizations and the privacy of individuals. The objective is to make the systems we depend on more penetration resistant to attacks, limit the damage from those attacks when they occur, and make the systems resilient, survivable, and protective of individuals’ privacy.`
 
-- 53r
+**`CONTROL BASELINES`**<br>
+`The control baselines that have previously been included in NIST Special Publication 800-53 have been relocated to NIST Special Publication 800-53B. Special Publication 800-53B contains control baselines for federal information systems and organizations. It provides guidance for tailoring control baselines and for developing overlays to support the security and privacy requirements of stakeholders and their organizations. CNSS Instruction 1253 provides control baselines and guidance for security categorization and security control selection for national security systems.`
 
-```
-DEVELOPMENT OF INFORMATION SYSTEMS, COMPONENTS, AND SERVICES
-With a renewed emphasis on the use of trustworthy, secure information systems and supply
-chain security, it is essential that organizations express their security and privacy requirements
-with clarity and specificity in order to obtain the systems, components, and services necessary
-for mission and business success. Accordingly, this publication provides controls in the System
-and Services Acquisition (SA) and Supply Chain Risk Management (SR) families that are directed
-at developers. The scope of the controls in those families includes information system, system
-component, and system service development and the associated developers whether the
-development is conducted internally by organizations or externally through the contracting and
-acquisition processes. The affected controls in the control catalog include SA-8, SA- 10 , SA- 11 ,
-SA- 15 , SA-16, SA-17, SA- 20 , SA-21, SR-3, SR-4, SR-5, SR-6, SR-7, SR-8, SR-9, and SR- 11.
-```
+***
 
-```
-_________________________________________________________________________________________________
-```
-```
-ix
-```
-This publication is available free of charge from:
+**`USE OF EXAMPLES IN THIS PUBLICATION`**<br>
+Throughout this publication, examples are used to illustrate, clarify, or explain certain items in chapter sections, controls, and control enhancements. These examples are illustrative in nature and are not intended to limit or constrain the application of controls or control enhancements by organizations.
 
-https://doi.org/10.6028/NIST.SP.
+***
 
-- 53r
-
-```
-INFORMATION SYSTEMS — A BROAD-BASED PERSPECTIVE
-As we push computers to “the edge,” building an increasingly complex world of interconnected
-systems and devices, security and privacy continue to dominate the national dialogue. There is
-an urgent need to further strengthen the underlying systems, products, and services that we
-depend on in every sector of the critical infrastructure to ensure that those systems, products,
-and services are sufficiently trustworthy and provide the necessary resilience to support the
-economic and national security interests of the United States. NIST Special Publication 800-53,
-Revision 5, responds to this need by embarking on a proactive and systemic approach to develop
-and make available to a broad base of public and private sector organizations a comprehensive
-set of security and privacy safeguarding measures for all types of computing platforms, including
-general purpose computing systems, cyber-physical systems, cloud systems, mobile systems,
-industrial control systems, and Internet of Things (IoT) devices. Safeguarding measures include
-both security and privacy controls to protect the critical and essential operations and assets of
-organizations and the privacy of individuals. The objective is to make the systems we depend on
-more penetration resistant to attacks, limit the damage from those attacks when they occur,
-and make the systems resilient, survivable, and protective of individuals’ privacy.
-```
-
-```
-_________________________________________________________________________________________________
-```
-```
-x
-```
-This publication is available free of charge from:
-
-https://doi.org/10.6028/NIST.SP.
-
-- 53r
-
-```
-CONTROL BASELINES
-The control baselines that have previously been included in NIST Special Publication 800-53 have
-been relocated to NIST Special Publication 800-53B. Special Publication 800-53B contains control
-baselines for federal information systems and organizations. It provides guidance for tailoring
-control baselines and for developing overlays to support the security and privacy requirements
-of stakeholders and their organizations. CNSS Instruction 1253 provides control baselines and
-guidance for security categorization and security control selection for national security systems.
-```
-
-```
-_________________________________________________________________________________________________
-```
-```
-xi
-```
-This publication is available free of charge from:
-
-https://doi.org/10.6028/NIST.SP.
-
-- 53r
-
-```
-USE OF EXAMPLES IN THIS PUBLICATION
-Throughout this publication, examples are used to illustrate, clarify, or explain certain items in
-chapter sections, controls, and control enhancements. These examples are illustrative in nature
-and are not intended to limit or constrain the application of controls or control enhancements
-by organizations.
-```
-
-```
-_________________________________________________________________________________________________
-```
-```
-xii
-```
-This publication is available free of charge from:
-
-https://doi.org/10.6028/NIST.SP.
-
-- 53r
-
-```
-FEDERAL RECORDS MANAGEMENT COLLABORATION
-Federal records management processes have a nexus with certain information security and
-privacy requirements and controls. For example, records officers may be managing records
-retention, including when records will be deleted. Collaborating with records officers on the
-selection and implementation of security and privacy controls related to records management
-can support consistency and efficiency and ultimately strengthen the organization’s security and
-privacy posture.
-```
+**`FEDERAL RECORDS MANAGEMENT COLLABORATION`**<br>
+`Federal records management processes have a nexus with certain information security and privacy requirements and controls. For example, records officers may be managing records retention, including when records will be deleted. Collaborating with records officers on the selection and implementation of security and privacy controls related to records management can support consistency and efficiency and ultimately strengthen the organization’s security and privacy posture.`
