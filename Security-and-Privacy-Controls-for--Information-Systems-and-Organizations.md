@@ -71,10 +71,10 @@ This publication was developed by the Joint Task Force Interagency Working Group
 
 **Department of Defense**
 
-Dana Deasy La’Naia Jones
+Dana Deasy La’Naia Jones<br>
 _Chief Information Officer_
 
-John Sherman
+John Sherman<br>
 _Principal Deputy CIO_
 
 Mark Hakun
