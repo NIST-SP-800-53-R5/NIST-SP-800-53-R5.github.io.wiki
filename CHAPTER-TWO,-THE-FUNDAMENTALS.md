@@ -242,7 +242,7 @@ Security and privacy controls described in this publication have a well-defined 
 <span style="color:#000000">Media Protection</span>
     </td>
     <td style="background-color:#bad1e0">
-<span style="color:#000000">SR/span>
+<span style="color:#000000">SR</span>
     </td>
     <td colspan="2" style="background-color:#bad1e0">
 <span style="color:#000000">Supply Chain Risk Management</span>
@@ -287,10 +287,10 @@ Determination of the organization-defined parameters can evolve from many source
 
 In addition to assignment and selection operations embedded in a control, additional flexibility is achieved through iteration and refinement actions. Iteration allows organizations to use a control multiple times with different assignment and selection values, perhaps being applied in different situations or when implementing multiple policies. For example, an organization may have multiple systems implementing a control but with different parameters established to address different risks for each system and environment of operation. Refinement is the process of providing additional implementation detail to a control. Refinement can also be used to narrow the scope of a control in conjunction with iteration to cover all applicable scopes (e.g., applying different authentication mechanisms to different system interfaces). The combination of assignment and selection operations and iteration and refinement actions when applied to controls provides the needed flexibility to allow organizations to satisfy a broad base of security and privacy requirements at the organization, mission and business process, and system levels of implementation.
 
-> SECURITY AS A DESIGN PROBLEM<br>
+> **SECURITY AS A DESIGN PROBLEM**<br>
 > “Providing satisfactory security controls in a computer system is....a system design problem. A combination of hardware, software, communications, physical, personnel and administrative-procedural safeguards is required for comprehensive security....software safeguards alone are not sufficient.”<br>
-> -- The Ware Report<br>
-> Defense Science Board Task Force on Computer Security, 1970
+> -- **The Ware Report**<br>
+> _Defense Science Board Task Force on Computer Security, 1970_
 
 
 **2. 3 CONTROL IMPLEMENTATION APPROACHES**
