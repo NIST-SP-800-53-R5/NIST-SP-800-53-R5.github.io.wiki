@@ -70,11 +70,12 @@ Assurance; availability; computer security; confidentiality; control; cybersecur
 This publication was developed by the Joint Task Force Interagency Working Group. The group includes representatives from the civil, defense, and intelligence communities. The National Institute of Standards and Technology wishes to acknowledge and thank the senior leaders from the Department of Commerce, Department of Defense, the Office of the Director of National Intelligence, the Committee on National Security Systems, and the members of the interagency working group whose dedicated efforts contributed significantly to this publication.
 
 **Department of Defense**
+
 Dana Deasy La’Naia Jones
 _Chief Information Officer_
 
 John Sherman
-Principal Deputy CIO
+_Principal Deputy CIO_
 
 Mark Hakun
 Deputy CIO for Cybersecurity and DoD SISO
