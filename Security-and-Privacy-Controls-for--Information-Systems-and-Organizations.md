@@ -200,52 +200,16 @@ In addition to the above acknowledgments, a special note of thanks goes to Jeff 
 
 **Patent Disclosure Notice**
 
-```
-NOTICE: The Information Technology Laboratory (ITL) has requested that holders of patent
-claims whose use may be required for compliance with the guidance or requirements of this
-publication disclose such patent claims to ITL. However, holders of patents are not obligated to
-respond to ITL calls for patents and ITL has not undertaken a patent search in order to identify
-which, if any, patents may apply to this publication.
-```
-```
-As of the date of publication and following call(s) for the identification of patent claims whose
-use may be required for compliance with the guidance or requirements of this publication, no
-such patent claims have been identified to ITL.
-```
-```
-No representation is made or implied by ITL that licenses are not required to avoid patent
-infringement in the use of this publication.
-```
+NOTICE: The Information Technology Laboratory (ITL) has requested that holders of patent claims whose use may be required for compliance with the guidance or requirements of this publication disclose such patent claims to ITL. However, holders of patents are not obligated to respond to ITL calls for patents and ITL has not undertaken a patent search in order to identify which, if any, patents may apply to this publication.
 
-```
-_________________________________________________________________________________________________
-```
-```
-vi
-```
-This publication is available free of charge from:
+As of the date of publication and following call(s) for the identification of patent claims whose use may be required for compliance with the guidance or requirements of this publication, no such patent claims have been identified to ITL.
 
-https://doi.org/10.6028/NIST.SP.
+No representation is made or implied by ITL that licenses are not required to avoid patent infringement in the use of this publication.
 
-- 53r
+***
 
-```
-RISK MANAGEMENT
-Organizations must exercise due diligence in managing information security and privacy risk. This
-is accomplished, in part, by establishing a comprehensive risk management program that uses
-the flexibility inherent in NIST publications to categorize systems, select and implement security
-and privacy controls that meet mission and business needs, assess the effectiveness of the
-controls, authorize the systems for operation, and continuously monitor the systems. Exercising
-due diligence and implementing robust and comprehensive information security and privacy risk
-management programs can facilitate compliance with applicable laws, regulations, executive
-orders, and governmentwide policies. Risk management frameworks and risk management
-processes are essential in developing, implementing, and maintaining the protection measures
-necessary to address stakeholder needs and the current threats to organizational operations
-and assets, individuals, other organizations, and the Nation. Employing effective risk-based
-processes, procedures, methods, and technologies ensures that information systems and
-organizations have the necessary trustworthiness and resiliency to support essential mission and
-business functions, the U.S. critical infrastructure, and continuity of government.
-```
+**`RISK MANAGEMENT`**
+`Organizations must exercise due diligence in managing information security and privacy risk. This is accomplished, in part, by establishing a comprehensive risk management program that uses the flexibility inherent in NIST publications to categorize systems, select and implement security and privacy controls that meet mission and business needs, assess the effectiveness of the controls, authorize the systems for operation, and continuously monitor the systems. Exercising due diligence and implementing robust and comprehensive information security and privacy risk management programs can facilitate compliance with applicable laws, regulations, executive orders, and governmentwide policies. Risk management frameworks and risk management processes are essential in developing, implementing, and maintaining the protection measures necessary to address stakeholder needs and the current threats to organizational operations and assets, individuals, other organizations, and the Nation. Employing effective risk-based processes, procedures, methods, and technologies ensures that information systems and organizations have the necessary trustworthiness and resiliency to support essential mission and business functions, the U.S. critical infrastructure, and continuity of government.`
 
 ```
 _________________________________________________________________________________________________
