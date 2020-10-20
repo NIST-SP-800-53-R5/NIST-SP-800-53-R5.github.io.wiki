@@ -77,136 +77,126 @@ _Chief Information Officer_
 John Sherman<br>
 _Principal Deputy CIO_
 
-Mark Hakun
-Deputy CIO for Cybersecurity and DoD SISO
+Mark Hakun<br>
+_Deputy CIO for Cybersecurity and DoD SISO_
 
-Kevin Dulany
-Director, Cybersecurity Policy and Partnerships
+Kevin Dulany<br>
+_Director, Cybersecurity Policy and Partnerships_
 
 **Office of the Director of National Intelligence**
-La’Naia Jones
-Acting Chief Information Officer
 
-Cynthia Mendoza
-Acting Deputy Chief Information Officer
+La’Naia Jones<br>
+_Acting Chief Information Officer_
 
-Ben Phelps
-Acting Director, Cybersecurity Group and IC CISO
+Cynthia Mendoza<br>
+_Acting Deputy Chief Information Officer_
 
-Vacant
-Director, Security Coordination Center
+Ben Phelps<br>
+_Acting Director, Cybersecurity Group and IC CISO_
+
+Vacant<br>
+_Director, Security Coordination Center_
 
 **National Institute of Standards and Technology**
-Charles H. Romine
-Director, Information Technology Laboratory
 
-Kevin Stine
-Acting Cybersecurity Advisor, ITL
+Charles H. Romine<br>
+_Director, Information Technology Laboratory_
 
-Matthew Scholl
-Chief, Computer Security Division
+Kevin Stine<br>
+_Acting Cybersecurity Advisor, ITL_
 
-Kevin Stine
-Chief, Applied Cybersecurity Division
+Matthew Scholl<br>
+_Chief, Computer Security Division_
 
-Ron Ross
-FISMA Implementation Project Leader
+Kevin Stine<br>
+_Chief, Applied Cybersecurity Division_
+
+Ron Ross<br>
+_FISMA Implementation Project Leader_
 
 **Committee on National Security Systems**
-Mark G. Hakun
-Chair
 
-Susan Dorr
-Co-Chair
+Mark G. Hakun<br>
+_Chair_
 
-Kevin Dulany
-Tri-Chair—Defense Community
+Susan Dorr<br>
+_Co-Chair_
 
-Chris Johnson
-Tri-Chair—Intelligence Community
+Kevin Dulany<br>
+_Tri-Chair—Defense Community_
 
-Vicki Michetti
-Tri-Chair—Civil Agencies
+Chris Johnson<br>
+_Tri-Chair—Intelligence Community_
 
+Vicki Michetti<br>
+_Tri-Chair—Civil Agencies_
 
 **Joint Task Force Working Group**
-Victoria Pillitteri McKay Tolboe Dorian Pappas Kelley Dempsey
-NIST, JTF Leader DoD Intelligence Community NIST
-Ehijele Olumese Lydia Humphries Daniel Faigin Naomi Lefkovitz
-The MITRE Corporation Booz Allen Hamilton Aerospace Corporation NIST
-Esten Porter Julie Nethery Snyder Christina Sames Christian Enloe
-The MITRE Corporation The MITRE Corporation The MITRE Corporation NIST
-David Black Rich Graubart Peter Duspiva Kaitlin Boeckl
-The MITRE Corporation The MITRE Corporation Intelligence Community NIST
-Eduardo Takamura Ned Goren Andrew Regenscheid Jon Boyens
-NIST NIST NIST NIST
-```
 
-```
-_________________________________________________________________________________________________
-```
-```
-iv
-```
-This publication is available free of charge from:
+Victoria Pillitteri<br>
+_NIST, JTF Leader_
 
-https://doi.org/10.6028/NIST.SP.
+Ehijele Olumese<br>
+_The MITRE Corporation_
 
-- 53r
+Esten Porter<br>
+_The MITRE Corporation_
 
-```
-In addition to the above acknowledgments, a special note of thanks goes to Jeff Brewer, Jim
-Foti, and the NIST web team for their outstanding administrative support. The authors also wish
-to recognize Kristen Baldwin, Carol Bales, John Bazile, Jennifer Besceglie, Sean Brooks, Ruth
-Cannatti, Kathleen Coupe, Keesha Crosby, Charles Cutshall, Ja’Nelle DeVore, Jennifer Fabius, Jim
-Fenton, Hildy Ferraiolo, Ryan Galluzzo, Robin Gandhi, Mike Garcia, Paul Grassi, Marc Groman,
-Matthew Halstead, Kevin Herms, Scott Hill, Ralph Jones, Martin Kihiko, Raquel Leone, Jason
-Marsico, Kirsten Moncada, Ellen Nadeau, Elaine Newton, Michael Nieles, Michael Nussdorfer,
-Taylor Roberts, Jasmeet Seehra, Joe Stuntz, Jeff Williams, the professional staff from the NIST
-Computer Security Division and Applied Cybersecurity Division, and the representatives from
-the Federal CIO Council, Federal CISO Council, Federal Privacy Council, Control Baseline
-Interagency Working Group, Security and Privacy Collaboration Working Group, and Federal
-Privacy Council Risk Management Subcommittee for their ongoing contributions in helping to
-improve the content of the publication. Finally, the authors gratefully acknowledge the
-contributions from individuals and organizations in the public and private sectors, both
-nationally and internationally, whose insightful and constructive comments improved the
-overall quality, thoroughness, and usefulness of this publication.
-```
-```
-HISTORICAL CONTRIBUTIONS TO NIST SPECIAL PUBLICATION 800-
-```
-```
-The authors wanted to acknowledge the many individuals who contributed to previous versions
-of Special Publication 800-53 since its inception in 2005. They include Marshall Abrams, Dennis
-Bailey, Lee Badger, Curt Barker, Matthew Barrett, Nadya Bartol, Frank Belz, Paul Bicknell, Deb
-Bodeau, Paul Brusil, Brett Burley, Bill Burr, Dawn Cappelli, Roger Caslow, Corinne Castanza, Mike
-Cooper, Matt Coose, Dominic Cussatt, George Dinolt, Randy Easter, Kurt Eleam, Denise Farrar,
-Dave Ferraiolo, Cita Furlani, Harriett Goldman, Peter Gouldmann, Tim Grance, Jennifer Guild,
-Gary Guissanie, Sarbari Gupta, Priscilla Guthrie, Richard Hale, Peggy Himes, Bennett Hodge,
-William Hunteman, Cynthia Irvine, Arnold Johnson, Roger Johnson, Donald Jones, Lisa Kaiser,
-Stuart Katzke, Sharon Keller, Tom Kellermann, Cass Kelly, Eustace King, Daniel Klemm, Steve
-LaFountain, Annabelle Lee, Robert Lentz, Steven Lipner, William MacGregor, Thomas Macklin,
-Thomas Madden, Robert Martin, Erika McCallister, Tim McChesney, Michael McEvilley, Rosalie
-McQuaid, Peter Mell, John Mildner, Pam Miller, Sandra Miravalle, Joji Montelibano, Douglas
-Montgomery, George Moore, Rama Moorthy, Mark Morrison, Harvey Newstrom, Sherrill Nicely,
-Robert Niemeyer, LouAnna Notargiacomo, Pat O’Reilly, Tim Polk, Karen Quigg, Steve Quinn,
-Mark Riddle, Ed Roback, Cheryl Roby, George Rogers, Scott Rose, Mike Rubin, Karen Scarfone,
-Roger Schell, Jackie Snouffer, Ray Snouffer, Murugiah Souppaya, Gary Stoneburner, Keith
-Stouffer, Marianne Swanson, Pat Toth, Glenda Turner, Patrick Viscuso, Joe Weiss, Richard
-Wilsher, Mark Wilson, John Woodward, and Carol Woody.
-```
+David Black<br>
+_The MITRE Corporation_
 
-```
-_________________________________________________________________________________________________
-```
-```
-v
-```
-This publication is available free of charge from:
+Eduardo Takamura<br>
+_NIST_
 
-https://doi.org/10.6028/NIST.SP.
+McKay Tolboe<br>
+_DoD_
 
-- 53r
+Lydia Humphries<br>
+_Booz Allen Hamilton_
+
+Julie Nethery Snyder<br>
+_The MITRE Corporation_
+
+Rich Graubart<br>
+_The MITRE Corporation_
+
+Ned Goren<br>
+_NIST_
+
+Dorian Pappas<br>
+_Intelligence Community_
+
+Daniel Faigin<br>
+_Aerospace Corporation_
+
+Christina Sames<br>
+_The MITRE Corporation_
+
+Peter Duspiva<br>
+_Intelligence Community_
+
+Andrew Regenscheid<br>
+_NIST_
+
+Kelley Dempsey<br>
+_NIST_
+
+Naomi Lefkovitz<br>
+_NIST_
+
+Christian Enloe<br>
+_NIST_
+
+Kaitlin Boeckl<br>
+_NIST_
+
+Jon Boyens<br>
+_NIST_
+
+In addition to the above acknowledgments, a special note of thanks goes to Jeff Brewer, Jim Foti, and the NIST web team for their outstanding administrative support. The authors also wish to recognize Kristen Baldwin, Carol Bales, John Bazile, Jennifer Besceglie, Sean Brooks, Ruth Cannatti, Kathleen Coupe, Keesha Crosby, Charles Cutshall, Ja’Nelle DeVore, Jennifer Fabius, Jim Fenton, Hildy Ferraiolo, Ryan Galluzzo, Robin Gandhi, Mike Garcia, Paul Grassi, Marc Groman, Matthew Halstead, Kevin Herms, Scott Hill, Ralph Jones, Martin Kihiko, Raquel Leone, Jason Marsico, Kirsten Moncada, Ellen Nadeau, Elaine Newton, Michael Nieles, Michael Nussdorfer, Taylor Roberts, Jasmeet Seehra, Joe Stuntz, Jeff Williams, the professional staff from the NIST Computer Security Division and Applied Cybersecurity Division, and the representatives from the Federal CIO Council, Federal CISO Council, Federal Privacy Council, Control Baseline Interagency Working Group, Security and Privacy Collaboration Working Group, and Federal Privacy Council Risk Management Subcommittee for their ongoing contributions in helping to improve the content of the publication. Finally, the authors gratefully acknowledge the contributions from individuals and organizations in the public and private sectors, both nationally and internationally, whose insightful and constructive comments improved the overall quality, thoroughness, and usefulness of this publication.
+
+`HISTORICAL CONTRIBUTIONS TO NIST SPECIAL PUBLICATION 800-53`
+`The authors wanted to acknowledge the many individuals who contributed to previous versions of Special Publication 800-53 since its inception in 2005. They include Marshall Abrams, Dennis Bailey, Lee Badger, Curt Barker, Matthew Barrett, Nadya Bartol, Frank Belz, Paul Bicknell, Deb Bodeau, Paul Brusil, Brett Burley, Bill Burr, Dawn Cappelli, Roger Caslow, Corinne Castanza, Mike Cooper, Matt Coose, Dominic Cussatt, George Dinolt, Randy Easter, Kurt Eleam, Denise Farrar, Dave Ferraiolo, Cita Furlani, Harriett Goldman, Peter Gouldmann, Tim Grance, Jennifer Guild, Gary Guissanie, Sarbari Gupta, Priscilla Guthrie, Richard Hale, Peggy Himes, Bennett Hodge, William Hunteman, Cynthia Irvine, Arnold Johnson, Roger Johnson, Donald Jones, Lisa Kaiser, Stuart Katzke, Sharon Keller, Tom Kellermann, Cass Kelly, Eustace King, Daniel Klemm, Steve LaFountain, Annabelle Lee, Robert Lentz, Steven Lipner, William MacGregor, Thomas Macklin, Thomas Madden, Robert Martin, Erika McCallister, Tim McChesney, Michael McEvilley, Rosalie McQuaid, Peter Mell, John Mildner, Pam Miller, Sandra Miravalle, Joji Montelibano, Douglas Montgomery, George Moore, Rama Moorthy, Mark Morrison, Harvey Newstrom, Sherrill Nicely, Robert Niemeyer, LouAnna Notargiacomo, Pat O’Reilly, Tim Polk, Karen Quigg, Steve Quinn, Mark Riddle, Ed Roback, Cheryl Roby, George Rogers, Scott Rose, Mike Rubin, Karen Scarfone, Roger Schell, Jackie Snouffer, Ray Snouffer, Murugiah Souppaya, Gary Stoneburner, Keith Stouffer, Marianne Swanson, Pat Toth, Glenda Turner, Patrick Viscuso, Joe Weiss, Richard Wilsher, Mark Wilson, John Woodward, and Carol Woody.`
 
 **Patent Disclosure Notice**
 
