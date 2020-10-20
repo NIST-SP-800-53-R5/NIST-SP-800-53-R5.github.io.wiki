@@ -35,7 +35,8 @@ CODE N: NSPUE2
 This publication is available free of charge from:
 [https://doi.org/10.6028/NIST.SP.800-53r5](https://doi.org/10.6028/NIST.SP.800-53r5)
 
-```
+    WHAT
+
 Certain commercial entities, equipment, or materials may be identified in this document to describe
 an experimental procedure or concept adequately. Such identification is not intended to imply recommendation or endorsement by NIST, nor is it intended to imply that the entities, materials, or
 equipment are necessarily the best available for the purpose.
