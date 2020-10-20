@@ -35,11 +35,11 @@ This publication establishes controls for systems and organizations. The control
 
 ***
 
-<sup>(8)</sup> The Risk Management Framework in [SP 800- 37 ] is an example of a comprehensive risk management process.
-<sup>(9)</sup> This includes risk to critical infrastructure and key resources described in [HSPD-7].
-<sup>(10)</sup> A _federal information system_ is an information system used or operated by an agency, a contractor of an agency, or another organization on behalf of an agency.
-<sup>(11)</sup> Information systems that have been designated as national security systems, as defined in 44 U.S.C., Section 3542, are not subject to the requirements in [FISMA]. However, the controls established in this publication may be selected for national security systems as otherwise required (e.g., the Privacy Act of 1974) or with the approval of federal officials exercising policy authority over such systems. [CNSSP 22] and [CNSSI 1253] provide guidance for national security systems. [DODI 8510.01] provides guidance for the Department of Defense.
-<sup>(12)</sup> While the controls established in this publication are mandatory for federal information systems and organizations, other organizations such as state, local, and tribal governments as well as private sector organizations are encouraged to consider using these guidelines, as appropriate. See [SP 800-53B] for federal control baselines.
+<sup>(8)</sup> The Risk Management Framework in [SP 800- 37 ] is an example of a comprehensive risk management process.<br>
+<sup>(9)</sup> This includes risk to critical infrastructure and key resources described in [HSPD-7].<br>
+<sup>(10)</sup> A _federal information system_ is an information system used or operated by an agency, a contractor of an agency, or another organization on behalf of an agency.<br>
+<sup>(11)</sup> Information systems that have been designated as national security systems, as defined in 44 U.S.C., Section 3542, are not subject to the requirements in [FISMA]. However, the controls established in this publication may be selected for national security systems as otherwise required (e.g., the Privacy Act of 1974) or with the approval of federal officials exercising policy authority over such systems. [CNSSP 22] and [CNSSI 1253] provide guidance for national security systems. [DODI 8510.01] provides guidance for the Department of Defense.<br>
+<sup>(12)</sup> While the controls established in this publication are mandatory for federal information systems and organizations, other organizations such as state, local, and tribal governments as well as private sector organizations are encouraged to consider using these guidelines, as appropriate. See [SP 800-53B] for federal control baselines.<br>
 
 ***
 
@@ -58,8 +58,8 @@ This publication is intended to serve a diverse audience, including:
 
 ***
 
-<sup>(13)</sup> Risk management is an integral part of systems engineering, systems security engineering, and privacy engineering.
-<sup>(14)</sup> [OMB A-130] requires federal agencies to implement the NIST Risk Management Framework for the selection of controls for federal information systems. [EO 13800] requires federal agencies to implement the NIST _Framework for Improving Critical Infrastructure Cybersecurity_ to manage cybersecurity risk. The NIST frameworks are also available to nonfederal organizations as optional resources.
+<sup>(13)</sup> Risk management is an integral part of systems engineering, systems security engineering, and privacy engineering.<br>
+<sup>(14)</sup> [OMB A-130] requires federal agencies to implement the NIST Risk Management Framework for the selection of controls for federal information systems. [EO 13800] requires federal agencies to implement the NIST _Framework for Improving Critical Infrastructure Cybersecurity_ to manage cybersecurity risk. The NIST frameworks are also available to nonfederal organizations as optional resources.<br>
 
 ***
 
@@ -82,12 +82,12 @@ The catalog of security and privacy controls can be effectively used to protect 
 
 ***
 
-<sup>(15)</sup> [SP 800-30 ] provides guidance on the risk assessment process.
-<sup>(16)</sup> [IR 8062] introduces privacy risk concepts.
-<sup>(17)</sup> [SP 800-39 ] provides guidance on risk management processes and strategies.
-<sup>(18)</sup> [SP 800-37 ] provides a comprehensive risk management process.
-<sup>(19)</sup> [SP 800-53A] provides guidance on assessing the effectiveness of controls.
-<sup>(20)</sup> [SP 800-53B] provides guidance for tailoring security and privacy control baselines and for developing overlays to support the specific protection needs and requirements of stakeholders and their organizations.
+<sup>(15)</sup> [SP 800-30 ] provides guidance on the risk assessment process.<br>
+<sup>(16)</sup> [IR 8062] introduces privacy risk concepts.<br>
+<sup>(17)</sup> [SP 800-39 ] provides guidance on risk management processes and strategies.<br>
+<sup>(18)</sup> [SP 800-37 ] provides a comprehensive risk management process.<br>
+<sup>(19)</sup> [SP 800-53A] provides guidance on assessing the effectiveness of controls.<br>
+<sup>(20)</sup> [SP 800-53B] provides guidance for tailoring security and privacy control baselines and for developing overlays to support the specific protection needs and requirements of stakeholders and their organizations.<br>
 
 ***
 
@@ -105,9 +105,9 @@ The security and privacy controls in the control catalog are also expected to ch
 
 ***
 
-<sup>(21)</sup> Authorizing officials or their designated representatives, by accepting the security and privacy plans, agree to the security and privacy controls proposed to meet the security and privacy requirements for organizations and systems.
-<sup>(22)</sup> Mapping tables are available at [SP 800-53 RES].
-<sup>(23)</sup> [OMB A-130] establishes policy for the planning, budgeting, governance, acquisition, and management of federal information, personnel, equipment, funds, IT resources, and supporting infrastructure and services.
+<sup>(21)</sup> Authorizing officials or their designated representatives, by accepting the security and privacy plans, agree to the security and privacy controls proposed to meet the security and privacy requirements for organizations and systems.<br>
+<sup>(22)</sup> Mapping tables are available at [SP 800-53 RES].<br>
+<sup>(23)</sup> [OMB A-130] establishes policy for the planning, budgeting, governance, acquisition, and management of federal information, personnel, equipment, funds, IT resources, and supporting infrastructure and services.<br>
 
 ***
 
@@ -119,4 +119,4 @@ The remainder of this special publication is organized as follows:
 - **Chapter Three** provides a consolidated catalog of security and privacy controls including a discussion section to explain the purpose of each control and to provide useful information regarding control implementation and assessment, a list of related controls to show the relationships and dependencies among controls, and a list of references to supporting publications that may be helpful to organizations.
 - **References** , **Glossary** , **Acronyms** , and **Control Summaries** provide additional information on the use of security and privacy controls.<sup>(24)</sup>
 
-<sup>(24)</sup> Unless otherwise stated, all references to NIST publications refer to the most recent version of those publications.
+<sup>(24)</sup> Unless otherwise stated, all references to NIST publications refer to the most recent version of those publications.<br>
