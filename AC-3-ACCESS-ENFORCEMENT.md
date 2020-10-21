@@ -61,206 +61,86 @@ information.
     <ins>Discussion</ins>: When discretionary access control policies are implemented, subjects are not constrained with regard to what actions they can take with information for which they have already been granted access. Thus, subjects that have been granted access to information are not prevented from passing the information to other subjects or objects (i.e., subjects have the discretion to pass). Discretionary access control can operate in conjunction with mandatory access control as described in AC-3(3) and AC-3(15). A subject that is constrained in its operation by mandatory access control policies can still operate under the less rigorous constraints of discretionary access control. Therefore, while AC-3(3) imposes constraints that prevent a subject from passing information to another subject operating at a different impact or classification level, AC-3(4) permits the subject to pass the information to any subject at the same impact or classification level. The policy is bounded by the system. Once the information is passed outside of system control, additional means may be required to ensure that the constraints remain in effect. While traditional definitions of discretionary access control require identity-based access control, that limitation is not required for this particular use of discretionary access control.<br>
 
     <ins>Related Controls</ins>: None.<br>
-```
-```
-(5) ACCESS ENFORCEMENT | SECURITY-RELEVANT INFORMATION
-Prevent access to [ Assignment: organization-defined security-relevant information ] except
-during secure, non-operable system states.
-Discussion: Security-relevant information is information within systems that can potentially
-impact the operation of security functions or the provision of security services in a manner
-that could result in failure to enforce system security and privacy policies or maintain the
-separation of code and data. Security-relevant information includes access control lists,
-filtering rules for routers or firewalls, configuration parameters for security services, and
-cryptographic key management information. Secure, non-operable system states include the
-times in which systems are not performing mission or business-related processing, such as
-when the system is offline for maintenance, boot-up, troubleshooting, or shut down.
-Related Controls: CM-6, SC-39.
-```
-```
-(6) ACCESS ENFORCEMENT | PROTECTION OF USER AND SYSTEM INFORMATION
+
+* (5) ACCESS ENFORCEMENT / SECURITY-RELEVANT INFORMATION<br>
+**Prevent access to [ _Assignment: organization-defined security-relevant information_ ] except during secure, non-operable system states.**<br>
+
+    <ins>Discussion</ins>: Security-relevant information is information within systems that can potentially impact the operation of security functions or the provision of security services in a manner that could result in failure to enforce system security and privacy policies or maintain the separation of code and data. Security-relevant information includes access control lists, filtering rules for routers or firewalls, configuration parameters for security services, and cryptographic key management information. Secure, non-operable system states include the times in which systems are not performing mission or business-related processing, such as when the system is offline for maintenance, boot-up, troubleshooting, or shut down.<br>
+    
+    <ins>Related Controls</ins>: CM-6, SC-39.<br>
+
+* (6) ACCESS ENFORCEMENT / PROTECTION OF USER AND SYSTEM INFORMATION<br>
 [Withdrawn: Incorporated into MP-4 and SC-28.]
-```
-```
-(7) ACCESS ENFORCEMENT | ROLE-BASED ACCESS CONTROL
-Enforce a role-based access control policy over defined subjects and objects and control
-access based upon [ Assignment: organization-defined roles and users authorized to
-assume such roles ].
-Discussion: Role-based access control (RBAC) is an access control policy that enforces access
-to objects and system functions based on the defined role (i.e., job function) of the subject.
-Organizations can create specific roles based on job functions and the authorizations (i.e.,
-privileges) to perform needed operations on the systems associated with the organization-
-defined roles. When users are assigned to specific roles, they inherit the authorizations or
-privileges defined for those roles. RBAC simplifies privilege administration for organizations
-because privileges are not assigned directly to every user (which can be a large number of
-individuals) but are instead acquired through role assignments. RBAC can also increase
-```
 
-```
-_________________________________________________________________________________________________
-```
-This publication is available free of charge from:
+* (7) ACCESS ENFORCEMENT / ROLE-BASED ACCESS CONTROL<br>
+**Enforce a role-based access control policy over defined subjects and objects and control access based upon [ _Assignment: organization-defined roles and users authorized to assume such roles_ ].**<br>
 
-https://doi.org/10.6028/NIST.SP.800
+    <ins>Discussion</ins>: Role-based access control (RBAC) is an access control policy that enforces access to objects and system functions based on the defined role (i.e., job function) of the subject. Organizations can create specific roles based on job functions and the authorizations (i.e., privileges) to perform needed operations on the systems associated with the organization- defined roles. When users are assigned to specific roles, they inherit the authorizations or privileges defined for those roles. RBAC simplifies privilege administration for organizations because privileges are not assigned directly to every user (which can be a large number of individuals) but are instead acquired through role assignments. RBAC can also increase privacy and security risk if individuals assigned to a role are given access to information beyond what they need to support organizational missions or business functions. RBAC can be implemented as a mandatory or discretionary form of access control. For organizations implementing RBAC with mandatory access controls, the requirements in AC-3(3) define the scope of the subjects and objects covered by the policy.<br>
 
-- 53r5
+<ins>Related Controls</ins>: None.<br>
 
-```
-privacy and security risk if individuals assigned to a role are given access to information
-beyond what they need to support organizational missions or business functions. RBAC can
-be implemented as a mandatory or discretionary form of access control. For organizations
-implementing RBAC with mandatory access controls, the requirements in AC-3(3) define the
-scope of the subjects and objects covered by the policy.
-Related Controls: None.
-```
-```
-(8) ACCESS ENFORCEMENT | REVOCATION OF ACCESS AUTHORIZATIONS
-Enforce the revocation of access authorizations resulting from changes to the security
-attributes of subjects and objects based on [ Assignment: organization-defined rules
-governing the timing of revocations of access authorizations ].
-Discussion: Revocation of access rules may differ based on the types of access revoked. For
-example, if a subject (i.e., user or process acting on behalf of a user) is removed from a
-group, access may not be revoked until the next time the object is opened or the next time
-the subject attempts to access the object. Revocation based on changes to security labels
-may take effect immediately. Organizations provide alternative approaches on how to make
-revocations immediate if systems cannot provide such capability and immediate revocation
-is necessary.
-Related Controls: None.
-```
-```
-(9) ACCESS ENFORCEMENT | CONTROLLED RELEASE
-Release information outside of the system only if:
-(a) The receiving [ Assignment: organization-defined system or system component ]
-provides [ Assignment: organization-defined controls ]; and
-(b) [ Assignment: organization-defined controls ] are used to validate the appropriateness
-of the information designated for release.
-Discussion: Organizations can only directly protect information when it resides within the
-system. Additional controls may be needed to ensure that organizational information is
-adequately protected once it is transmitted outside of the system. In situations where the
-system is unable to determine the adequacy of the protections provided by external entities,
-as a mitigating control, organizations procedurally determine whether the external systems
-are providing adequate controls. The means used to determine the adequacy of controls
-provided by external systems include conducting periodic assessments (inspections/tests),
-establishing agreements between the organization and its counterpart organizations, or
-some other process. The means used by external entities to protect the information received
-need not be the same as those used by the organization, but the means employed are
-sufficient to provide consistent adjudication of the security and privacy policy to protect the
-information and individuals’ privacy.
-Controlled release of information requires systems to implement technical or procedural
-means to validate the information prior to releasing it to external systems. For example, if
-the system passes information to a system controlled by another organization, technical
-means are employed to validate that the security and privacy attributes associated with the
-exported information are appropriate for the receiving system. Alternatively, if the system
-passes information to a printer in organization-controlled space, procedural means can be
-employed to ensure that only authorized individuals gain access to the printer.
-Related Controls: CA-3, PT-7, PT-8, SA-9, SC-16.
-```
-```
-(10) ACCESS ENFORCEMENT | AUDITED OVERRIDE OF ACCESS CONTROL MECHANISMS
-Employ an audited override of automated access control mechanisms under [ Assignment:
-organization-defined conditions ] by [ Assignment: organization-defined roles ].
-```
+(8) ACCESS ENFORCEMENT / REVOCATION OF ACCESS AUTHORIZATIONS<br>
+**Enforce the revocation of access authorizations resulting from changes to the security attributes of subjects and objects based on [ _Assignment: organization-defined rules governing the timing of revocations of access authorizations_ ].**<br>
 
-```
-_________________________________________________________________________________________________
-```
-This publication is available free of charge from:
+    <ins>Discussion</ins>: Revocation of access rules may differ based on the types of access revoked. For example, if a subject (i.e., user or process acting on behalf of a user) is removed from a group, access may not be revoked until the next time the object is opened or the next time the subject attempts to access the object. Revocation based on changes to security labels may take effect immediately. Organizations provide alternative approaches on how to make revocations immediate if systems cannot provide such capability and immediate revocation is necessary.<br>
 
-https://doi.org/10.6028/NIST.SP.800
+    <ins>Related Controls</ins>: None.
 
-- 53r5
+* (9) ACCESS ENFORCEMENT | CONTROLLED RELEASE<br>
+**Release information outside of the system only if:**
+    * **(a) The receiving [ _Assignment: organization-defined system or system component_ ] provides [ _Assignment: organization-defined controls_ ]; and**<br>
+    * **(b) [ _Assignment: organization-defined controls_ ] are used to validate the appropriateness of the information designated for release.**<br>
 
-```
-Discussion: In certain situations, such as when there is a threat to human life or an event
-that threatens the organization’s ability to carry out critical missions or business functions,
-an override capability for access control mechanisms may be needed. Override conditions
-are defined by organizations and used only in those limited circumstances. Audit events are
-defined in AU-2. Audit records are generated in AU-12.
-Related Controls: AU-2, AU-6, AU-10, AU-12, AU-14.
-```
-```
-(11) ACCESS ENFORCEMENT | RESTRICT ACCESS TO SPECIFIC INFORMATION TYPES
-Restrict access to data repositories containing [ Assignment: organization-defined
-information types ].
-Discussion: Restricting access to specific information is intended to provide flexibility
-regarding access control of specific information types within a system. For example, role-
-based access could be employed to allow access to only a specific type of personally
-identifiable information within a database rather than allowing access to the database in its
-entirety. Other examples include restricting access to cryptographic keys, authentication
-information, and selected system information.
-Related Controls: CM-8, CM-12, CM-13, PM-5.
-```
-```
-(12) ACCESS ENFORCEMENT | ASSERT AND ENFORCE APPLICATION ACCESS
-(a) Require applications to assert, as part of the installation process, the access needed to
-the following system applications and functions: [ Assignment: organization-defined
-system applications and functions ];
-(b) Provide an enforcement mechanism to prevent unauthorized access; and
-(c) Approve access changes after initial installation of the application.
-Discussion: Asserting and enforcing application access is intended to address applications
-that need to access existing system applications and functions, including user contacts,
-global positioning systems, cameras, keyboards, microphones, networks, phones, or other
-files.
-Related Controls: CM-7.
-```
-```
-(13) ACCESS ENFORCEMENT | ATTRIBUTE-BASED ACCESS CONTROL
-Enforce attribute-based access control policy over defined subjects and objects and control
-access based upon [ Assignment: organization-defined attributes to assume access
-permissions ].
-Discussion: Attribute-based access control is an access control policy that restricts system
-access to authorized users based on specified organizational attributes (e.g., job function,
-identity), action attributes (e.g., read, write, delete), environmental attributes (e.g., time of
-day, location), and resource attributes (e.g., classification of a document). Organizations can
-create rules based on attributes and the authorizations (i.e., privileges) to perform needed
-operations on the systems associated with organization-defined attributes and rules. When
-users are assigned to attributes defined in attribute-based access control policies or rules,
-they can be provisioned to a system with the appropriate privileges or dynamically granted
-access to a protected resource. Attribute-based access control can be implemented as either
-a mandatory or discretionary form of access control. When implemented with mandatory
-access controls, the requirements in AC-3(3) define the scope of the subjects and objects
-covered by the policy.
-Related Controls: None.
-```
-```
-(14) ACCESS ENFORCEMENT | INDIVIDUAL ACCESS
-```
+    <ins>Discussion</ins>: Organizations can only directly protect information when it resides within the system. Additional controls may be needed to ensure that organizational information is adequately protected once it is transmitted outside of the system. In situations where the system is unable to determine the adequacy of the protections provided by external entities, as a mitigating control, organizations procedurally determine whether the external systems are providing adequate controls. The means used to determine the adequacy of controls provided by external systems include conducting periodic assessments (inspections/tests), establishing agreements between the organization and its counterpart organizations, or some other process. The means used by external entities to protect the information received need not be the same as those used by the organization, but the means employed are sufficient to provide consistent adjudication of the security and privacy policy to protect the information and individuals’ privacy.
 
-```
-_________________________________________________________________________________________________
-```
-This publication is available free of charge from:
+    Controlled release of information requires systems to implement technical or procedural means to validate the information prior to releasing it to external systems. For example, if the system passes information to a system controlled by another organization, technical means are employed to validate that the security and privacy attributes associated with the exported information are appropriate for the receiving system. Alternatively, if the system passes information to a printer in organization-controlled space, procedural means can be employed to ensure that only authorized individuals gain access to the printer.<br>
 
-https://doi.org/10.6028/NIST.SP.800
+    <ins>Related Controls</ins>: CA-3, PT-7, PT-8, SA-9, SC-16
 
-- 53r5
+* (10) ACCESS ENFORCEMENT / AUDITED OVERRIDE OF ACCESS CONTROL MECHANISMS<br>
+**Employ an audited override of automated access control mechanisms under [ _Assignment: organization-defined conditions_ ] by [ _Assignment: organization-defined roles_ ].**<br>
 
-```
-Provide [ Assignment: organization-defined mechanisms ] to enable individuals to have
-access to the following elements of their personally identifiable information: [ Assignment:
-organization-defined elements ].
-Discussion: Individual access affords individuals the ability to review personally identifiable
-information about them held within organizational records, regardless of format. Access
-helps individuals to develop an understanding about how their personally identifiable
-information is being processed. It can also help individuals ensure that their data is accurate.
-Access mechanisms can include request forms and application interfaces. For federal
-agencies, [PRIVACT] processes can be located in systems of record notices and on agency
-websites. Access to certain types of records may not be appropriate (e.g., for federal
-agencies, law enforcement records within a system of records may be exempt from
-disclosure under the [PRIVACT]) or may require certain levels of authentication assurance.
-Organizational personnel consult with the senior agency official for privacy and legal counsel
-to determine appropriate mechanisms and access rights or limitations.
-Related Controls: IA-8, PM-22, PM-20, PM-21.
-```
-```
-(15) ACCESS ENFORCEMENT | DISCRETIONARY AND MANDATORY ACCESS CONTROL
-(a) Enforce [ Assignment: organization-defined mandatory access control policy ] over the
-set of covered subjects and objects specified in the policy; and
-(b) Enforce [ Assignment: organization-defined discretionary access control policy ] over
-the set of covered subjects and objects specified in the policy.
-Discussion: Simultaneously implementing a mandatory access control policy and a
-discretionary access control policy can provide additional protection against the
-unauthorized execution of code by users or processes acting on behalf of users. This helps
-prevent a single compromised user or process from compromising the entire system.
-Related Controls: SC-2, SC-3, AC-4.
-References: [PRIVACT], [OMB A-130], [SP 800-57-1], [SP 800- 57 -2], [SP 800- 57 -3], [SP 800- 162 ],
-[SP 800- 178 ], [IR 7874].
+    <ins>Discussion</ins>: In certain situations, such as when there is a threat to human life or an event that threatens the organization’s ability to carry out critical missions or business functions, an override capability for access control mechanisms may be needed. Override conditions are defined by organizations and used only in those limited circumstances. Audit events are defined in AU-2. Audit records are generated in AU-12.
+
+    <ins>Related Controls</ins>: AU-2, AU-6, AU-10, AU-12, AU-14.
+
+* (11) ACCESS ENFORCEMENT / RESTRICT ACCESS TO SPECIFIC INFORMATION TYPES<br>
+**Restrict access to data repositories containing [ _Assignment: organization-defined information types_ ].**<br>
+
+    <ins>Discussion</ins>: Restricting access to specific information is intended to provide flexibility regarding access control of specific information types within a system. For example, role- based access could be employed to allow access to only a specific type of personally identifiable information within a database rather than allowing access to the database in its entirety. Other examples include restricting access to cryptographic keys, authentication information, and selected system information.<br>
+
+    <ins>Related Controls</ins>: CM-8, CM-12, CM-13, PM-5.<br>
+
+* (12) ACCESS ENFORCEMENT / ASSERT AND ENFORCE APPLICATION ACCESS<br>
+    * **(a) Require applications to assert, as part of the installation process, the access needed to the following system applications and functions: [ Assignment: organization-defined system applications and functions ];**<br>
+    * **(b) Provide an enforcement mechanism to prevent unauthorized access; and**<br>
+    * **(c) Approve access changes after initial installation of the application.**<br>
+
+    <ins>Discussion</ins>: Asserting and enforcing application access is intended to address applications that need to access existing system applications and functions, including user contacts, global positioning systems, cameras, keyboards, microphones, networks, phones, or other files.<br>
+
+    <ins>Related Controls</ins>: CM-7.
+
+* (13) ACCESS ENFORCEMENT / ATTRIBUTE-BASED ACCESS CONTROL
+**Enforce attribute-based access control policy over defined subjects and objects and control access based upon [ _Assignment: organization-defined attributes to assume access permissions_ ].**<br>
+
+    <ins>Discussion</ins>: Attribute-based access control is an access control policy that restricts system access to authorized users based on specified organizational attributes (e.g., job function, identity), action attributes (e.g., read, write, delete), environmental attributes (e.g., time of day, location), and resource attributes (e.g., classification of a document). Organizations can create rules based on attributes and the authorizations (i.e., privileges) to perform needed operations on the systems associated with organization-defined attributes and rules. When users are assigned to attributes defined in attribute-based access control policies or rules, they can be provisioned to a system with the appropriate privileges or dynamically granted access to a protected resource. Attribute-based access control can be implemented as either a mandatory or discretionary form of access control. When implemented with mandatory access controls, the requirements in AC-3(3) define the scope of the subjects and objects covered by the policy.<br>
+
+    <ins>Related Controls</ins>: None.
+
+* (14) ACCESS ENFORCEMENT / INDIVIDUAL ACCESS
+**Provide [ _Assignment: organization-defined mechanisms_ ] to enable individuals to have access to the following elements of their personally identifiable information: [ _Assignment: organization-defined elements_ ].**<br>
+
+    <ins>Discussion</ins>: Individual access affords individuals the ability to review personally identifiable information about them held within organizational records, regardless of format. Access helps individuals to develop an understanding about how their personally identifiable information is being processed. It can also help individuals ensure that their data is accurate. Access mechanisms can include request forms and application interfaces. For federal agencies, [PRIVACT] processes can be located in systems of record notices and on agency websites. Access to certain types of records may not be appropriate (e.g., for federal agencies, law enforcement records within a system of records may be exempt from disclosure under the [PRIVACT]) or may require certain levels of authentication assurance. Organizational personnel consult with the senior agency official for privacy and legal counsel to determine appropriate mechanisms and access rights or limitations.<br>
+
+    <ins>Related Controls</ins>: IA-8, PM-22, PM-20, PM-21.
+
+* (15) ACCESS ENFORCEMENT / DISCRETIONARY AND MANDATORY ACCESS CONTROL<br>
+    * **(a) Enforce [ Assignment: organization-defined mandatory access control policy ] over the set of covered subjects and objects specified in the policy; and**<br>
+    * **(b) Enforce [ _Assignment: organization-defined discretionary access control policy_ ] over the set of covered subjects and objects specified in the policy.**<br>
+
+    <ins>Discussion</ins>: Simultaneously implementing a mandatory access control policy and a discretionary access control policy can provide additional protection against the unauthorized execution of code by users or processes acting on behalf of users. This helps prevent a single compromised user or process from compromising the entire system.<br>
+
+    <ins>Related Controls</ins>: SC-2, SC-3, AC-4.
+
+<ins>References</ins>: [PRIVACT], [OMB A-130], [SP 800-57-1], [SP 800-57-2], [SP 800-57-3], [SP 800-162],
+[SP 800-178], [IR 7874].
