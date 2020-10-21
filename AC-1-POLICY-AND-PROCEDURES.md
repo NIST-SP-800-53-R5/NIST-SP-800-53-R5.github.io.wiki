@@ -2,13 +2,13 @@
 **AC-1 POLICY AND PROCEDURES**<br>
 <ins>Control:</ins>
 
-a. Develop, document, and disseminate to [ Assignment: organization-defined personnel or
+- a. Develop, document, and disseminate to [ Assignment: organization-defined personnel or
 roles ]:
 
     -  1. [ _Selection (one or more): organization-level; mission/business process-level; system-level_] access control policy that:
-        * (a) Addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance; and
-        * (b) Is consistent with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines; and
-    * 2. Procedures to facilitate the implementation of the access control policy and the associated access controls;
+        - (a) Addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance; and
+        - (b) Is consistent with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines; and
+    - 2. Procedures to facilitate the implementation of the access control policy and the associated access controls;
 b. Designate an [ _Assignment: organization-defined official_ ] to manage the development,
 documentation, and dissemination of the access control policy and procedures; and
 c. Review and update the current access control:
