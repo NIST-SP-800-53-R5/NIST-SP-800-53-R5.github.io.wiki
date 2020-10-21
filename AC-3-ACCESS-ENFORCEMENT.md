@@ -7,61 +7,30 @@
 <ins>Related Controls</ins>: AC-2, AC-4, AC-5, AC-6, AC-16, AC-17, AC-18, AC-19, AC-20, AC-21, AC-22, AC- 24, AC-25, AT-2, AT-3, AU-9, CA-9, CM-5, CM-11, IA-2, IA-5, IA-6, IA-7, IA-11, MA-3, MA-4, MA-5, MP-4, PM-2, PS-3, PT-2, PT-3, SA-17, SC-2, SC-3, SC-4, SC-12, SC-13, SC-28, SC-31, SC-34, SI-4, SI-8.
 
 <ins>Control Enhancements</ins>:
-* (1) ACCESS ENFORCEMENT | RESTRICTED ACCESS TO PRIVILEGED FUNCTIONS
+* (1) ACCESS ENFORCEMENT / RESTRICTED ACCESS TO PRIVILEGED FUNCTIONS
 [Withdrawn: Incorporated into AC-6.]
 
-* (2) ACCESS ENFORCEMENT | DUAL AUTHORIZATION<br>
+* (2) ACCESS ENFORCEMENT / DUAL AUTHORIZATION<br>
     **Enforce dual authorization for [ _Assignment: organization-defined privileged commands and/or other organization-defined actions_ ].**<br>
-Discussion: Dual authorization, also known as two-person control, reduces risk related to
-insider threats. Dual authorization mechanisms require the approval of two authorized
-individuals to execute. To reduce the risk of collusion, organizations consider rotating dual
-authorization duties to other individuals. Organizations consider the risk associated with
-implementing dual authorization mechanisms when immediate responses are necessary to
-ensure public and environmental safety.
-Related Controls: CP-9, MP-6.
-```
-```
-(3) ACCESS ENFORCEMENT | MANDATORY ACCESS CONTROL
-```
 
-```
-_________________________________________________________________________________________________
-```
-This publication is available free of charge from:
+    <ins>Discussion</ins>: Dual authorization, also known as two-person control, reduces risk related to insider threats. Dual authorization mechanisms require the approval of two authorized individuals to execute. To reduce the risk of collusion, organizations consider rotating dual authorization duties to other individuals. Organizations consider the risk associated with implementing dual authorization mechanisms when immediate responses are necessary to ensure public and environmental safety.<br>
 
-https://doi.org/10.6028/NIST.SP.800
+    <ins>Related Controls</ins>: CP-9, MP-6.<br>
 
-- 53r5
+* (3) ACCESS ENFORCEMENT / MANDATORY ACCESS CONTROL<br>
+**Enforce [ _Assignment: organization-defined mandatory access control policy_ ] over the set of covered subjects and objects specified in the policy, and where the policy:**<br>
+    * **(a) Is uniformly enforced across the covered subjects and objects within the system;**<br>
+    * **(b) Specifies that a subject that has been granted access to information is constrained from doing any of the following;**<br>
+        * **(1) Passing the information to unauthorized subjects or objects;**<br>
+        * **(2) Granting its privileges to other subjects;**<br>
+        * **(3) Changing one or more security attributes (specified by the policy) on subjects, objects, the system, or system components;**<br>
+        * **(4) Choosing the security attributes and attribute values (specified by the policy) to be associated with newly created or modified objects; and**<br>
+        * **(5) Changing the rules governing access control; and**<br>
+    * **(c) Specifies that [ Assignment: organization-defined subjects ] may explicitly be granted [ _Assignment: organization-defined privileges_ ] such that they are not limited by any defined subset (or all) of the above constraints.**<br>
 
-```
-Enforce [ Assignment: organization-defined mandatory access control policy ] over the set
-of covered subjects and objects specified in the policy, and where the policy:
-(a) Is uniformly enforced across the covered subjects and objects within the system;
-(b) Specifies that a subject that has been granted access to information is constrained
-from doing any of the following;
-(1) Passing the information to unauthorized subjects or objects;
-(2) Granting its privileges to other subjects;
-(3) Changing one or more security attributes (specified by the policy) on subjects,
-objects, the system, or system components;
-(4) Choosing the security attributes and attribute values (specified by the policy) to
-be associated with newly created or modified objects; and
-(5) Changing the rules governing access control; and
-(c) Specifies that [ Assignment: organization-defined subjects ] may explicitly be granted
-[ Assignment: organization-defined privileges ] such that they are not limited by any
-defined subset (or all) of the above constraints.
-Discussion: Mandatory access control is a type of nondiscretionary access control.
-Mandatory access control policies constrain what actions subjects can take with information
-obtained from objects for which they have already been granted access. This prevents the
-subjects from passing the information to unauthorized subjects and objects. Mandatory
-access control policies constrain actions that subjects can take with respect to the
-propagation of access control privileges; that is, a subject with a privilege cannot pass that
-privilege to other subjects. The policy is uniformly enforced over all subjects and objects to
-which the system has control. Otherwise, the access control policy can be circumvented. This
-enforcement is provided by an implementation that meets the reference monitor concept as
-described in AC-25. The policy is bounded by the system (i.e., once the information is passed
-outside of the control of the system, additional means may be required to ensure that the
-constraints on the information remain in effect).
-The trusted subjects described above are granted privileges consistent with the concept of
+    <ins>Discussion</ins>: Mandatory access control is a type of nondiscretionary access control. Mandatory access control policies constrain what actions subjects can take with information obtained from objects for which they have already been granted access. This prevents the subjects from passing the information to unauthorized subjects and objects. Mandatory access control policies constrain actions that subjects can take with respect to the propagation of access control privileges; that is, a subject with a privilege cannot pass that privilege to other subjects. The policy is uniformly enforced over all subjects and objects to which the system has control. Otherwise, the access control policy can be circumvented. This enforcement is provided by an implementation that meets the reference monitor concept as described in AC-25. The policy is bounded by the system (i.e., once the information is passed outside of the control of the system, additional means may be required to ensure that the constraints on the information remain in effect).
+
+    The trusted subjects described above are granted privileges consistent with the concept of
 least privilege (see AC-6). Trusted subjects are only given the minimum privileges necessary
 for satisfying organizational mission/business needs relative to the above policy. The control
 is most applicable when there is a mandate that establishes a policy regarding access to
@@ -77,9 +46,9 @@ subject to pass the information to any other subject with the same impact or cla
 level as the subject. Examples of mandatory access control policies include the Bell-LaPadula
 policy to protect confidentiality of information and the Biba policy to protect the integrity of
 information.
-Related Controls: SC-7.
-```
-```
+
+    <ins>Related Controls</ins>: SC-7.
+
 (4) ACCESS ENFORCEMENT | DISCRETIONARY ACCESS CONTROL
 Enforce [ Assignment: organization-defined discretionary access control policy ] over the set
 of covered subjects and objects specified in the policy, and where the policy specifies that
