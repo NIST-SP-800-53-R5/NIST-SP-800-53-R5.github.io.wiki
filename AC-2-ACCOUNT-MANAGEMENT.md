@@ -31,24 +31,24 @@
     <ins>Related Controls<ins>:  AC-3, AC-5, AC-6, AC-17, AC-18, AC-20, AC-24, AU-2, AU-12, CM-5, IA-2, IA-4, IA-5, IA-8, MA-3, MA-5, PE-2, PL-4, PS-2, PS-4, PS-5, PS-7, PT-2, PT-3, SC-7, SC-12, SC-13, SC-37.
 
     <ins>Control Enhancements<ins>:
-    * (1) ACCOUNT MANAGEMENT | AUTOMATED SYSTEM ACCOUNT MANAGEMENT
-    **Support the management of system accounts using [_Assignment: organization-defined automated mechanisms_].**
-    <ins>Discussion</ins>: Automated system account management includes using automated mechanisms to create, enable, modify, disable, and remove accounts; notify account managers when an account is created, enabled, modified, disabled, or removed, or when users are terminated or transferred; monitor system account usage; and report atypical system account usage. Automated mechanisms can include internal system functions and email, telephonic, and text messaging notifications.
-    <ins>Related Controls<ins>: None.
+    * (1) ACCOUNT MANAGEMENT | AUTOMATED SYSTEM ACCOUNT MANAGEMENT<br>
+    **Support the management of system accounts using [_Assignment: organization-defined automated mechanisms_].**<br>
+    <ins>Discussion</ins>: Automated system account management includes using automated mechanisms to create, enable, modify, disable, and remove accounts; notify account managers when an account is created, enabled, modified, disabled, or removed, or when users are terminated or transferred; monitor system account usage; and report atypical system account usage. Automated mechanisms can include internal system functions and email, telephonic, and text messaging notifications.<br>
+    <ins>Related Controls<ins>: None.<br>
 
-* (2) ACCOUNT MANAGEMENT | AUTOMATED TEMPORARY AND EMERGENCY ACCOUNT MANAGEMENT
-**Automatically [ _Selection: remove; disable_ ] temporary and emergency accounts after [ _Assignment: organization-defined time period for each type of account_ ].**
-<ins>Discussion</ins>: Management of temporary and emergency accounts includes the removal or disabling of such accounts automatically after a predefined time period rather than at the convenience of the system administrator. Automatic removal or disabling of accounts provides a more consistent implementation.
-<ins>Related Controls</ins>: None.
+    * (2) ACCOUNT MANAGEMENT | AUTOMATED TEMPORARY AND EMERGENCY ACCOUNT MANAGEMENT<br>
+    **Automatically [ _Selection: remove; disable_ ] temporary and emergency accounts after [ _Assignment: organization-defined time period for each type of account_ ].**<br>
+    <ins>Discussion</ins>: Management of temporary and emergency accounts includes the removal or disabling of such accounts automatically after a predefined time period rather than at the convenience of the system administrator. Automatic removal or disabling of accounts provides a more consistent implementation.<br>
+    <ins>Related Controls</ins>: None.
 
-*(3) ACCOUNT MANAGEMENT | DISABLE ACCOUNTS
-**Disable accounts within [ _Assignment: organization-defined time period_ ] when the accounts:**
-    * **(a) Have expired;**
-    * **(b) Are no longer associated with a user or individual;**
-    * **(c) Are in violation of organizational policy; or**
-    * **(d) Have been inactive for [ _Assignment: organization-defined time period_ ].**
-<ins>Discussion</ins>: Disabling expired, inactive, or otherwise anomalous accounts supports the concepts of least privilege and least functionality which reduce the attack surface of the system.
-<ins>Related Controls</ins>: None.
+    * (3) ACCOUNT MANAGEMENT | DISABLE ACCOUNTS
+    **Disable accounts within [ _Assignment: organization-defined time period_ ] when the accounts:**
+        * **(a) Have expired;**
+        * **(b) Are no longer associated with a user or individual;**
+        * **(c) Are in violation of organizational policy; or**
+        * **(d) Have been inactive for [ _Assignment: organization-defined time period_ ].**
+     <ins>Discussion</ins>: Disabling expired, inactive, or otherwise anomalous accounts supports the concepts of least privilege and least functionality which reduce the attack surface of the system.<br>
+     <ins>Related Controls</ins>: None.<br>
 
 * (4) ACCOUNT MANAGEMENT | AUTOMATED AUDIT ACTIONS
 **Automatically audit account creation, modification, enabling, disabling, and removal actions.**
