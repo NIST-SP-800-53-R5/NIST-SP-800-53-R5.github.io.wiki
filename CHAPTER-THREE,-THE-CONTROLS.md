@@ -13,29 +13,11 @@ In the few cases where specific technologies are referenced in controls, organiz
 
 Security and privacy controls in the catalog are expected to change over time as controls are withdrawn, revised, and added. To maintain stability in security and privacy plans, controls are not renumbered each time a control is withdrawn. Rather, notations of the controls that have been withdrawn are maintained in the control catalog for historical purposes. Controls may be withdrawn for a variety of reasons, including when the function or capability provided by the control has been incorporated into another control, the control is redundant to an existing control, or the control is deemed to be no longer necessary or effective.
 
-<sup>33</sup> The controls in this publication are available online and can be obtained in various formats. See [NVD 800- 53 ].
-<sup>34</sup> For example, [SP 800- 82 ] provides guidance on risk management and control selection for industrial control
-systems.
+***
 
+<sup>33</sup> The controls in this publication are available online and can be obtained in various formats. See [NVD 800-53].<br>
+<sup>34</sup> For example, [SP 800-82] provides guidance on risk management and control selection for industrial control systems.<br>
 
-```
-_________________________________________________________________________________________________
-```
-This publication is available free of charge from:
+***
 
-https://doi.org/10.6028/NIST.SP.800
-
-- 53r5
-
-```
-New controls are developed on a regular basis using threat and vulnerability information and
-information on the tactics, techniques, and procedures used by adversaries. In addition, new
-controls are developed based on a better understanding of how to mitigate information security
-risks to systems and organizations and risks to the privacy of individuals arising from information
-processing. Finally, new controls are developed based on new or changing requirements in laws,
-executive orders, regulations, policies, standards, or guidelines. Proposed modifications to the
-controls are carefully analyzed during each revision cycle, considering the need for stability of
-controls and the need to be responsive to changing technologies, threats, vulnerabilities, types
-of attack, and processing methods. The objective is to adjust the level of information security
-and privacy over time to meet the needs of organizations and individuals.
-```
+New controls are developed on a regular basis using threat and vulnerability information and information on the tactics, techniques, and procedures used by adversaries. In addition, new controls are developed based on a better understanding of how to mitigate information security risks to systems and organizations and risks to the privacy of individuals arising from information processing. Finally, new controls are developed based on new or changing requirements in laws, executive orders, regulations, policies, standards, or guidelines. Proposed modifications to the controls are carefully analyzed during each revision cycle, considering the need for stability of controls and the need to be responsive to changing technologies, threats, vulnerabilities, types of attack, and processing methods. The objective is to adjust the level of information security and privacy over time to meet the needs of organizations and individuals.
