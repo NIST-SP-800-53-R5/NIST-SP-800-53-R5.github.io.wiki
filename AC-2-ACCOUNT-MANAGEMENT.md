@@ -33,12 +33,15 @@
     <ins>Control Enhancements<ins>:
     * (1) ACCOUNT MANAGEMENT | AUTOMATED SYSTEM ACCOUNT MANAGEMENT<br>
     **Support the management of system accounts using [_Assignment: organization-defined automated mechanisms_].**<br>
+
     <ins>Discussion</ins>: Automated system account management includes using automated mechanisms to create, enable, modify, disable, and remove accounts; notify account managers when an account is created, enabled, modified, disabled, or removed, or when users are terminated or transferred; monitor system account usage; and report atypical system account usage. Automated mechanisms can include internal system functions and email, telephonic, and text messaging notifications.<br>
+
     <ins>Related Controls<ins>: None.<br>
 
     * (2) ACCOUNT MANAGEMENT | AUTOMATED TEMPORARY AND EMERGENCY ACCOUNT MANAGEMENT<br>
     **Automatically [ _Selection: remove; disable_ ] temporary and emergency accounts after [ _Assignment: organization-defined time period for each type of account_ ].**<br>
     <ins>Discussion</ins>: Management of temporary and emergency accounts includes the removal or disabling of such accounts automatically after a predefined time period rather than at the convenience of the system administrator. Automatic removal or disabling of accounts provides a more consistent implementation.<br>
+
     <ins>Related Controls</ins>: None.
 
     * (3) ACCOUNT MANAGEMENT | DISABLE ACCOUNTS<br>
@@ -49,21 +52,28 @@
         * **(d) Have been inactive for [ _Assignment: organization-defined time period_ ].**<br>
 
         <ins>Discussion</ins>: Disabling expired, inactive, or otherwise anomalous accounts supports the concepts of least privilege and least functionality which reduce the attack surface of the system.<br>
+
         <ins>Related Controls</ins>: None.<br>
 
     * (4) ACCOUNT MANAGEMENT | AUTOMATED AUDIT ACTIONS<br>
     **Automatically audit account creation, modification, enabling, disabling, and removal actions.**<br>
+
     <ins>Discussion</ins>: Account management audit records are defined in accordance with AU-2 and reviewed, analyzed, and reported in accordance with AU-6.<br>
+
     <ins>Related Controls</ins>: AU-2, AU-6.<br>
 
     * (5) ACCOUNT MANAGEMENT | INACTIVITY LOGOUT<br>
     **Require that users log out when [ _Assignment: organization-defined time period of expected inactivity or description of when to log out_ ].**<br>
+
     <ins>Discussion</ins>: Inactivity logout is behavior- or policy-based and requires users to take physical action to log out when they are expecting inactivity longer than the defined period. Automatic enforcement of inactivity logout is addressed by AC-11.<br>
+
     <ins>Related Controls</ins>: AC-11.<br>
 
     * (6) ACCOUNT MANAGEMENT | DYNAMIC PRIVILEGE MANAGEMENT<br>
     **Implement [ _Assignment: organization-defined dynamic privilege management capabilities_ ].**<br>
+
     <ins>Discussion</ins>: In contrast to access control approaches that employ static accounts and predefined user privileges, dynamic access control approaches rely on runtime access control decisions facilitated by dynamic privilege management, such as attribute-based access control. While user identities remain relatively constant over time, user privileges typically change more frequently based on ongoing mission or business requirements and the operational needs of organizations. An example of dynamic privilege management is the immediate revocation of privileges from users as opposed to requiring that users terminate and restart their sessions to reflect changes in privileges. Dynamic privilege management can also include mechanisms that change user privileges based on dynamic rules as opposed to editing specific user profiles. Examples include automatic adjustments of user privileges if they are operating out of their normal work times, if their job function or assignment changes, or if systems are under duress or in emergency situations. Dynamic privilege management includes the effects of privilege changes, for example, when there are changes to encryption keys used for communications.<br>
+
 <ins>Related Controls</ins>: AC-16.<br>
 
     * (7) ACCOUNT MANAGEMENT | PRIVILEGED USER ACCOUNTS<br>
@@ -73,6 +83,7 @@
         * **(d) Revoke access when privileged role or attribute assignments are no longer appropriate.**<br>
 
         <ins>Discussion</ins>: Privileged roles are organization-defined roles assigned to individuals that allow those individuals to perform certain security-relevant functions that ordinary users are not authorized to perform. Privileged roles include key management, account management, database administration, system and network administration, and web administration. A role-based access scheme organizes permitted system access and privileges into roles. In contrast, an attribute-based access scheme specifies allowed system access and privileges based on attributes.<br>
+
         <ins>Related Controls</ins>: None.<br>
 
     * (8) ACCOUNT MANAGEMENT | DYNAMIC ACCOUNT MANAGEMENT<br>
