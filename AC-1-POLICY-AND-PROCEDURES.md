@@ -2,7 +2,7 @@
 **AC-1 POLICY AND PROCEDURES**<br>
 <ins>Control:</ins>
 
-* a. Develop, document, and disseminate to [ Assignment: organization-defined personnel or
+a. Develop, document, and disseminate to [ Assignment: organization-defined personnel or
 roles ]:
 
     -  1. [ _Selection (one or more): organization-level; mission/business process-level; system-level_] access control policy that:
