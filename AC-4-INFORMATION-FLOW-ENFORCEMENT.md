@@ -39,390 +39,198 @@ SA- 17 , SC-4, SC-7, SC-16, SC-31.
 
     <ins>Related Controls</ins>: SI-4.
 
-(5) INFORMATION FLOW ENFORCEMENT | EMBEDDED DATA TYPES
-Enforce [ Assignment: organization-defined limitations ] on embedding data types within
-other data types.
-Discussion: Embedding data types within other data types may result in reduced flow
-control effectiveness. Data type embedding includes inserting files as objects within other
-files and using compressed or archived data types that may include multiple embedded data
-types. Limitations on data type embedding consider the levels of embedding and prohibit
-levels of data type embedding that are beyond the capability of the inspection tools.
-Related Controls: None.
-```
-```
-(6) INFORMATION FLOW ENFORCEMENT | METADATA
-Enforce information flow control based on [ Assignment: organization-defined metadata ].
-Discussion: Metadata is information that describes the characteristics of data. Metadata can
-include structural metadata describing data structures or descriptive metadata describing
-data content. Enforcement of allowed information flows based on metadata enables simpler
-and more effective flow control. Organizations consider the trustworthiness of metadata
-regarding data accuracy (i.e., knowledge that the metadata values are correct with respect
-to the data), data integrity (i.e., protecting against unauthorized changes to metadata tags),
-and the binding of metadata to the data payload (i.e., employing sufficiently strong binding
-techniques with appropriate assurance).
-Related Controls: AC-16, SI-7.
-```
-```
-(7) INFORMATION FLOW ENFORCEMENT | ONE-WAY FLOW MECHANISMS
-Enforce one-way information flows through hardware-based flow control mechanisms.
-Discussion: One-way flow mechanisms may also be referred to as a unidirectional network,
-unidirectional security gateway, or data diode. One-way flow mechanisms can be used to
-prevent data from being exported from a higher impact or classified domain or system while
-permitting data from a lower impact or unclassified domain or system to be imported.
-Related Controls: None.
-```
+* (5) INFORMATION FLOW ENFORCEMENT / EMBEDDED DATA TYPES<br>
+**Enforce [ _Assignment: organization-defined limitations_ ] on embedding data types within other data types.**
 
-```
-_________________________________________________________________________________________________
-```
-This publication is available free of charge from:
+    <ins>Discussion</ins>: Embedding data types within other data types may result in reduced flow control effectiveness. Data type embedding includes inserting files as objects within other files and using compressed or archived data types that may include multiple embedded data types. Limitations on data type embedding consider the levels of embedding and prohibit levels of data type embedding that are beyond the capability of the inspection tools.
 
-https://doi.org/10.6028/NIST.SP.800
+    <ins>Related Controls</ins>: None.
 
-- 53r5
+* (6) INFORMATION FLOW ENFORCEMENT / METADATA<br>
+**Enforce information flow control based on [ _Assignment: organization-defined metadata_ ].**
 
-```
-(8) INFORMATION FLOW ENFORCEMENT | SECURITY AND PRIVACY POLICY FILTERS
-(a) Enforce information flow control using [ Assignment: organization-defined security or
-privacy policy filters ] as a basis for flow control decisions for [ Assignment:
-organization-defined information flows ]; and
-(b) [ Selection (one or more): Block; Strip; Modify; Quarantine ] data after a filter
-processing failure in accordance with [ Assignment: organization-defined security or
-privacy policy ].
-Discussion: Organization-defined security or privacy policy filters can address data
-structures and content. For example, security or privacy policy filters for data structures can
-check for maximum file lengths, maximum field sizes, and data/file types (for structured and
-unstructured data). Security or privacy policy filters for data content can check for specific
-words, enumerated values or data value ranges, and hidden content. Structured data
-permits the interpretation of data content by applications. Unstructured data refers to
-digital information without a data structure or with a data structure that does not facilitate
-the development of rule sets to address the impact or classification level of the information
-conveyed by the data or the flow enforcement decisions. Unstructured data consists of
-bitmap objects that are inherently non-language-based (i.e., image, video, or audio files) and
-textual objects that are based on written or printed languages. Organizations can implement
-more than one security or privacy policy filter to meet information flow control objectives.
-Related Controls: None.
-```
-```
-(9) INFORMATION FLOW ENFORCEMENT | HUMAN REVIEWS
-Enforce the use of human reviews for [ Assignment: organization-defined information
-flows ] under the following conditions: [ Assignment: organization-defined conditions ].
-Discussion: Organizations define security or privacy policy filters for all situations where
-automated flow control decisions are possible. When a fully automated flow control decision
-is not possible, then a human review may be employed in lieu of or as a complement to
-automated security or privacy policy filtering. Human reviews may also be employed as
-deemed necessary by organizations.
-Related Controls: None.
-```
-```
-(10) INFORMATION FLOW ENFORCEMENT | ENABLE AND DISABLE SECURITY OR PRIVACY POLICY FILTERS
-Provide the capability for privileged administrators to enable and disable [ Assignment:
-organization-defined security or privacy policy filters ] under the following conditions:
-[ Assignment: organization-defined conditions ].
-Discussion: For example, as allowed by the system authorization, administrators can enable
-security or privacy policy filters to accommodate approved data types. Administrators also
-have the capability to select the filters that are executed on a specific data flow based on the
-type of data that is being transferred, the source and destination security domains, and
-other security or privacy relevant features, as needed.
-Related Controls: None.
-```
-```
-(11) INFORMATION FLOW ENFORCEMENT | CONFIGURATION OF SECURITY OR PRIVACY POLICY FILTERS
-Provide the capability for privileged administrators to configure [ Assignment:
-organization-defined security or privacy policy filters ] to support different security or
-privacy policies.
-Discussion: Documentation contains detailed information for configuring security or privacy
-policy filters. For example, administrators can configure security or privacy policy filters to
-include the list of inappropriate words that security or privacy policy mechanisms check in
-accordance with the definitions provided by organizations.
-Related Controls: None.
-```
+    <ins>Discussion</ins>: Metadata is information that describes the characteristics of data. Metadata can include structural metadata describing data structures or descriptive metadata describing data content. Enforcement of allowed information flows based on metadata enables simpler and more effective flow control. Organizations consider the trustworthiness of metadata regarding data accuracy (i.e., knowledge that the metadata values are correct with respect to the data), data integrity (i.e., protecting against unauthorized changes to metadata tags), and the binding of metadata to the data payload (i.e., employing sufficiently strong binding techniques with appropriate assurance).
 
-```
-_________________________________________________________________________________________________
-```
-This publication is available free of charge from:
+    <ins>Related Controls</ins>: AC-16, SI-7.
 
-https://doi.org/10.6028/NIST.SP.800
+* (7) INFORMATION FLOW ENFORCEMENT / ONE-WAY FLOW MECHANISMS<br>
+**Enforce one-way information flows through hardware-based flow control mechanisms.**
 
-- 53r5
+    <ins>Discussion</ins>: One-way flow mechanisms may also be referred to as a unidirectional network, unidirectional security gateway, or data diode. One-way flow mechanisms can be used to prevent data from being exported from a higher impact or classified domain or system while permitting data from a lower impact or unclassified domain or system to be imported.
 
-```
-(12) INFORMATION FLOW ENFORCEMENT | DATA TYPE IDENTIFIERS
-When transferring information between different security domains, use [ Assignment:
-organization-defined data type identifiers ] to validate data essential for information flow
-decisions.
-Discussion: Data type identifiers include filenames, file types, file signatures or tokens, and
-multiple internal file signatures or tokens. Systems only allow transfer of data that is
-compliant with data type format specifications. Identification and validation of data types is
-based on defined specifications associated with each allowed data format. The filename and
-number alone are not used for data type identification. Content is validated syntactically and
-semantically against its specification to ensure that it is the proper data type.
-Related Controls: None.
-```
-```
-(13) INFORMATION FLOW ENFORCEMENT | DECOMPOSITION INTO POLICY-RELEVANT SUBCOMPONENTS
-When transferring information between different security domains, decompose
-information into [ Assignment: organization-defined policy-relevant subcomponents ] for
-submission to policy enforcement mechanisms.
-Discussion: Decomposing information into policy-relevant subcomponents prior to
-information transfer facilitates policy decisions on source, destination, certificates,
-classification, attachments, and other security- or privacy-related component differentiators.
-Policy enforcement mechanisms apply filtering, inspection, and/or sanitization rules to the
-policy-relevant subcomponents of information to facilitate flow enforcement prior to
-transferring such information to different security domains.
-Related Controls: None.
-```
-```
-(14) INFORMATION FLOW ENFORCEMENT | SECURITY OR PRIVACY POLICY FILTER CONSTRAINTS
-When transferring information between different security domains, implement
-[ Assignment: organization-defined security or privacy policy filters ] requiring fully
-enumerated formats that restrict data structure and content.
-Discussion: Data structure and content restrictions reduce the range of potential malicious
-or unsanctioned content in cross-domain transactions. Security or privacy policy filters that
-restrict data structures include restricting file sizes and field lengths. Data content policy
-filters include encoding formats for character sets, restricting character data fields to only
-contain alpha-numeric characters, prohibiting special characters, and validating schema
-structures.
-Related Controls: None.
-```
-```
-(15) INFORMATION FLOW ENFORCEMENT | DETECTION OF UNSANCTIONED INFORMATION
-When transferring information between different security domains, examine the
-information for the presence of [ Assignment: organization-defined unsanctioned
-information ] and prohibit the transfer of such information in accordance with the
-[ Assignment: organization-defined security or privacy policy ].
-Discussion: Unsanctioned information includes malicious code, information that is
-inappropriate for release from the source network, or executable code that could disrupt or
-harm the services or systems on the destination network.
-Related Controls: SI-3.
-```
-```
-(16) INFORMATION FLOW ENFORCEMENT | INFORMATION TRANSFERS ON INTERCONNECTED SYSTEMS
-[Withdrawn: Incorporated into AC-4.]
-```
-```
-(17) INFORMATION FLOW ENFORCEMENT | DOMAIN AUTHENTICATION
-```
+    <ins>Related Controls</ins>: None.
 
-```
-_________________________________________________________________________________________________
-```
-This publication is available free of charge from:
+* (8) INFORMATION FLOW ENFORCEMENT / SECURITY AND PRIVACY POLICY FILTERS<br>
+    * **(a) Enforce information flow control using [ _Assignment: organization-defined security or privacy policy filters_ ] as a basis for flow control decisions for [ _Assignment: organization-defined information flows_ ]; and**
+    * **(b) [ _Selection (one or more): Block; Strip; Modify; Quarantine_ ] data after a filter processing failure in accordance with [ _Assignment: organization-defined security or privacy policy_ ].**
 
-https://doi.org/10.6028/NIST.SP.800
+    <ins>Discussion</ins>: Organization-defined security or privacy policy filters can address data structures and content. For example, security or privacy policy filters for data structures can check for maximum file lengths, maximum field sizes, and data/file types (for structured and unstructured data). Security or privacy policy filters for data content can check for specific words, enumerated values or data value ranges, and hidden content. Structured data permits the interpretation of data content by applications. Unstructured data refers to digital information without a data structure or with a data structure that does not facilitate the development of rule sets to address the impact or classification level of the information conveyed by the data or the flow enforcement decisions. Unstructured data consists of bitmap objects that are inherently non-language-based (i.e., image, video, or audio files) and textual objects that are based on written or printed languages. Organizations can implement more than one security or privacy policy filter to meet information flow control objectives.
 
-- 53r5
+    <ins>Related Controls<ins>: None.
 
-```
-Uniquely identify and authenticate source and destination points by [ Selection (one or
-more): organization, system, application, service, individual ] for information transfer.
-Discussion: Attribution is a critical component of a security and privacy concept of
-operations. The ability to identify source and destination points for information flowing
-within systems allows the forensic reconstruction of events and encourages policy
-compliance by attributing policy violations to specific organizations or individuals. Successful
-domain authentication requires that system labels distinguish among systems, organizations,
-and individuals involved in preparing, sending, receiving, or disseminating information.
-Attribution also allows organizations to better maintain the lineage of personally identifiable
-information processing as it flows through systems and can facilitate consent tracking, as
-well as correction, deletion, or access requests from individuals.
-Related Controls: IA-2, IA -3, IA -9.
-```
-```
-(18) INFORMATION FLOW ENFORCEMENT | SECURITY ATTRIBUTE BINDING
-[Withdrawn: Incorporated into AC-16.]
-```
-```
-(19) INFORMATION FLOW ENFORCEMENT | VALIDATION OF METADATA
-When transferring information between different security domains, implement
-[ Assignment: organization-defined security or privacy policy filters ] on metadata.
-Discussion: All information (including metadata and the data to which the metadata applies)
-is subject to filtering and inspection. Some organizations distinguish between metadata and
-data payloads (i.e., only the data to which the metadata is bound). Other organizations do
-not make such distinctions and consider metadata and the data to which the metadata
-applies to be part of the payload.
-Related Controls: None.
-```
-```
-(20) INFORMATION FLOW ENFORCEMENT | APPROVED SOLUTIONS
-Employ [ Assignment: organization-defined solutions in approved configurations ] to control
-the flow of [ Assignment: organization-defined information ] across security domains.
-Discussion: Organizations define approved solutions and configurations in cross-domain
-policies and guidance in accordance with the types of information flows across classification
-boundaries. The National Security Agency (NSA) National Cross Domain Strategy and
-Management Office provides a listing of approved cross-domain solutions. Contact
-ncdsmo@nsa.gov for more information.
-Related Controls: None.
-```
-```
-(21) INFORMATION FLOW ENFORCEMENT | PHYSICAL OR LOGICAL SEPARATION OF INFORMATION FLOWS
-Separate information flows logically or physically using [ Assignment: organization-defined
-mechanisms and/or techniques ] to accomplish [ Assignment: organization-defined required
-separations by types of information ].
-Discussion: Enforcing the separation of information flows associated with defined types of
-data can enhance protection by ensuring that information is not commingled while in transit
-and by enabling flow control by transmission paths that are not otherwise achievable. Types
-of separable information include inbound and outbound communications traffic, service
-requests and responses, and information of differing security impact or classification levels.
-Related Controls: SC-32.
-```
-```
-(22) INFORMATION FLOW ENFORCEMENT | ACCESS ONLY
-Provide access from a single device to computing platforms, applications, or data residing
-in multiple different security domains, while preventing information flow between the
-different security domains.
-```
+* (9) INFORMATION FLOW ENFORCEMENT / HUMAN REVIEWS<br>
+**Enforce the use of human reviews for [ _Assignment: organization-defined information flows_ ] under the following conditions: [ _Assignment: organization-defined conditions_ ].**
 
-```
-_________________________________________________________________________________________________
-```
-This publication is available free of charge from:
+    <ins>Discussion</ins>: Organizations define security or privacy policy filters for all situations where automated flow control decisions are possible. When a fully automated flow control decision is not possible, then a human review may be employed in lieu of or as a complement to automated security or privacy policy filtering. Human reviews may also be employed as deemed necessary by organizations.
 
-https://doi.org/10.6028/NIST.SP.800
+    <ins>Related Controls</ins>: None.
 
-- 53r5
+* (10) INFORMATION FLOW ENFORCEMENT / ENABLE AND DISABLE SECURITY OR PRIVACY POLICY FILTERS<br>
+**Provide the capability for privileged administrators to enable and disable [ _Assignment: organization-defined security or privacy policy filters_ ] under the following conditions: [ _Assignment: organization-defined conditions_ ].**
 
-```
-Discussion: The system provides a capability for users to access each connected security
-domain without providing any mechanisms to allow users to transfer data or information
-between the different security domains. An example of an access-only solution is a terminal
-that provides a user access to information with different security classifications while
-assuredly keeping the information separate.
-Related Controls: None.
-```
-```
-(23) INFORMATION FLOW ENFORCEMENT | MODIFY NON-RELEASABLE INFORMATION
-When transferring information between different security domains, modify non-releasable
-information by implementing [ Assignment: organization-defined modification action ].
-Discussion: Modifying non-releasable information can help prevent a data spill or attack
-when information is transferred across security domains. Modification actions include
-masking, permutation, alteration, removal, or redaction.
-Related Controls: None.
-```
-```
-(24) INFORMATION FLOW ENFORCEMENT | INTERNAL NORMALIZED FORMAT
-When transferring information between different security domains, parse incoming data
-into an internal normalized format and regenerate the data to be consistent with its
-intended specification.
-Discussion: Converting data into normalized forms is one of most of effective mechanisms
-to stop malicious attacks and large classes of data exfiltration.
-Related Controls: None.
-```
-```
-(25) INFORMATION FLOW ENFORCEMENT | DATA SANITIZATION
-When transferring information between different security domains, sanitize data to
-minimize [ Selection (one or more: delivery of malicious content, command and control of
-malicious code, malicious code augmentation, and steganography encoded data; spillage
-of sensitive information ] in accordance with [ Assignment: organization-defined policy ]].
-Discussion: Data sanitization is the process of irreversibly removing or destroying data
-stored on a memory device (e.g., hard drives, flash memory/solid state drives, mobile
-devices, CDs, and DVDs) or in hard copy form.
-Related Controls: MP-6.
-```
-```
-(26) INFORMATION FLOW ENFORCEMENT | AUDIT FILTERING ACTIONS
-When transferring information between different security domains, record and audit
-content filtering actions and results for the information being filtered.
-Discussion: Content filtering is the process of inspecting information as it traverses a cross-
-domain solution and determines if the information meets a predefined policy. Content
-filtering actions and the results of filtering actions are recorded for individual messages to
-ensure that the correct filter actions were applied. Content filter reports are used to assist in
-troubleshooting actions by, for example, determining why message content was modified
-and/or why it failed the filtering process. Audit events are defined in AU-2. Audit records are
-generated in AU-12.
-Related Controls: AU-2, AU-3, AU-12.
-```
-```
-(27) INFORMATION FLOW ENFORCEMENT | REDUNDANT/INDEPENDENT FILTERING MECHANISMS
-When transferring information between different security domains, implement content
-filtering solutions that provide redundant and independent filtering mechanisms for each
-data type.
-Discussion: Content filtering is the process of inspecting information as it traverses a cross-
-domain solution and determines if the information meets a predefined policy. Redundant
-```
+    <ins>Discussion</ins>: For example, as allowed by the system authorization, administrators can enable security or privacy policy filters to accommodate approved data types. Administrators also have the capability to select the filters that are executed on a specific data flow based on the type of data that is being transferred, the source and destination security domains, and other security or privacy relevant features, as needed.
 
-```
-_________________________________________________________________________________________________
-```
-This publication is available free of charge from:
+    <ins>Related Controls</ins>: None.
 
-https://doi.org/10.6028/NIST.SP.800
+* (11) INFORMATION FLOW ENFORCEMENT / CONFIGURATION OF SECURITY OR PRIVACY POLICY FILTERS<br>
+**Provide the capability for privileged administrators to configure [ _Assignment: organization-defined security or privacy policy filters_ ] to support different security or privacy policies.**
 
-- 53r5
+    <ins>Discussion</ins>: Documentation contains detailed information for configuring security or privacy policy filters. For example, administrators can configure security or privacy policy filters to include the list of inappropriate words that security or privacy policy mechanisms check in accordance with the definitions provided by organizations.
 
-```
-and independent content filtering eliminates a single point of failure filtering system.
-Independence is defined as the implementation of a content filter that uses a different code
-base and supporting libraries (e.g., two JPEG filters using different vendors’ JPEG libraries)
-and multiple, independent system processes.
-Related Controls: None.
-```
-```
-(28) INFORMATION FLOW ENFORCEMENT | LINEAR FILTER PIPELINES
-When transferring information between different security domains, implement a linear
-content filter pipeline that is enforced with discretionary and mandatory access controls.
-Discussion: Content filtering is the process of inspecting information as it traverses a cross-
-domain solution and determines if the information meets a predefined policy. The use of
-linear content filter pipelines ensures that filter processes are non-bypassable and always
-invoked. In general, the use of parallel filtering architectures for content filtering of a single
-data type introduces bypass and non-invocation issues.
-Related Controls: None.
-```
-```
-(29) INFORMATION FLOW ENFORCEMENT | FILTER ORCHESTRATION ENGINES
-When transferring information between different security domains, employ content filter
-orchestration engines to ensure that:
-(a) Content filtering mechanisms successfully complete execution without errors; and
-(b) Content filtering actions occur in the correct order and comply with [ Assignment:
-organization-defined policy ].
-Discussion: Content filtering is the process of inspecting information as it traverses a cross-
-domain solution and determines if the information meets a predefined security policy. An
-orchestration engine coordinates the sequencing of activities (manual and automated) in a
-content filtering process. Errors are defined as either anomalous actions or unexpected
-termination of the content filter process. This is not the same as a filter failing content due
-to non-compliance with policy. Content filter reports are a commonly used mechanism to
-ensure that expected filtering actions are completed successfully.
-Related Controls: None.
-```
-```
-(30) INFORMATION FLOW ENFORCEMENT | FILTER MECHANISMS USING MULTIPLE PROCESSES
-When transferring information between different security domains, implement content
-filtering mechanisms using multiple processes.
-Discussion: The use of multiple processes to implement content filtering mechanisms
-reduces the likelihood of a single point of failure.
-Related Controls: None.
-```
-```
-(31) INFORMATION FLOW ENFORCEMENT | FAILED CONTENT TRANSFER PREVENTION
-When transferring information between different security domains, prevent the transfer
-of failed content to the receiving domain.
-Discussion: Content that failed filtering checks can corrupt the system if transferred to the
-receiving domain.
-Related Controls: None.
-```
-```
-(32) INFORMATION FLOW ENFORCEMENT | PROCESS REQUIREMENTS FOR INFORMATION TRANSFER
-When transferring information between different security domains, the process that
-transfers information between filter pipelines:
-(a) Does not filter message content;
-(b) Validates filtering metadata;
-```
+    <ins>Related Controls</ins>: None.
 
-```
-_________________________________________________________________________________________________
-```
-This publication is available free of charge from:
+* (12) INFORMATION FLOW ENFORCEMENT / DATA TYPE IDENTIFIERS<br>
+**When transferring information between different security domains, use [ _Assignment: organization-defined data type identifiers_ ] to validate data essential for information flow decisions.**
 
-https://doi.org/10.6028/NIST.SP.800
+<ins>Discussion</ins>: Data type identifiers include filenames, file types, file signatures or tokens, and multiple internal file signatures or tokens. Systems only allow transfer of data that is compliant with data type format specifications. Identification and validation of data types is based on defined specifications associated with each allowed data format. The filename and number alone are not used for data type identification. Content is validated syntactically and semantically against its specification to ensure that it is the proper data type.
 
-- 53r5
+<ins>Related Controls</ins>: None.
 
-```
-(c) Ensures the content associated with the filtering metadata has successfully completed
-filtering; and
-(d) Transfers the content to the destination filter pipeline.
-Discussion: The processes transferring information between filter pipelines have minimum
-complexity and functionality to provide assurance that the processes operate correctly.
-Related Controls: None.
-References: [SP-800- 160 -1], [SP 800- 162 ], [SP 800-178], [ IR 8112].
-```
+* (13) INFORMATION FLOW ENFORCEMENT / DECOMPOSITION INTO POLICY-RELEVANT SUBCOMPONENTS<br>
+**When transferring information between different security domains, decompose information into [ _Assignment: organization-defined policy-relevant subcomponents_ ] for submission to policy enforcement mechanisms.**
+
+    <ins>Discussion</ins>: Decomposing information into policy-relevant subcomponents prior to information transfer facilitates policy decisions on source, destination, certificates, classification, attachments, and other security- or privacy-related component differentiators. Policy enforcement mechanisms apply filtering, inspection, and/or sanitization rules to the policy-relevant subcomponents of information to facilitate flow enforcement prior to transferring such information to different security domains.
+
+    <ins>Related Controls</ins>: None.
+
+* (14) INFORMATION FLOW ENFORCEMENT / SECURITY OR PRIVACY POLICY FILTER CONSTRAINTS<br>
+**When transferring information between different security domains, implement [ _Assignment: organization-defined security or privacy policy filters_ ] requiring fully enumerated formats that restrict data structure and content.**
+
+    <ins>Discussion</ins>: Data structure and content restrictions reduce the range of potential malicious or unsanctioned content in cross-domain transactions. Security or privacy policy filters that restrict data structures include restricting file sizes and field lengths. Data content policy filters include encoding formats for character sets, restricting character data fields to only contain alpha-numeric characters, prohibiting special characters, and validating schema structures.
+
+    <ins>Related Controls</ins>: None.
+
+* (15) INFORMATION FLOW ENFORCEMENT / DETECTION OF UNSANCTIONED INFORMATION<br>
+**When transferring information between different security domains, examine the information for the presence of [ _Assignment: organization-defined unsanctioned information_ ] and prohibit the transfer of such information in accordance with the [ _Assignment: organization-defined security or privacy policy_ ].**
+
+    <ins>Discussion</ins>: Unsanctioned information includes malicious code, information that is inappropriate for release from the source network, or executable code that could disrupt or harm the services or systems on the destination network.
+
+    <ins>Related Controls</ins>: SI-3.
+
+* (16) INFORMATION FLOW ENFORCEMENT / INFORMATION TRANSFERS ON INTERCONNECTED SYSTEMS<br>
+    [Withdrawn: Incorporated into AC-4.]
+
+* (17) INFORMATION FLOW ENFORCEMENT / DOMAIN AUTHENTICATION<br>
+**Uniquely identify and authenticate source and destination points by [ _Selection (one or more): organization, system, application, service, individual_ ] for information transfer.**
+
+    <ins>Discussion</ins>: Attribution is a critical component of a security and privacy concept of operations. The ability to identify source and destination points for information flowing within systems allows the forensic reconstruction of events and encourages policy compliance by attributing policy violations to specific organizations or individuals. Successful domain authentication requires that system labels distinguish among systems, organizations, and individuals involved in preparing, sending, receiving, or disseminating information. Attribution also allows organizations to better maintain the lineage of personally identifiable information processing as it flows through systems and can facilitate consent tracking, as well as correction, deletion, or access requests from individuals.
+
+    <ins>Related Controls</ins>: IA-2, IA -3, IA -9.
+
+* (18) INFORMATION FLOW ENFORCEMENT / SECURITY ATTRIBUTE BINDING<br>
+    [Withdrawn: Incorporated into AC-16.]
+
+* (19) INFORMATION FLOW ENFORCEMENT / VALIDATION OF METADATA<br>
+**When transferring information between different security domains, implement [ _Assignment: organization-defined security or privacy policy filters_ ] on metadata.**
+
+    <ins>Discussion</ins>: All information (including metadata and the data to which the metadata applies) is subject to filtering and inspection. Some organizations distinguish between metadata and data payloads (i.e., only the data to which the metadata is bound). Other organizations do not make such distinctions and consider metadata and the data to which the metadata applies to be part of the payload.
+
+    <ins>Related Controls</ins>: None.
+
+* (20) INFORMATION FLOW ENFORCEMENT / APPROVED SOLUTIONS<br>
+**Employ [ _Assignment: organization-defined solutions in approved configurations_ ] to control the flow of [ _Assignment: organization-defined information_ ] across security domains.**
+
+    <ins>Discussion</ins>: Organizations define approved solutions and configurations in cross-domain policies and guidance in accordance with the types of information flows across classification boundaries. The National Security Agency (NSA) National Cross Domain Strategy and Management Office provides a listing of approved cross-domain solutions. Contact ncdsmo@nsa.gov for more information.
+
+    <ins>Related Controls</ins>: None.
+
+* (21) INFORMATION FLOW ENFORCEMENT / PHYSICAL OR LOGICAL SEPARATION OF INFORMATION FLOWS<br>
+**Separate information flows logically or physically using [ _Assignment: organization-defined mechanisms and/or techniques_ ] to accomplish [ _Assignment: organization-defined required separations by types of information_ ].**
+
+    <ins>Discussion</ins>: Enforcing the separation of information flows associated with defined types of data can enhance protection by ensuring that information is not commingled while in transit and by enabling flow control by transmission paths that are not otherwise achievable. Types of separable information include inbound and outbound communications traffic, service requests and responses, and information of differing security impact or classification levels.
+
+    <ins>Related Controls</ins>: SC-32.
+
+* (22) INFORMATION FLOW ENFORCEMENT / ACCESS ONLY<br>
+**Provide access from a single device to computing platforms, applications, or data residing in multiple different security domains, while preventing information flow between the different security domains.**
+
+    <ins>Discussion</ins>: The system provides a capability for users to access each connected security domain without providing any mechanisms to allow users to transfer data or information between the different security domains. An example of an access-only solution is a terminal that provides a user access to information with different security classifications while assuredly keeping the information separate.
+    
+    <ins>Related Controls</ins>: None.
+
+* (23) INFORMATION FLOW ENFORCEMENT / MODIFY NON-RELEASABLE INFORMATION<br>
+**When transferring information between different security domains, modify non-releasable information by implementing [ _Assignment: organization-defined modification action_ ].**
+
+    <ins>Discussion</ins>: Modifying non-releasable information can help prevent a data spill or attack when information is transferred across security domains. Modification actions include masking, permutation, alteration, removal, or redaction.
+
+    <ins>Related Controls</ins>: None.
+
+* (24) INFORMATION FLOW ENFORCEMENT / INTERNAL NORMALIZED FORMAT<br>
+**When transferring information between different security domains, parse incoming data into an internal normalized format and regenerate the data to be consistent with its intended specification.**
+
+    <ins>Discussion</ins>: Converting data into normalized forms is one of most of effective mechanisms to stop malicious attacks and large classes of data exfiltration.
+
+    <ins>Related Controls</ins>: None.
+
+* (25) INFORMATION FLOW ENFORCEMENT / DATA SANITIZATION<br>
+**When transferring information between different security domains, sanitize data to minimize [ _Selection (one or more: delivery of malicious content, command and control of malicious code, malicious code augmentation, and steganography encoded data; spillage of sensitive information_ ] in accordance with [ _Assignment: organization-defined policy_ ]].**
+
+    <ins>Discussion</ins>: Data sanitization is the process of irreversibly removing or destroying data stored on a memory device (e.g., hard drives, flash memory/solid state drives, mobile devices, CDs, and DVDs) or in hard copy form.
+
+    <ins>Related Controls</ins>: MP-6.
+
+* (26) INFORMATION FLOW ENFORCEMENT / AUDIT FILTERING ACTIONS<br>
+**When transferring information between different security domains, record and audit content filtering actions and results for the information being filtered.**
+
+    <ins>Discussion</ins>: Content filtering is the process of inspecting information as it traverses a cross- domain solution and determines if the information meets a predefined policy. Content filtering actions and the results of filtering actions are recorded for individual messages to ensure that the correct filter actions were applied. Content filter reports are used to assist in troubleshooting actions by, for example, determining why message content was modified and/or why it failed the filtering process. Audit events are defined in AU-2. Audit records are generated in AU-12.
+
+    <ins>Related Controls</ins>: AU-2, AU-3, AU-12.
+
+* (27) INFORMATION FLOW ENFORCEMENT / REDUNDANT/INDEPENDENT FILTERING MECHANISMS<br>
+**When transferring information between different security domains, implement content filtering solutions that provide redundant and independent filtering mechanisms for each data type.**
+
+    <ins>Discussion</ins>: Content filtering is the process of inspecting information as it traverses a cross- domain solution and determines if the information meets a predefined policy. Redundant and independent content filtering eliminates a single point of failure filtering system. Independence is defined as the implementation of a content filter that uses a different code base and supporting libraries (e.g., two JPEG filters using different vendors’ JPEG libraries) and multiple, independent system processes.
+
+    <ins>Related Controls</ins>: None.
+
+* (28) INFORMATION FLOW ENFORCEMENT / LINEAR FILTER PIPELINES<br>
+**When transferring information between different security domains, implement a linear content filter pipeline that is enforced with discretionary and mandatory access controls.**
+
+    <ins>Discussion</ins>: Content filtering is the process of inspecting information as it traverses a cross- domain solution and determines if the information meets a predefined policy. The use of linear content filter pipelines ensures that filter processes are non-bypassable and always invoked. In general, the use of parallel filtering architectures for content filtering of a single data type introduces bypass and non-invocation issues.
+
+    <ins>Related Controls</ins>: None.
+
+* (29) INFORMATION FLOW ENFORCEMENT / FILTER ORCHESTRATION ENGINES<br>
+**When transferring information between different security domains, employ content filter orchestration engines to ensure that:**<br>
+    * **(a) Content filtering mechanisms successfully complete execution without errors; and**<br>
+    * **(b) Content filtering actions occur in the correct order and comply with [ _Assignment: organization-defined policy_ ].**
+
+    <ins>Discussion</ins>: Content filtering is the process of inspecting information as it traverses a cross- domain solution and determines if the information meets a predefined security policy. An orchestration engine coordinates the sequencing of activities (manual and automated) in a content filtering process. Errors are defined as either anomalous actions or unexpected termination of the content filter process. This is not the same as a filter failing content due to non-compliance with policy. Content filter reports are a commonly used mechanism to ensure that expected filtering actions are completed successfully.
+
+    <ins>Related Controls</ins>: None.
+
+* (30) INFORMATION FLOW ENFORCEMENT / FILTER MECHANISMS USING MULTIPLE PROCESSES<br>
+**When transferring information between different security domains, implement content filtering mechanisms using multiple processes.**
+
+    <ins>Discussion</ins>: The use of multiple processes to implement content filtering mechanisms reduces the likelihood of a single point of failure.
+
+    <ins>Related Controls</ins>: None.
+
+* (31) INFORMATION FLOW ENFORCEMENT / FAILED CONTENT TRANSFER PREVENTION<br>
+**When transferring information between different security domains, prevent the transfer of failed content to the receiving domain.**
+
+    <ins>Discussion</ins>: Content that failed filtering checks can corrupt the system if transferred to the receiving domain.
+
+    <ins>Related Controls</ins>: None.
+
+* (32) INFORMATION FLOW ENFORCEMENT / PROCESS REQUIREMENTS FOR INFORMATION TRANSFER<br>
+**When transferring information between different security domains, the process that transfers information between filter pipelines:**
+    * **(a) Does not filter message content;**
+    * **(b) Validates filtering metadata;**
+    * **(c) Ensures the content associated with the filtering metadata has successfully completed filtering; and**
+    * **(d) Transfers the content to the destination filter pipeline.**
+
+    <ins>Discussion</ins>: The processes transferring information between filter pipelines have minimum complexity and functionality to provide assurance that the processes operate correctly.
+
+    <ins>Related Controls</ins>: None.
+<ins>References</ins>: [SP-800- 160 -1], [SP 800- 162 ], [SP 800-178], [ IR 8112].
