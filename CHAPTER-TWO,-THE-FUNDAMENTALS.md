@@ -40,16 +40,16 @@ Security and privacy controls described in this publication have a well-defined 
     </td>
   </tr>
   <tr>
-    <td style="background-color:#bad1e0">
+    <td style="background-color:#879ec9">
 <span style="color:#000000">ID</span>
     </td>
-    <td colspan="2" style="background-color:#bad1e0">
+    <td colspan="2" style="background-color:#879ec9">
 <span style="color:#000000">FAMILY</span>
     </td>
-    <td style="background-color:#bad1e0">
+    <td style="background-color:#879ec9">
 <span style="color:#000000">ID</span>
     </td>
-    <td colspan="2" style="background-color:#bad1e0">
+    <td colspan="2" style="background-color:#879ec9">
 <span style="color:#000000">FAMILY</span>
     </td>
   </tr>
