@@ -2,8 +2,8 @@
 **AC-1 POLICY AND PROCEDURES**<br>
 <ins>Control:</ins>
 * A1
-    * A-1
-        * A-1-2
+    - A-1
+        - A-1-2
 a. Develop, document, and disseminate to [ Assignment: organization-defined personnel or
 roles ]:
 
