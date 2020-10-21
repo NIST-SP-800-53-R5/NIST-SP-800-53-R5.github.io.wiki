@@ -41,7 +41,7 @@
     <ins>Discussion</ins>: Management of temporary and emergency accounts includes the removal or disabling of such accounts automatically after a predefined time period rather than at the convenience of the system administrator. Automatic removal or disabling of accounts provides a more consistent implementation.<br>
     <ins>Related Controls</ins>: None.
 
-    * (3) ACCOUNT MANAGEMENT | DISABLE ACCOUNTS
+    * (3) ACCOUNT MANAGEMENT | DISABLE ACCOUNTS<br>
     **Disable accounts within [ _Assignment: organization-defined time period_ ] when the accounts:**
         * **(a) Have expired;**
         * **(b) Are no longer associated with a user or individual;**
@@ -51,10 +51,10 @@
         <ins>Discussion</ins>: Disabling expired, inactive, or otherwise anomalous accounts supports the concepts of least privilege and least functionality which reduce the attack surface of the system.<br>
         <ins>Related Controls</ins>: None.<br>
 
-* (4) ACCOUNT MANAGEMENT | AUTOMATED AUDIT ACTIONS
-**Automatically audit account creation, modification, enabling, disabling, and removal actions.**
-<ins>Discussion</ins>: Account management audit records are defined in accordance with AU-2 and reviewed, analyzed, and reported in accordance with AU-6.
-<ins>Related Controls</ins>: AU-2, AU-6.
+    * (4) ACCOUNT MANAGEMENT | AUTOMATED AUDIT ACTIONS<br>
+    **Automatically audit account creation, modification, enabling, disabling, and removal actions.**<br>
+    <ins>Discussion</ins>: Account management audit records are defined in accordance with AU-2 and reviewed, analyzed, and reported in accordance with AU-6.<br>
+    <ins>Related Controls</ins>: AU-2, AU-6.<br>
 
 * (5) ACCOUNT MANAGEMENT | INACTIVITY LOGOUT
 **Require that users log out when [ _Assignment: organization-defined time period of expected inactivity or description of when to log out_ ].**
