@@ -82,27 +82,36 @@
 
         <ins>Related Controls</ins>: AC-16.
 
-* (9) ACCOUNT MANAGEMENT | RESTRICTIONS ON USE OF SHARED AND GROUP ACCOUNTS
-**Only permit the use of shared and group accounts that meet [ _Assignment: organization-defined conditions for establishing shared and group accounts_ ].**
-<ins>Discussion</ins>: Before permitting the use of shared or group accounts, organizations consider the increased risk due to the lack of accountability with such accounts.
-<ins>Related Controls</ins>: None.
+    * (9) ACCOUNT MANAGEMENT | RESTRICTIONS ON USE OF SHARED AND GROUP ACCOUNTS<br>
+    **Only permit the use of shared and group accounts that meet [ _Assignment: organization-defined conditions for establishing shared and group accounts_ ].**<br>
 
-* (10) ACCOUNT MANAGEMENT | SHARED AND GROUP ACCOUNT CREDENTIAL CHANGE
-[Withdrawn: Incorporated into AC-2k.]
+        <ins>Discussion</ins>: Before permitting the use of shared or group accounts, organizations consider the increased risk due to the lack of accountability with such accounts.<br>
 
-* (11) ACCOUNT MANAGEMENT | USAGE CONDITIONS
-**Enforce [ _Assignment: organization-defined circumstances and/or usage conditions_ ] for [ _Assignment: organization-defined system accounts_ ].**
-<ins>Discussion</ins>: Specifying and enforcing usage conditions helps to enforce the principle of least privilege, increase user accountability, and enable effective account monitoring. Account monitoring includes alerts generated if the account is used in violation of organizational parameters. Organizations can describe specific conditions or circumstances under which system accounts can be used, such as by restricting usage to certain days of the week, time of day, or specific durations of time.
-<ins>Related Controls</ins>: None.
+        <ins>Related Controls</ins>: None.<br>
 
-* (12) ACCOUNT MANAGEMENT | ACCOUNT MONITORING FOR ATYPICAL USAGE
-    * **(a) Monitor system accounts for [ _Assignment: organization-defined atypical usage_ ]; and**
-    * **(b) Report atypical usage of system accounts to [ _Assignment: organization-defined personnel or roles_ ].**
-<ins>Discussion</ins>: Atypical usage includes accessing systems at certain times of the day or from locations that are not consistent with the normal usage patterns of individuals. Monitoring for atypical usage may reveal rogue behavior by individuals or an attack in progress. Account monitoring may inadvertently create privacy risks since data collected to identify atypical usage may reveal previously unknown information about the behavior of individuals. Organizations assess and document privacy risks from monitoring accounts for atypical usage in their privacy impact assessment and make determinations that are in alignment with their privacy program plan.
-<ins>Related Controls</ins>: AU-6, AU-7, CA-7, IR -8, SI-4.
+    * (10) ACCOUNT MANAGEMENT | SHARED AND GROUP ACCOUNT CREDENTIAL CHANGE<br>
+    [Withdrawn: Incorporated into AC-2k.]
 
-* (13) ACCOUNT MANAGEMENT | DISABLE ACCOUNTS FOR HIGH-RISK INDIVIDUALS
-**Disable accounts of individuals within [ _Assignment: organization-defined time period_ ] of discovery of [ _Assignment: organization-defined significant risks_ ].**
-<ins>Discussion</ins>: Users who pose a significant security and/or privacy risk include individuals for whom reliable evidence indicates either the intention to use authorized access to systems to cause harm or through whom adversaries will cause harm. Such harm includes adverse impacts to organizational operations, organizational assets, individuals, other organizations, or the Nation. Close coordination among system administrators, legal staff, human resource managers, and authorizing officials is essential when disabling system accounts for high-risk individuals.
-<ins>Related Controls</ins>: AU-6, SI-4.
-References: [SP 800-162], [SP 800-178], [SP 800-192].
+    * (11) ACCOUNT MANAGEMENT | USAGE CONDITIONS<br>
+    **Enforce [ _Assignment: organization-defined circumstances and/or usage conditions_ ] for [ _Assignment: organization-defined system accounts_ ].**<br>
+
+        <ins>Discussion</ins>: Specifying and enforcing usage conditions helps to enforce the principle of least privilege, increase user accountability, and enable effective account monitoring. Account monitoring includes alerts generated if the account is used in violation of organizational parameters. Organizations can describe specific conditions or circumstances under which system accounts can be used, such as by restricting usage to certain days of the week, time of day, or specific durations of time.
+
+        <ins>Related Controls</ins>: None.<br>
+
+    * (12) ACCOUNT MANAGEMENT | ACCOUNT MONITORING FOR ATYPICAL USAGE<br>
+        * **(a) Monitor system accounts for [ _Assignment: organization-defined atypical usage_ ]; and**<br>
+        * **(b) Report atypical usage of system accounts to [ _Assignment: organization-defined personnel or roles_ ].**<br>
+
+        <ins>Discussion</ins>: Atypical usage includes accessing systems at certain times of the day or from locations that are not consistent with the normal usage patterns of individuals. Monitoring for atypical usage may reveal rogue behavior by individuals or an attack in progress. Account monitoring may inadvertently create privacy risks since data collected to identify atypical usage may reveal previously unknown information about the behavior of individuals. Organizations assess and document privacy risks from monitoring accounts for atypical usage in their privacy impact assessment and make determinations that are in alignment with their privacy program plan.<br>
+
+        <ins>Related Controls</ins>: AU-6, AU-7, CA-7, IR -8, SI-4.<br>
+
+    * (13) ACCOUNT MANAGEMENT | DISABLE ACCOUNTS FOR HIGH-RISK INDIVIDUALS<br>
+    **Disable accounts of individuals within [ _Assignment: organization-defined time period_ ] of discovery of [ _Assignment: organization-defined significant risks_ ].**<br>
+
+        <ins>Discussion</ins>: Users who pose a significant security and/or privacy risk include individuals for whom reliable evidence indicates either the intention to use authorized access to systems to cause harm or through whom adversaries will cause harm. Such harm includes adverse impacts to organizational operations, organizational assets, individuals, other organizations, or the Nation. Close coordination among system administrators, legal staff, human resource managers, and authorizing officials is essential when disabling system accounts for high-risk individuals.<br>
+
+        <ins>Related Controls</ins>: AU-6, SI-4.<br>
+
+    References: [SP 800-162], [SP 800-178], [SP 800-192].
