@@ -5,7 +5,7 @@
 * a. Develop, document, and disseminate to [ Assignment: organization-defined personnel or
 roles ]:
 
-    * 1. [ _Selection (one or more): organization-level; mission/business process-level; system-level_] access control policy that:
+    - 1. [ _Selection (one or more): organization-level; mission/business process-level; system-level_] access control policy that:
         * (a) Addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance; and
         * (b) Is consistent with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines; and
     * 2. Procedures to facilitate the implementation of the access control policy and the associated access controls;
