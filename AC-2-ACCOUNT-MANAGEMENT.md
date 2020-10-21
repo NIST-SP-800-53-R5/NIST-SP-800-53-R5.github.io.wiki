@@ -46,7 +46,7 @@
         * **(a) Have expired;**
         * **(b) Are no longer associated with a user or individual;**
         * **(c) Are in violation of organizational policy; or**
-        * **(d) Have been inactive for [ _Assignment: organization-defined time period_ ].**
+        * **(d) Have been inactive for [ _Assignment: organization-defined time period_ ].**<br>
      <ins>Discussion</ins>: Disabling expired, inactive, or otherwise anomalous accounts supports the concepts of least privilege and least functionality which reduce the attack surface of the system.<br>
      <ins>Related Controls</ins>: None.<br>
 
