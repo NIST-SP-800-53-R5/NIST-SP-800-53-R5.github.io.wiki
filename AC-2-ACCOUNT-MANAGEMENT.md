@@ -75,10 +75,12 @@
         <ins>Discussion</ins>: Privileged roles are organization-defined roles assigned to individuals that allow those individuals to perform certain security-relevant functions that ordinary users are not authorized to perform. Privileged roles include key management, account management, database administration, system and network administration, and web administration. A role-based access scheme organizes permitted system access and privileges into roles. In contrast, an attribute-based access scheme specifies allowed system access and privileges based on attributes.<br>
         <ins>Related Controls</ins>: None.<br>
 
-* (8) ACCOUNT MANAGEMENT | DYNAMIC ACCOUNT MANAGEMENT
-**Create, activate, manage, and deactivate [ _Assignment: organization- defined system accounts_ ] dynamically.**
-<ins>Discussion</ins>: Approaches for dynamically creating, activating, managing, and deactivating system accounts rely on automatically provisioning the accounts at runtime for entities that were previously unknown. Organizations plan for the dynamic management, creation, activation, and deactivation of system accounts by establishing trust relationships, business rules, and mechanisms with appropriate authorities to validate related authorizations and privileges.
-<ins>Related Controls</ins>: AC-16.
+    * (8) ACCOUNT MANAGEMENT | DYNAMIC ACCOUNT MANAGEMENT<br>
+    **Create, activate, manage, and deactivate [ _Assignment: organization- defined system accounts_ ] dynamically.**<br>
+
+    <ins>Discussion</ins>: Approaches for dynamically creating, activating, managing, and deactivating system accounts rely on automatically provisioning the accounts at runtime for entities that were previously unknown. Organizations plan for the dynamic management, creation, activation, and deactivation of system accounts by establishing trust relationships, business rules, and mechanisms with appropriate authorities to validate related authorizations and privileges.<br>
+
+    <ins>Related Controls</ins>: AC-16.
 
 * (9) ACCOUNT MANAGEMENT | RESTRICTIONS ON USE OF SHARED AND GROUP ACCOUNTS
 **Only permit the use of shared and group accounts that meet [ _Assignment: organization-defined conditions for establishing shared and group accounts_ ].**
