@@ -77,9 +77,9 @@ information.
 
     <ins>Discussion</ins>: Role-based access control (RBAC) is an access control policy that enforces access to objects and system functions based on the defined role (i.e., job function) of the subject. Organizations can create specific roles based on job functions and the authorizations (i.e., privileges) to perform needed operations on the systems associated with the organization- defined roles. When users are assigned to specific roles, they inherit the authorizations or privileges defined for those roles. RBAC simplifies privilege administration for organizations because privileges are not assigned directly to every user (which can be a large number of individuals) but are instead acquired through role assignments. RBAC can also increase privacy and security risk if individuals assigned to a role are given access to information beyond what they need to support organizational missions or business functions. RBAC can be implemented as a mandatory or discretionary form of access control. For organizations implementing RBAC with mandatory access controls, the requirements in AC-3(3) define the scope of the subjects and objects covered by the policy.<br>
 
-<ins>Related Controls</ins>: None.<br>
+    <ins>Related Controls</ins>: None.<br>
 
-(8) ACCESS ENFORCEMENT / REVOCATION OF ACCESS AUTHORIZATIONS<br>
+* (8) ACCESS ENFORCEMENT / REVOCATION OF ACCESS AUTHORIZATIONS<br>
 **Enforce the revocation of access authorizations resulting from changes to the security attributes of subjects and objects based on [ _Assignment: organization-defined rules governing the timing of revocations of access authorizations_ ].**<br>
 
     <ins>Discussion</ins>: Revocation of access rules may differ based on the types of access revoked. For example, if a subject (i.e., user or process acting on behalf of a user) is removed from a group, access may not be revoked until the next time the object is opened or the next time the subject attempts to access the object. Revocation based on changes to security labels may take effect immediately. Organizations provide alternative approaches on how to make revocations immediate if systems cannot provide such capability and immediate revocation is necessary.<br>
