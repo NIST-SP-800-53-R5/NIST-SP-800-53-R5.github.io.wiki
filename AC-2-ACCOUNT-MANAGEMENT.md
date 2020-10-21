@@ -71,6 +71,7 @@
         * **(b) Monitor privileged role or attribute assignments;**<br>
         * **(c) Monitor changes to roles or attributes; and**<br>
         * **(d) Revoke access when privileged role or attribute assignments are no longer appropriate.**<br>
+
         <ins>Discussion</ins>: Privileged roles are organization-defined roles assigned to individuals that allow those individuals to perform certain security-relevant functions that ordinary users are not authorized to perform. Privileged roles include key management, account management, database administration, system and network administration, and web administration. A role-based access scheme organizes permitted system access and privileges into roles. In contrast, an attribute-based access scheme specifies allowed system access and privileges based on attributes.<br>
         <ins>Related Controls</ins>: None.<br>
 
