@@ -92,9 +92,9 @@ SA- 17 , SC-4, SC-7, SC-16, SC-31.
 * (12) INFORMATION FLOW ENFORCEMENT / DATA TYPE IDENTIFIERS<br>
 **When transferring information between different security domains, use [ _Assignment: organization-defined data type identifiers_ ] to validate data essential for information flow decisions.**
 
-<ins>Discussion</ins>: Data type identifiers include filenames, file types, file signatures or tokens, and multiple internal file signatures or tokens. Systems only allow transfer of data that is compliant with data type format specifications. Identification and validation of data types is based on defined specifications associated with each allowed data format. The filename and number alone are not used for data type identification. Content is validated syntactically and semantically against its specification to ensure that it is the proper data type.
+    <ins>Discussion</ins>: Data type identifiers include filenames, file types, file signatures or tokens, and multiple internal file signatures or tokens. Systems only allow transfer of data that is compliant with data type format specifications. Identification and validation of data types is based on defined specifications associated with each allowed data format. The filename and number alone are not used for data type identification. Content is validated syntactically and semantically against its specification to ensure that it is the proper data type.
 
-<ins>Related Controls</ins>: None.
+    <ins>Related Controls</ins>: None.
 
 * (13) INFORMATION FLOW ENFORCEMENT / DECOMPOSITION INTO POLICY-RELEVANT SUBCOMPONENTS<br>
 **When transferring information between different security domains, decompose information into [ _Assignment: organization-defined policy-relevant subcomponents_ ] for submission to policy enforcement mechanisms.**
