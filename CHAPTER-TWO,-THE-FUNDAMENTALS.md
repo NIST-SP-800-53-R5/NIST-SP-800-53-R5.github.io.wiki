@@ -69,62 +69,6 @@ Security and privacy controls described in this publication have a well-defined 
   </tr>
   <tr>
     <td style="background-color:#bad1e0">
-<span style="color:#000000">AC</span>
-    </td>
-    <td colspan="2" style="background-color:#bad1e0">
-<span style="color:#000000">Access Control</span>
-    </td>
-    <td style="background-color:#bad1e0">
-<span style="color:#000000">PE</span>
-    </td>
-    <td colspan="2" style="background-color:#bad1e0">
-<span style="color:#000000">Physical and Environmental Protection</span>
-    </td>
-  </tr>
-  <tr>
-    <td style="background-color:#bad1e0">
-<span style="color:#000000">AC</span>
-    </td>
-    <td colspan="2" style="background-color:#bad1e0">
-<span style="color:#000000">Access Control</span>
-    </td>
-    <td style="background-color:#bad1e0">
-<span style="color:#000000">PE</span>
-    </td>
-    <td colspan="2" style="background-color:#bad1e0">
-<span style="color:#000000">Physical and Environmental Protection</span>
-    </td>
-  </tr>
-  <tr>
-    <td style="background-color:#bad1e0">
-<span style="color:#000000">AC</span>
-    </td>
-    <td colspan="2" style="background-color:#bad1e0">
-<span style="color:#000000">Access Control</span>
-    </td>
-    <td style="background-color:#bad1e0">
-<span style="color:#000000">PE</span>
-    </td>
-    <td colspan="2" style="background-color:#bad1e0">
-<span style="color:#000000">Physical and Environmental Protection</span>
-    </td>
-  </tr>
-  <tr>
-    <td style="background-color:#bad1e0">
-<span style="color:#000000">AC</span>
-    </td>
-    <td colspan="2" style="background-color:#bad1e0">
-<span style="color:#000000">Access Control</span>
-    </td>
-    <td style="background-color:#bad1e0">
-<span style="color:#000000">PE</span>
-    </td>
-    <td colspan="2" style="background-color:#bad1e0">
-<span style="color:#000000">Physical and Environmental Protection</span>
-    </td>
-  </tr>
-  <tr>
-    <td style="background-color:#bad1e0">
 <span style="color:#000000">AT</span>
     </td>
     <td colspan="2" style="background-color:#bad1e0">
