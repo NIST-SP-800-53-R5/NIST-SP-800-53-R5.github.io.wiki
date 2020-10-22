@@ -12,7 +12,7 @@
 <ins>Control Enhancements</ins>:
 
 * (1) INFORMATION SHARING / AUTOMATED DECISION SUPPORT<br>
-**Employ [ _Assignment: organization-defined automated mechanisms_ ] to enforce information-sharing decisions by authorized users based on access authorizations of sharing partners and access restrictions on information to be shared. **
+Employ [ _Assignment: organization-defined automated mechanisms_ ] to enforce information-sharing decisions by authorized users based on access authorizations of sharing partners and access restrictions on information to be shared.
 
     <ins>Discussion</ins>: Automated mechanisms are used to enforce information sharing decisions.
 
