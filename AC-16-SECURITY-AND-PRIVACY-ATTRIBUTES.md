@@ -23,7 +23,7 @@ Organizations can define the types of attributes needed for systems to support m
 
     <ins>Discussion</ins>: Dynamic association of attributes is appropriate whenever the security or privacy characteristics of information change over time. Attributes may change due to information aggregation issues (i.e., characteristics of individual data elements are different from the combined elements), changes in individual access authorizations (i.e., privileges), changes in the security category of information, or changes in security or privacy policies. Attributes may also change situationally.
 
-<ins>Related Controls</ins>: None.
+    <ins>Related Controls</ins>: None.
 
 * (2) SECURITY AND PRIVACY ATTRIBUTES / ATTRIBUTE VALUE CHANGES BY AUTHORIZED INDIVIDUALS<br>
 **Provide authorized individuals (or processes acting on behalf of individuals) the capability to define or change the value of associated security and privacy attributes.**
