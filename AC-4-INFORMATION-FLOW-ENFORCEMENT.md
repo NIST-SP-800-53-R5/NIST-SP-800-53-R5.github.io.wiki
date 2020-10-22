@@ -233,4 +233,5 @@ SA- 17 , SC-4, SC-7, SC-16, SC-31.
     <ins>Discussion</ins>: The processes transferring information between filter pipelines have minimum complexity and functionality to provide assurance that the processes operate correctly.
 
     <ins>Related Controls</ins>: None.
+
 <ins>References</ins>: [SP-800- 160 -1], [SP 800- 162 ], [SP 800-178], [ IR 8112].
