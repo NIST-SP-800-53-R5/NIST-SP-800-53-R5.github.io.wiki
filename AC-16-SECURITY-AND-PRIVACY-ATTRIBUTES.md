@@ -21,7 +21,7 @@ Organizations can define the types of attributes needed for systems to support m
 * (1) SECURITY AND PRIVACY ATTRIBUTES / DYNAMIC ATTRIBUTE ASSOCIATION<br>
 **Dynamically associate security and privacy attributes with [ _Assignment: organization-defined subjects and objects_ ] in accordance with the following security and privacy policies as information is created and combined: [ _Assignment: organization-defined security and privacy policies_ ].**
 
-<ins>Discussion</ins>: Dynamic association of attributes is appropriate whenever the security or privacy characteristics of information change over time. Attributes may change due to information aggregation issues (i.e., characteristics of individual data elements are different from the combined elements), changes in individual access authorizations (i.e., privileges), changes in the security category of information, or changes in security or privacy policies. Attributes may also change situationally.
+    <ins>Discussion</ins>: Dynamic association of attributes is appropriate whenever the security or privacy characteristics of information change over time. Attributes may change due to information aggregation issues (i.e., characteristics of individual data elements are different from the combined elements), changes in individual access authorizations (i.e., privileges), changes in the security category of information, or changes in security or privacy policies. Attributes may also change situationally.
 
 <ins>Related Controls</ins>: None.
 
@@ -77,7 +77,7 @@ Maintain the association and integrity of [ _Assignment: organization-defined se
 * (9) SECURITY AND PRIVACY ATTRIBUTES / ATTRIBUTE REASSIGNMENT — REGRADING MECHANISMS<br>
 **Change security and privacy attributes associated with information only via regrading mechanisms validated using [ _Assignment: organization-defined techniques or procedures_ ].**
 
-<ins>Discussion</ins>: A regrading mechanism is a trusted process authorized to re-classify and re-label data in accordance with a defined policy exception. Validated regrading mechanisms are used by organizations to provide the requisite levels of assurance for attribute reassignment activities. The validation is facilitated by ensuring that regrading mechanisms are single purpose and of limited function. Since security and privacy attribute changes can directly affect policy enforcement actions, implementing trustworthy regrading mechanisms is necessary to help ensure that such mechanisms perform in a consistent and correct mode of operation.
+    <ins>Discussion</ins>: A regrading mechanism is a trusted process authorized to re-classify and re-label data in accordance with a defined policy exception. Validated regrading mechanisms are used by organizations to provide the requisite levels of assurance for attribute reassignment activities. The validation is facilitated by ensuring that regrading mechanisms are single purpose and of limited function. Since security and privacy attribute changes can directly affect policy enforcement actions, implementing trustworthy regrading mechanisms is necessary to help ensure that such mechanisms perform in a consistent and correct mode of operation.
 
     <ins>Related Controls</ins>: None.
 
