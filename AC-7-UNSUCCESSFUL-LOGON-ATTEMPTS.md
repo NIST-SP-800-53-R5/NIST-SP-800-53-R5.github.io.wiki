@@ -31,8 +31,8 @@
     * **(a) Allow the use of [ _Assignment: organization-defined authentication factors_ ] that are different from the primary authentication factors after the number of organization-defined consecutive invalid logon attempts have been exceeded; and**
     * **(b) Enforce a limit of [ _Assignment: organization-defined number_ ] consecutive invalid logon attempts through use of the alternative factors by a user during a [ _Assignment: organization-defined time period_ ].**
 
-    <ins>Discussion</ins>: The use of alternate authentication factors supports the objective of availability and allows a user who has inadvertently been locked out to use additional authentication factors to bypass the lockout.
+        <ins>Discussion</ins>: The use of alternate authentication factors supports the objective of availability and allows a user who has inadvertently been locked out to use additional authentication factors to bypass the lockout.
 
-    <ins>Related Controls</ins>: IA-3.
+        <ins>Related Controls</ins>: IA-3.
 
 References: [SP 800-63-3], [SP 800- 124 ].
