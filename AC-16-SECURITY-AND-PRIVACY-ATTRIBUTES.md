@@ -88,4 +88,4 @@ Maintain the association and integrity of [ _Assignment: organization-defined se
 
     <ins>Related Controls</ins>: None.
 
-    <ins>References</ins>: [OMB A-130], [FIPS 140-3], [FIPS 186-4], [SP 800-162 ], [SP 800-178 ].
+<ins>References</ins>: [OMB A-130], [FIPS 140-3], [FIPS 186-4], [SP 800-162 ], [SP 800-178 ].
