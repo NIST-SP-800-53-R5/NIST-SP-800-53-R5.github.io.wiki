@@ -35,4 +35,4 @@
 
     <ins>Related Controls</ins>: IA-3.
 
-<ins>References</ins>: [SP 800-63-3], [SP 800- 124 ].
+<ins>References</ins>: [SP 800-63-3], [SP 800-124 ].
