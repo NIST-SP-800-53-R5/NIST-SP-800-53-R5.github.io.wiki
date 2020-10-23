@@ -26,4 +26,3 @@
     <ins>Related Controls</ins>: None.
 
 <ins>References</ins>: [OMB A-130], [SP 800-150], [IR 8062 ].
-```
