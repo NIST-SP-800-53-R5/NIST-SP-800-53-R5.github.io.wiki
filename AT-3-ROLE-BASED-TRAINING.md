@@ -18,16 +18,16 @@ Comprehensive role-based training addresses management, operational, and technic
 (1) ROLE-BASED TRAINING | ENVIRONMENTAL CONTROLS<br>
 **Provide [ _Assignment: organization-defined personnel or roles_ ] with initial and [ _Assignment: organization-defined frequency_ ] training in the employment and operation of environmental controls.**
 
-<ins>Discussion</ins>: Environmental controls include fire suppression and detection devices or systems, sprinkler systems, handheld fire extinguishers, fixed fire hoses, smoke detectors, temperature or humidity, heating, ventilation, air conditioning, and power within the facility.
+    <ins>Discussion</ins>: Environmental controls include fire suppression and detection devices or systems, sprinkler systems, handheld fire extinguishers, fixed fire hoses, smoke detectors, temperature or humidity, heating, ventilation, air conditioning, and power within the facility.
 
-Related Controls: PE-1, PE-11, PE-13, PE-14, PE-15.
+    <ins>Related Controls</ins>: PE-1, PE-11, PE-13, PE-14, PE-15.
 
 (2) ROLE-BASED TRAINING | PHYSICAL SECURITY CONTROLS<br>
 **Provide [ _Assignment: organization-defined personnel or roles_ ] with initial and [ _Assignment: organization-defined frequency_ ] training in the employment and operation of physical security controls.**
 
-<ins>Discussion</ins>: Physical security controls include physical access control devices, physical intrusion and detection alarms, operating procedures for facility security guards, and monitoring or surveillance equipment.
+    <ins>Discussion</ins>: Physical security controls include physical access control devices, physical intrusion and detection alarms, operating procedures for facility security guards, and monitoring or surveillance equipment.
 
-<ins>Related Controls</ins>: PE-2, PE-3, PE-4.
+    <ins>Related Controls</ins>: PE-2, PE-3, PE-4.
 
 (3) ROLE-BASED TRAINING | PRACTICAL EXERCISES<br>
 **Provide practical exercises in security and privacy training that reinforce training objectives.**
