@@ -30,6 +30,6 @@ Limit personally identifiable information contained in audit records to the foll
 
     <ins>Discussion</ins>: Limiting personally identifiable information in audit records when such information is not needed for operational purposes helps reduce the level of privacy risk created by a system.
 
-    <ins>Related Controls/ins>: RA-3.
+    <ins>Related Controls</ins>: RA-3.
 
 <ins>References</ins>: [OMB A-130], [IR 8062].
