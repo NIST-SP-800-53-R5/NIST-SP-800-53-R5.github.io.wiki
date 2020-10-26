@@ -27,4 +27,3 @@
     <ins>Discussion</ins>: None.
 
 <ins>References</ins>: None.
-```
