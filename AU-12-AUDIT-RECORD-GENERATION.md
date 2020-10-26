@@ -13,7 +13,7 @@
 <ins>Control Enhancements</ins>:
 
 * (1) AUDIT RECORD GENERATION | SYSTEM-WIDE AND TIME-CORRELATED AUDIT TRAIL<br>
-Compile audit records from [ _Assignment: organization-defined system components_ ] into a system-wide (logical or physical) audit trail that is time-correlated to within [ _Assignment: organization-defined level of tolerance for the relationship between time stamps of individual records in the audit trail_ ].
+**Compile audit records from [ _Assignment: organization-defined system components_ ] into a system-wide (logical or physical) audit trail that is time-correlated to within [ _Assignment: organization-defined level of tolerance for the relationship between time stamps of individual records in the audit trail_ ].**
 
     <ins>Discussion</ins>: Audit trails are time-correlated if the time stamps in the individual audit records can be reliably related to the time stamps in other audit records to achieve a time ordering of the records within organizational tolerances.
 
@@ -33,7 +33,7 @@ Compile audit records from [ _Assignment: organization-defined system components
 
     <ins>Related Controls</ins>: AC-3.
 
-* (4) AUDIT RECORD GENERATION | QUERY PARAMETER AUDITS OF PERSONALLY IDENTIFIABLE INFORMATION(br)
+* (4) AUDIT RECORD GENERATION | QUERY PARAMETER AUDITS OF PERSONALLY IDENTIFIABLE INFORMATION<br>
 **Provide and implement the capability for auditing the parameters of user query events for data sets containing personally identifiable information.**
 
     <ins>Discussion</ins>: Query parameters are explicit criteria that an individual or automated system submits to a system to retrieve data. Auditing of query parameters for datasets that contain personally identifiable information augments the capability of an organization to track and understand the access, usage, or sharing of personally identifiable information by authorized personnel.
