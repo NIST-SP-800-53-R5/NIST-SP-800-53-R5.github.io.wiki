@@ -20,7 +20,7 @@ Comprehensive role-based training addresses management, operational, and technic
 
     <ins>Discussion</ins>: Environmental controls include fire suppression and detection devices or systems, sprinkler systems, handheld fire extinguishers, fixed fire hoses, smoke detectors, temperature or humidity, heating, ventilation, air conditioning, and power within the facility.
 
-    <ins>Related Controls</ins>: PE-1, PE-11, PE-13, PE-14, PE-15.
+
 
 (2) ROLE-BASED TRAINING | PHYSICAL SECURITY CONTROLS<br>
 **Provide [ _Assignment: organization-defined personnel or roles_ ] with initial and [ _Assignment: organization-defined frequency_ ] training in the employment and operation of physical security controls.**
