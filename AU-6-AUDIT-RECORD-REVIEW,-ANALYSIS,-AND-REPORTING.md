@@ -51,3 +51,29 @@ planning, investigation and response to suspicious activities, and Inspector Gen
     <ins>Discussion</ins>: The correlation of physical audit record information and the audit records from systems may assist organizations in identifying suspicious behavior or supporting evidence of such behavior. For example, the correlation of an individual’s identity for logical access to certain systems with the additional physical security information that the individual was present at the facility when the logical access occurred may be useful in investigations.
 
     <ins>Related Controls</ins>: None.
+
+* (7) AUDIT RECORD REVIEW, ANALYSIS, AND REPORTING | PERMITTED ACTIONS<br>
+**Specify the permitted actions for each [ _Selection (one or more): system process; role; user_ ] associated with the review, analysis, and reporting of audit record information.**
+
+    <ins>Discussion</ins>: Organizations specify permitted actions for system processes, roles, and users associated with the review, analysis, and reporting of audit records through system account management activities. Specifying permitted actions on audit record information is a way to enforce the principle of least privilege. Permitted actions are enforced by the system and include read, write, execute, append, and delete.
+
+    <ins>Related Controls</ins>: None.
+
+* (8) AUDIT RECORD REVIEW, ANALYSIS, AND REPORTING | FULL TEXT ANALYSIS OF PRIVILEGED COMMANDS<br>
+**Perform a full text analysis of logged privileged commands in a physically distinct component or subsystem of the system, or other system that is dedicated to that analysis.**
+
+    <ins>Discussion</ins>: Full text analysis of privileged commands requires a distinct environment for the analysis of audit record information related to privileged users without compromising such information on the system where the users have elevated privileges, including the capability to execute privileged commands. Full text analysis refers to analysis that considers the full text of privileged commands (i.e., commands and parameters) as opposed to analysis that considers only the name of the command. Full text analysis includes the use of pattern matching and heuristics.
+
+    <ins>Related Controls</ins>: AU-3, AU-9, AU-11, AU-12.
+
+* (9) AUDIT RECORD REVIEW, ANALYSIS, AND REPORTING | CORRELATION WITH INFORMATION FROM NONTECHNICAL SOURCES<br>
+**Correlate information from nontechnical sources with audit record information to enhance organization-wide situational awareness.**
+
+    <ins>Discussion</ins>: Nontechnical sources include records that document organizational policy violations related to harassment incidents and the improper use of information assets. Such information can lead to a directed analytical effort to detect potential malicious insider activity. Organizations limit access to information that is available from nontechnical sources due to its sensitive nature. Limited access minimizes the potential for inadvertent release of privacy-related information to individuals who do not have a need to know. The correlation of information from nontechnical sources with audit record information generally occurs only when individuals are suspected of being involved in an incident. Organizations obtain legal advice prior to initiating such actions.
+
+    <ins>Related Controls</ins>: PM-12.
+
+* (10) AUDIT RECORD REVIEW, ANALYSIS, AND REPORTING | AUDIT LEVEL ADJUSTMENT<br>
+[Withdrawn: Incorporated into AU-6.]
+
+<ins>References</ins>: [SP 800 -86], [SP 800 -101].
