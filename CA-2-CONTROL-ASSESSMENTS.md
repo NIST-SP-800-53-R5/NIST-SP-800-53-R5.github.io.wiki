@@ -6,7 +6,7 @@
 * b. Develop a control assessment plan that describes the scope of the assessment including:
     * 1 . Controls and control enhancements under assessment;
     * 2 . Assessment procedures to be used to determine control effectiveness; and
-    * 3. Assessment environment, assessment team, and assessment roles and responsibilities;
+    * 3 . Assessment environment, assessment team, and assessment roles and responsibilities;
 * c. Ensure the control assessment plan is reviewed and approved by the authorizing official or designated representative prior to conducting the assessment;
 * d. Assess the controls in the system and its environment of operation [ _Assignment: organization-defined frequency_ ] to determine the extent to which the controls are implemented correctly, operating as intended, and producing the desired outcome with respect to meeting established security and privacy requirements;
 * e. Produce a control assessment report that document the results of the assessment; and
@@ -37,14 +37,14 @@ To satisfy annual assessment requirements, organizations can use assessment resu
 
     <ins>Related Controls</ins>: None.
 
-(2) CONTROL ASSESSMENTS | SPECIALIZED ASSESSMENTS<br>
-Include as part of control assessments, [ _Assignment: organization-defined frequency_ ], [ _Selection: announced; unannounced_ ], [_ Selection (one or more): in-depth monitoring; security instrumentation; automated security test cases; vulnerability scanning; malicious user testing; insider threat assessment; performance and load testing; data leakage or data loss assessment [ Assignment: organization-defined other forms of assessment ]_].
+* (2) CONTROL ASSESSMENTS | SPECIALIZED ASSESSMENTS<br>
+**Include as part of control assessments, [ _Assignment: organization-defined frequency_ ], [ _Selection: announced; unannounced_ ], [_ Selection (one or more): in-depth monitoring; security instrumentation; automated security test cases; vulnerability scanning; malicious user testing; insider threat assessment; performance and load testing; data leakage or data loss assessment [ Assignment: organization-defined other forms of assessment ]_].**
 
     <ins>Discussion</ins>: Organizations can conduct specialized assessments, including verification and validation, system monitoring, insider threat assessments, malicious user testing, and other forms of testing. These assessments can improve readiness by exercising organizational capabilities and indicating current levels of performance as a means of focusing actions to improve security and privacy. Organizations conduct specialized assessments in accordance with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines. Authorizing officials approve the assessment methods in coordination with the organizational risk executive function. Organizations can include vulnerabilities uncovered during assessments into vulnerability remediation processes. Specialized assessments can also be conducted early in the system development life cycle (e.g., during initial design, development, and unit testing).
 
     <ins>Related Controls</ins>: PE-3, SI-2.
 
-(3) CONTROL ASSESSMENTS | LEVERAGING RESULTS FROM EXTERNAL ORGANIZATIONS
+(3) CONTROL ASSESSMENTS | LEVERAGING RESULTS FROM EXTERNAL ORGANIZATIONS<br>
 **Leverage the results of control assessments performed by [ _Assignment: organization-defined external organization_ ] on [ _Assignment: organization-defined system_ ] when the assessment meets [_ Assignment: organization-defined requirements_ ].**
 
     <ins>Discussion</ins>: Organizations may rely on control assessments of organizational systems by other (external) organizations. Using such assessments and reusing existing assessment evidence can decrease the time and resources required for assessments by limiting the independent assessment activities that organizations need to perform. The factors that organizations consider in determining whether to accept assessment results from external organizations can vary. Such factors include the organization’s past experience with the organization that conducted the assessment, the reputation of the assessment organization, the level of detail of supporting assessment evidence provided, and mandates imposed by applicable laws, executive orders, directives, regulations, policies, standards, and guidelines. Accredited testing laboratories that support the Common Criteria Program [ISO 15408-1], the NIST Cryptographic Module Validation Program (CMVP), or the NIST Cryptographic Algorithm Validation Program (CAVP) can provide independent assessment results that organizations can leverage.
