@@ -6,7 +6,7 @@
     * 1 . [ _Selection (one or more): organization-level; mission/business process-level; system-level_ ] assessment, authorization, and monitoring policy that:
         * (a) Addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance; and
         * (b) Is consistent with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines; and
-    * 2. Procedures to facilitate the implementation of the assessment, authorization, and monitoring policy and the associated assessment, authorization, and monitoring controls;
+    * 2 . Procedures to facilitate the implementation of the assessment, authorization, and monitoring policy and the associated assessment, authorization, and monitoring controls;
 * b. Designate an [ _Assignment: organization-defined official_ ] to manage the development, documentation, and dissemination of the assessment, authorization, and monitoring policy and procedures; and
 * c. Review and update the current assessment, authorization, and monitoring:
     * 1 . Policy [ _Assignment: organization-defined frequency_ ] and following [ _Assignment: organization-defined events_ ]; and
