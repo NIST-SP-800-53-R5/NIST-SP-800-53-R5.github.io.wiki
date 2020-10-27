@@ -20,9 +20,9 @@ Authorizing officials issue ongoing authorizations of systems based on evidence 
 * (1) AUTHORIZATION | JOINT AUTHORIZATION — INTRA-ORGANIZATION<br>
 **Employ a joint authorization process for the system that includes multiple authorizing officials from the same organization conducting the authorization.**
 
-<ins>Discussion</ins>: Assigning multiple authorizing officials from the same organization to serve as co-authorizing officials for the system increases the level of independence in the risk-based decision-making process. It also implements the concepts of separation of duties and dual authorization as applied to the system authorization process. The intra-organization joint authorization process is most relevant for connected systems, shared systems, and systems with multiple information owners.
+    <ins>Discussion</ins>: Assigning multiple authorizing officials from the same organization to serve as co-authorizing officials for the system increases the level of independence in the risk-based decision-making process. It also implements the concepts of separation of duties and dual authorization as applied to the system authorization process. The intra-organization joint authorization process is most relevant for connected systems, shared systems, and systems with multiple information owners.
 
-<ins>Related Controls</ins>: AC-6.
+    <ins>Related Controls</ins>: AC-6.
 
 * (2) AUTHORIZATION | JOINT AUTHORIZATION — INTER-ORGANIZATION<br>
 **Employ a joint authorization process for the system that includes multiple authorizing officials with at least one authorizing official from an organization external to the organization conducting the authorization.**
