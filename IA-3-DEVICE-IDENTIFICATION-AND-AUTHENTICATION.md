@@ -9,7 +9,7 @@
 <ins>Control Enhancements</ins>:
 
 * (1) DEVICE IDENTIFICATION AND AUTHENTICATION | CRYPTOGRAPHIC BIDIRECTIONAL AUTHENTICATION<br>
-Authenticate [ _Assignment: organization-defined devices and/or types of devices_ ] before establishing [ _Selection (one or more): local; remote; network_ ] connection using bidirectional authentication that is cryptographically based.
+**Authenticate [ _Assignment: organization-defined devices and/or types of devices_ ] before establishing [ _Selection (one or more): local; remote; network_ ] connection using bidirectional authentication that is cryptographically based.**
 
     <ins>Discussion</ins>: A local connection is a connection with a device that communicates without the use of a network. A network connection is a connection with a device that communicates through a network. A remote connection is a connection with a device that communicates through an external network. Bidirectional authentication provides stronger protection to validate the identity of other devices for connections that are of greater risk.
 
