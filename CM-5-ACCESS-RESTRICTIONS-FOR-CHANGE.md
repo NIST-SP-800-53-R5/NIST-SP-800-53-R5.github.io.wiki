@@ -29,8 +29,8 @@
     <ins>Related Controls</ins>: AC-2, AC-5, CM-3.
 
 * (5) ACCESS RESTRICTIONS FOR CHANGE | PRIVILEGE LIMITATION FOR PRODUCTION AND OPERATION<br>
-    * (a) Limit privileges to change system components and system-related information within a production or operational environment; and
-    * (b) Review and reevaluate privileges [ **Assignment: organization-defined frequency** ].
+    * **(a) Limit privileges to change system components and system-related information within a production or operational environment; and**
+    * **(b) Review and reevaluate privileges [ _Assignment: organization-defined frequency_ ].**
 
     <ins>Discussion</ins>: In many organizations, systems support multiple mission and business functions. Limiting privileges to change system components with respect to operational systems is necessary because changes to a system component may have far-reaching effects on mission and business processes supported by the system. The relationships between systems and mission/business processes are, in some cases, unknown to developers. System-related information includes operational procedures.
 
@@ -43,7 +43,7 @@
 
     <ins>Related Controls</ins>: AC-2.
 
-(7) ACCESS RESTRICTIONS FOR CHANGE | AUTOMATIC IMPLEMENTATION OF SECURITY SAFEGUARDS<br>
+* (7) ACCESS RESTRICTIONS FOR CHANGE | AUTOMATIC IMPLEMENTATION OF SECURITY SAFEGUARDS<br>
 [Withdrawn: Incorporated into SI-7.]
 
 <ins>References</ins>: [FIPS 140-3]; [FIPS 186- 4 ]
