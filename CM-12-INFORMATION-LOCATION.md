@@ -13,7 +13,7 @@
 <ins>Control Enhancements</ins>:
 
 * (1) INFORMATION LOCATION | AUTOMATED TOOLS TO SUPPORT INFORMATION LOCATION<br>
-Use automated tools to identify [ _Assignment: organization-defined information by information type_ ] on [ _Assignment: organization-defined system components_ ] to ensure controls are in place to protect organizational information and individual privacy.
+**Use automated tools to identify [ _Assignment: organization-defined information by information type_ ] on [ _Assignment: organization-defined system components_ ] to ensure controls are in place to protect organizational information and individual privacy.**
 
     <ins>Discussion</ins>: The use of automated tools helps to increase the effectiveness and efficiency of the information location capability implemented within the system. Automation also helps organizations manage the data produced during information location activities and share such information across the organization. The output of automated information location tools can be used to guide and inform system architecture and design decisions.
 
