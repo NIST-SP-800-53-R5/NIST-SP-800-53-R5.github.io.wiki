@@ -40,6 +40,8 @@
 
     <ins>Discussion</ins>: Recovery is executing contingency plan activities to restore organizational mission and business functions. Reconstitution takes place following recovery and includes activities for returning systems to fully operational states. Organizations establish a known state for systems that includes system state information for hardware, software programs, and data. Preserving system state information facilitates system restart and return to the operational mode of organizations with less disruption of mission and business processes.
 
+    <ins>Related Controls</ins>: CP-10, SC-24.
+
 * (5) CONTINGENCY PLAN TESTING | SELF-CHALLENGE<br>
 **Employ [ _Assignment: organization-defined mechanisms_ ] to [ _Assignment: organization-defined system or system component_ ] to disrupt and adversely affect the system or system component.**
 
