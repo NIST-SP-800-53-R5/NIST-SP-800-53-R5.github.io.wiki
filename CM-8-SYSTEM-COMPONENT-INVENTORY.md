@@ -70,9 +70,9 @@ Preventing duplicate accounting of system components addresses the lack of accou
 
     <ins>Related Controls</ins>: None.
 
-(9) SYSTEM COMPONENT INVENTORY | ASSIGNMENT OF COMPONENTS TO SYSTEMS<br>
-    * (a) Assign system components to a system; and
-    * (b) Receive an acknowledgement from [ _Assignment: organization-defined personnel or roles_ ] of this assignment.
+* (9) SYSTEM COMPONENT INVENTORY | ASSIGNMENT OF COMPONENTS TO SYSTEMS<br>
+    * **(a) Assign system components to a system; and**
+    * **(b) Receive an acknowledgement from [ _Assignment: organization-defined personnel or roles_ ] of this assignment.**
 
     <ins>Discussion</ins>: System components that are not assigned to a system may be unmanaged, lack the required protection, and become an organizational vulnerability.
 
