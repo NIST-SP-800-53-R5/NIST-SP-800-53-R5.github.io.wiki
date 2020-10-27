@@ -8,8 +8,8 @@
     * 3 . Addresses contingency roles, responsibilities, assigned individuals with contact information;
     * 4 . Addresses maintaining essential mission and business functions despite a system disruption, compromise, or failure;
     * 5 . Addresses eventual, full system restoration without deterioration of the controls originally planned and implemented;
-    * 6. Addresses the sharing of contingency information; and
-    * 7. Is reviewed and approved by [ _Assignment: organization-defined personnel or roles_ ];
+    * 6 . Addresses the sharing of contingency information; and
+    * 7 . Is reviewed and approved by [ _Assignment: organization-defined personnel or roles_ ];
 * b. Distribute copies of the contingency plan to [ _Assignment: organization-defined key contingency personnel (identified by name and/or by role) and organizational elements_ ];
 * c. Coordinate contingency planning activities with incident handling activities;
 * d. Review the contingency plan for the system [ _Assignment: organization-defined frequency_ ];
@@ -30,23 +30,23 @@ Actions addressed in contingency plans include orderly system degradation, syste
 * (1) CONTINGENCY PLAN | COORDINATE WITH RELATED PLANS<br>
 **Coordinate contingency plan development with organizational elements responsible for related plans.**
 
-<ins>Discussion</ins>: Plans that are related to contingency plans include Business Continuity Plans, Disaster Recovery Plans, Critical Infrastructure Plans, Continuity of Operations Plans, Crisis Communications Plans, Insider Threat Implementation Plans, Data Breach Response Plans, Cyber Incident Response Plans, Breach Response Plans, and Occupant Emergency Plans.
+    <ins>Discussion</ins>: Plans that are related to contingency plans include Business Continuity Plans, Disaster Recovery Plans, Critical Infrastructure Plans, Continuity of Operations Plans, Crisis Communications Plans, Insider Threat Implementation Plans, Data Breach Response Plans, Cyber Incident Response Plans, Breach Response Plans, and Occupant Emergency Plans.
 
-<ins>Related Controls</ins>: None.
+    <ins>Related Controls</ins>: None.
 
 * (2) CONTINGENCY PLAN | CAPACITY PLANNING<br>
 **Conduct capacity planning so that necessary capacity for information processing, telecommunications, and environmental support exists during contingency operations.**
 
-<ins>Discussion</ins>: Capacity planning is needed because different threats can result in a reduction of the available processing, telecommunications, and support services intended to support essential mission and business functions. Organizations anticipate degraded operations during contingency operations and factor the degradation into capacity planning. For capacity planning, environmental support refers to any environmental factor for which the organization determines that it needs to provide support in a contingency situation, even if in a degraded state. Such determinations are based on an organizational assessment of risk, system categorization (impact level), and organizational risk tolerance.
+    <ins>Discussion</ins>: Capacity planning is needed because different threats can result in a reduction of the available processing, telecommunications, and support services intended to support essential mission and business functions. Organizations anticipate degraded operations during contingency operations and factor the degradation into capacity planning. For capacity planning, environmental support refers to any environmental factor for which the organization determines that it needs to provide support in a contingency situation, even if in a degraded state. Such determinations are based on an organizational assessment of risk, system categorization (impact level), and organizational risk tolerance.
 
-<ins>Related Controls</ins>: PE-11, PE-12, PE-13, PE-14, PE-18, SC-5.
+    <ins>Related Controls</ins>: PE-11, PE-12, PE-13, PE-14, PE-18, SC-5.
 
 * (3) CONTINGENCY PLAN | RESUME MISSION AND BUSINESS FUNCTIONS<br>
 Plan for the resumption of [ _Selection: all; essential_ ] mission and business functions within [ _Assignment: organization-defined time period_ ] of contingency plan activation.
 
-<ins>Discussion</ins>: Organizations may choose to conduct contingency planning activities to resume mission and business functions as part of business continuity planning or as part of business impact analyses. Organizations prioritize the resumption of mission and business functions. The time period for resuming mission and business functions may be dependent on the severity and extent of the disruptions to the system and its supporting infrastructure.
+    <ins>Discussion</ins>: Organizations may choose to conduct contingency planning activities to resume mission and business functions as part of business continuity planning or as part of business impact analyses. Organizations prioritize the resumption of mission and business functions. The time period for resuming mission and business functions may be dependent on the severity and extent of the disruptions to the system and its supporting infrastructure.
 
-<ins>Related Controls</ins>: None.
+    <ins>Related Controls</ins>: None.
 
 * (4) CONTINGENCY PLAN | RESUME ALL MISSION AND BUSINESS FUNCTIONS<br>
 [Withdrawn: Incorporated into CP-2(3).]
