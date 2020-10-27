@@ -23,10 +23,11 @@
 **Prevent program execution in accordance with [ _Selection (one or more): [ Assignment: organization-defined policies, rules of behavior, and/or access agreements regarding software program usage and restrictions ] ; rules authorizing the terms and conditions of software program usage_ ].**
  
     <ins>Discussion</ins>: Prevention of program execution addresses organizational policies, rules of behavior, and/or access agreements that restrict software usage and the terms and conditions imposed by the developer or manufacturer, including software licensing and copyrights. Restrictions include prohibiting auto-execute features, restricting roles allowed to approve program execution, permitting or prohibiting specific software programs, or restricting the number of program instances executed at the same time.
+
     <ins>Related Controls</ins>: CM-8, PL-4, PL-9, PM-5, PS-6.
 
 * (3) LEAST FUNCTIONALITY | REGISTRATION COMPLIANCE<br>
-Ensure compliance with [ _Assignment: organization-defined registration requirements for functions, ports, protocols, and services_ ].
+**Ensure compliance with [ _Assignment: organization-defined registration requirements for functions, ports, protocols, and services_ ].**
 
     <ins>Discussion</ins>: Organizations use the registration process to manage, track, and provide oversight for systems and implemented functions, ports, protocols, and services.
 
@@ -47,6 +48,8 @@ Ensure compliance with [ _Assignment: organization-defined registration requirem
     * **(c) Review and update the list of authorized software programs [ _Assignment: organization-defined frequency_ ].**
 
     <ins>Discussion</ins>: Authorized software programs can be limited to specific versions or from a specific source. To facilitate a comprehensive authorized software process and increase the strength of protection for attacks that bypass application level authorized software, software programs may be decomposed into and monitored at different levels of detail. These levels include applications, application programming interfaces, application modules, scripts, system processes, system services, kernel functions, registries, drivers, and dynamic link libraries. The concept of permitting the execution of authorized software may also be applied to user actions, system ports and protocols, IP addresses/ranges, websites, and MAC addresses. Organizations consider verifying the integrity of authorized software programs using digital signatures, cryptographic checksums, or hash functions. Verification of authorized software can occur either prior to execution or at system startup. The identification of authorized URLs for websites is addressed in CA-3(5) and SC-7.
+
+    <ins>Related Controls</ins>: CM-2, CM-6, CM-8, CM-10, PL-9, PM-5, SA-10 , SC-34, SI-7.
 
 * (6) LEAST FUNCTIONALITY | CONFINED ENVIRONMENTS WITH LIMITED PRIVILEGES<br>
 **Require that the following user-installed software execute in a confined physical or virtual machine environment with limited privileges: [ _Assignment: organization-defined user-installed software_ ].**
