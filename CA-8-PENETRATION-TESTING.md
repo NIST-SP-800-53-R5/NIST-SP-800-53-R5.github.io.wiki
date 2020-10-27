@@ -25,7 +25,7 @@ Organizations can use the results of vulnerability analyses to support penetrati
     <ins>Related Controls</ins>: None.
 
 * (3) PENETRATION TESTING | FACILITY PENETRATION TESTING<br>
-Employ a penetration testing process that includes [ _Assignment: organization-defined frequency_ ] [ _Selection: announced; unannounced_ ] attempts to bypass or circumvent controls associated with physical access points to the facility.
+**Employ a penetration testing process that includes [ _Assignment: organization-defined frequency_ ] [ _Selection: announced; unannounced_ ] attempts to bypass or circumvent controls associated with physical access points to the facility.**
 
     <ins>Discussion</ins>: Penetration testing of physical access points can provide information on critical vulnerabilities in the operating environments of organizational systems. Such information can be used to correct weaknesses or deficiencies in physical controls that are necessary to protect organizational systems.
 
