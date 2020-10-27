@@ -31,14 +31,14 @@
 * (3) CONTINGENCY PLAN TESTING | AUTOMATED TESTING<br>
 **Test the contingency plan using [ _Assignment: organization-defined automated mechanisms_ ].**
 
-<ins>Discussion</ins>: Automated mechanisms facilitate thorough and effective testing of contingency plans by providing more complete coverage of contingency issues, selecting more realistic test scenarios and environments, and effectively stressing the system and supported mission and business functions.
+    <ins>Discussion</ins>: Automated mechanisms facilitate thorough and effective testing of contingency plans by providing more complete coverage of contingency issues, selecting more realistic test scenarios and environments, and effectively stressing the system and supported mission and business functions.
 
-<ins>Related Controls</ins>: None.
+    <ins>Related Controls</ins>: None.
 
 * (4) CONTINGENCY PLAN TESTING | FULL RECOVERY AND RECONSTITUTION<br>
 **Include a full recovery and reconstitution of the system to a known state as part of contingency plan testing.**
 
-<ins>Discussion</ins>: Recovery is executing contingency plan activities to restore organizational mission and business functions. Reconstitution takes place following recovery and includes activities for returning systems to fully operational states. Organizations establish a known state for systems that includes system state information for hardware, software programs, and data. Preserving system state information facilitates system restart and return to the operational mode of organizations with less disruption of mission and business processes.
+    <ins>Discussion</ins>: Recovery is executing contingency plan activities to restore organizational mission and business functions. Reconstitution takes place following recovery and includes activities for returning systems to fully operational states. Organizations establish a known state for systems that includes system state information for hardware, software programs, and data. Preserving system state information facilitates system restart and return to the operational mode of organizations with less disruption of mission and business processes.
 
 * (5) CONTINGENCY PLAN TESTING | SELF-CHALLENGE<br>
 **Employ [ _Assignment: organization-defined mechanisms_ ] to [ _Assignment: organization-defined system or system component_ ] to disrupt and adversely affect the system or system component.**
