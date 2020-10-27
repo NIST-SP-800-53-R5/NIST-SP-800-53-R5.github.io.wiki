@@ -30,15 +30,15 @@ Authorizing officials determine the risk associated with system information exch
 [Withdrawn: Moved to SC-7(5).]
 
 * (6) INFORMATION EXCHANGE | TRANSFER AUTHORIZATIONS<br>
-Verify that individuals or systems transferring data between interconnecting systems have the requisite authorizations (i.e., write permissions or privileges) prior to accepting such data.
+**Verify that individuals or systems transferring data between interconnecting systems have the requisite authorizations (i.e., write permissions or privileges) prior to accepting such data.**
 
-Discussion: To prevent unauthorized individuals and systems from making information transfers to protected systems, the protected system verifies—via independent means— whether the individual or system attempting to transfer information is authorized to do so. Verification of the authorization to transfer information also applies to control plane traffic (e.g., routing and DNS) and services (e.g., authenticated SMTP relays).
+    <ins>Discussion</ins>: To prevent unauthorized individuals and systems from making information transfers to protected systems, the protected system verifies—via independent means— whether the individual or system attempting to transfer information is authorized to do so. Verification of the authorization to transfer information also applies to control plane traffic (e.g., routing and DNS) and services (e.g., authenticated SMTP relays).
 
-<ins>Related Controls</ins>: AC-2, AC-3, AC-4.
+    <ins>Related Controls</ins>: AC-2, AC-3, AC-4.
 
 * (7) INFORMATION EXCHANGE |TRANSITIVE INFORMATION EXCHANGES<ins>
-    * (a) Identify transitive (downstream) information exchanges with other systems through the systems identified in CA-3a ; and
-    * (b) Take measures to ensure that transitive (downstream) information exchanges cease when the controls on identified transitive (downstream) systems cannot be verified or validated.
+    * **(a) Identify transitive (downstream) information exchanges with other systems through the systems identified in CA-3a ; and**
+    * **(b) Take measures to ensure that transitive (downstream) information exchanges cease when the controls on identified transitive (downstream) systems cannot be verified or validated.**
 
     <ins>Discussion</ins>: Transitive or “downstream” information exchanges are information exchanges between the system or systems with which the organizational system exchanges information and other systems. For mission-essential systems, services, and applications, including high value assets, it is necessary to identify such information exchanges. The transparency of the controls or protection measures in place in such downstream systems connected directly or indirectly to organizational systems is essential to understanding the security and privacy risks resulting from those information exchanges. Organizational systems can inherit risk from downstream systems through transitive connections and information exchanges, which can make the organizational systems more susceptible to threats, hazards, and adverse impacts.
 
