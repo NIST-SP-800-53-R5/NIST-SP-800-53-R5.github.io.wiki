@@ -29,7 +29,7 @@
 * (3) INCIDENT HANDLING | CONTINUITY OF OPERATIONS<br>
 **Identify [ _Assignment: organization-defined classes of incidents_ ] and take the following actions in response to those incidents to ensure continuation of organizational mission and business functions: [ _Assignment: organization-defined actions to take in response to classes of incidents_ ].**
 
-    <ins>Discussion: Classes of incidents include malfunctions due to design or implementation errors and omissions, targeted malicious attacks, and untargeted malicious attacks. Incident response actions include orderly system degradation, system shutdown, fall back to manual mode or activation of alternative technology whereby the system operates differently, employing deceptive measures, alternate information flows, or operating in a mode that is reserved for when systems are under attack. Organizations consider whether continuity of operations requirements during an incident conflict with the capability to automatically disable the system as specified as part of IR-4(5).
+    <ins>Discussion</ins>: Classes of incidents include malfunctions due to design or implementation errors and omissions, targeted malicious attacks, and untargeted malicious attacks. Incident response actions include orderly system degradation, system shutdown, fall back to manual mode or activation of alternative technology whereby the system operates differently, employing deceptive measures, alternate information flows, or operating in a mode that is reserved for when systems are under attack. Organizations consider whether continuity of operations requirements during an incident conflict with the capability to automatically disable the system as specified as part of IR-4(5).
 
     <ins>Related Controls</ins>: None.
 
@@ -68,6 +68,7 @@
 
 * (9) INCIDENT HANDLING | DYNAMIC RESPONSE CAPABILITY<br>
 **Employ [ _Assignment: organization-defined dynamic response capabilities_ ] to respond to incidents.**
+
     <ins>Discussion</ins>: The dynamic response capability addresses the timely deployment of new or replacement organizational capabilities in response to incidents. This includes capabilities implemented at the mission and business process level and at the system level.
 
     <ins>Related Controls</ins>: None.
