@@ -37,7 +37,7 @@
 
     <ins>Discussion</ins>: In-person proofing reduces the likelihood of fraudulent credentials being issued because it requires the physical presence of individuals, the presentation of physical identity documents, and actual face-to-face interactions with designated registration authorities.
 
-<ins>Related Controls</ins>: None.
+    <ins>Related Controls</ins>: None.
 
 * (5) IDENTITY PROOFING | ADDRESS CONFIRMATION<br>
 **Require that a [ Selection: registration code; notice of proofing ] be delivered through an out-of-band channel to verify the users address (physical or digital) of record.**
