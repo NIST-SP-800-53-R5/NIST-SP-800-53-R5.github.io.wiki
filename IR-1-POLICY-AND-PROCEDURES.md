@@ -1,4 +1,4 @@
-### IR-1 POLICY AND PROCEDURES
+## IR-1 POLICY AND PROCEDURES
 
 <ins>Control</ins>:
 
