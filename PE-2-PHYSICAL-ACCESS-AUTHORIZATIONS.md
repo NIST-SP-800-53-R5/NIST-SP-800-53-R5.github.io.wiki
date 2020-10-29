@@ -12,7 +12,7 @@
 
 <ins>Control Enhancements</ins>:
 
-*(1) PHYSICAL ACCESS AUTHORIZATIONS | ACCESS BY POSITION OR ROLE<br>
+* (1) PHYSICAL ACCESS AUTHORIZATIONS | ACCESS BY POSITION OR ROLE<br>
 **Authorize physical access to the facility where the system resides based on position or role.**
 
     <ins>Discussion</ins>: Role-based facility access includes access by authorized permanent and regular/routine maintenance personnel, duty officers, and emergency medical staff.
