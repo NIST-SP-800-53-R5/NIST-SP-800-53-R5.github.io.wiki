@@ -1,0 +1,4 @@
+## PL-6 SECURITY-RELATED ACTIVITY PLANNING
+   
+[Withdrawn: Incorporated into PL-2.]
+   
