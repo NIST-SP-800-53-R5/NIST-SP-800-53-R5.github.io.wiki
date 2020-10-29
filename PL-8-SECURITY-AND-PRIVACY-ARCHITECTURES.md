@@ -32,10 +32,10 @@ PL-8 is primarily directed at organizations to ensure that architectures are dev
     <ins>Related Controls</ins>: SC-2, SC-3, SC-29, SC-36.
    
 * (2) SECURITY AND PRIVACY ARCHITECTURES / SUPPLIER DIVERSITY<br>
-Require that [ _Assignment: organization-defined controls_ ] allocated to [ _Assignment: organization-defined locations and architectural layers_ ] are obtained from different suppliers.
+**Require that [ _Assignment: organization-defined controls_ ] allocated to [ _Assignment: organization-defined locations and architectural layers_ ] are obtained from different suppliers.**
 
-<ins>Discussion</ins>: Information technology products have different strengths and weaknesses. Providing a broad spectrum of products complements the individual offerings. For example, vendors offering malicious code protection typically update their products at different times, often developing solutions for known viruses, Trojans, or worms based on their priorities and development schedules. By deploying different products at different locations, there is an increased likelihood that at least one of the products will detect the malicious code. With respect to privacy, vendors may offer products that track personally identifiable information in systems. Products may use different tracking methods. Using multiple products may result in more assurance that personally identifiable information is inventoried.
+    <ins>Discussion</ins>: Information technology products have different strengths and weaknesses. Providing a broad spectrum of products complements the individual offerings. For example, vendors offering malicious code protection typically update their products at different times, often developing solutions for known viruses, Trojans, or worms based on their priorities and development schedules. By deploying different products at different locations, there is an increased likelihood that at least one of the products will detect the malicious code. With respect to privacy, vendors may offer products that track personally identifiable information in systems. Products may use different tracking methods. Using multiple products may result in more assurance that personally identifiable information is inventoried.
 
-<ins>Related Controls</ins>: SC-29, SR-3.
+    <ins>Related Controls</ins>: SC-29, SR-3.
 
 <ins>References</ins>: [OMB A-130], [SP 800-160-1], [SP 800-160-2].
