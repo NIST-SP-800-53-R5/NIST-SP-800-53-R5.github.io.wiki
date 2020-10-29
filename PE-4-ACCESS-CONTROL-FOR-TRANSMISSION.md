@@ -4,7 +4,7 @@
 
 <ins>Discussion</ins>: Security controls applied to system distribution and transmission lines prevent accidental damage, disruption, and physical tampering. Such controls may also be necessary to prevent eavesdropping or modification of unencrypted transmissions. Security controls used to control physical access to system distribution and transmission lines include disconnected or locked spare jacks, locked wiring closets, protection of cabling by conduit or cable trays, and wiretapping sensors.
 
-<ins>Related Controls<.ins>: AT-3, IA -4, MP-2, MP-4, PE-2, PE-3, PE-5, PE-9, SC-7, SC-8.
+<ins>Related Controls</ins>: AT-3, IA -4, MP-2, MP-4, PE-2, PE-3, PE-5, PE-9, SC-7, SC-8.
 
 <ins>Control Enhancements</ins>: None.
 
