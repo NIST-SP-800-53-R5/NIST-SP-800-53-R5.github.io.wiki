@@ -6,7 +6,7 @@
     * 1 . [ _Selection (one or more): organization-level; mission/business process-level; system-level_ ] planning policy that:
         * (a) Addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance; and
         * (b) Is consistent with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines; and
-    * 2. Procedures to facilitate the implementation of the planning policy and the associated planning controls;
+    * 2 . Procedures to facilitate the implementation of the planning policy and the associated planning controls;
 * b. Designate an [ _Assignment: organization-defined official_ ] to manage the development, documentation, and dissemination of the planning policy and procedures; and
 * c. Review and update the current planning:
     * 1 . Policy [ _Assignment: organization-defined frequency_ ] and following [ _Assignment: organization-defined events_ ]; and
