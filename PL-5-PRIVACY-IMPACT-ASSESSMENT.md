@@ -1,0 +1,3 @@
+## PL-5 PRIVACY IMPACT ASSESSMENT
+
+[Withdrawn: Incorporated into RA-8.]
