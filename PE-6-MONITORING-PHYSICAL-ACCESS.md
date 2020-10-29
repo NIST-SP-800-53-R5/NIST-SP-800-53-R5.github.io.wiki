@@ -27,9 +27,9 @@ and
     <ins>Related Controls</ins>: SI-4.
 
 * (3) MONITORING PHYSICAL ACCESS | VIDEO SURVEILLANCE<br>
-    * (a) Employ video surveillance of [ _Assignment: organization-defined operational areas_ ];
-    * (b) Review video recordings [ _Assignment: organization-defined frequency_ ]; and
-    * (c) Retain video recordings for [ _Assignment: organization-defined time period_ ].
+    * **(a) Employ video surveillance of [ _Assignment: organization-defined operational areas_ ];**
+    * **(b) Review video recordings [ _Assignment: organization-defined frequency_ ]; and**
+    * **(c) Retain video recordings for [ _Assignment: organization-defined time period_ ].**
     
     <ins>Discussion</ins>: Video surveillance focuses on recording activity in specified areas for the purposes of subsequent review, if circumstances so warrant. Video recordings are typically reviewed to detect anomalous events or incidents. Monitoring the surveillance video is not required, although organizations may choose to do so. There may be legal considerations when performing and retaining video surveillance, especially if such surveillance is in a public location.
 
