@@ -1,6 +1,6 @@
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.
@@ -9,17 +9,17 @@ https://doi.org/10.6028/NIST.SP.
 
 # 3.7 IDENTIFICATION AND AUTHENTICATION
 
-### Quick link to Identification and Authentication Summary Table
+* Quick link to Identification and Authentication Summary Table
 
-### IA-1 POLICY AND PROCEDURES
+* IA-1 POLICY AND PROCEDURES
 
-```
+   
 <ins>Control</ins>:
-```
-```
+   
+   
 a. Develop, document, and disseminate to [ Assignment: organization-defined personnel or
 roles ]:
-```
+   
 1. [ _Selection (one or more): organization-level; mission/business process-level; system-_
     _level_ ] identification and authentication policy that:
     (a) Addresses purpose, scope, roles, responsibilities, management commitment,
@@ -59,18 +59,18 @@ controls does not constitute an organizational policy or procedure.
 800 -73-4], [SP 800 -76-2], [SP 800 -78-4], [SP 800 -100], [IR 7874].
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.
 
 - 53r
 
-### IA-2 IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS)
+* IA-2 IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS)
 
-```
+   
 <ins>Control</ins>: Uniquely identify and authenticate organizational users and associate that unique
 identification with processes acting on behalf of those users.
 <ins>Discussion</ins>: Organizations can satisfy the identification and authentication requirements by
@@ -98,12 +98,12 @@ described in IA -8.
 <ins>Related Controls</ins>: AC-2, AC-3, AC-4, AC-14, AC-17, AC-18, AU-1, AU-6, IA -4, IA -5, IA -8, MA-4, MA-
 5 , PE-2, PL-4, SA-4, SA-8.
 <ins>Control Enhancements</ins>:
-```
-### (1) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) | MULTI-FACTOR
+   
+* (1) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) / MULTI-FACTOR
 
-### AUTHENTICATION TO PRIVILEGED ACCOUNTS
+* AUTHENTICATION TO PRIVILEGED ACCOUNTS
 
-```
+   
 Implement multi-factor authentication for access to privileged accounts.
 <ins>Discussion</ins>: Multi-factor authentication requires the use of two or more different factors to
 achieve authentication. The authentication factors are defined as follows: something you
@@ -119,22 +119,22 @@ local, network, remote), privileged accounts are authenticated using multi-facto
 appropriate for the level of risk. Organizations can add additional security measures, such as
 additional or more rigorous authentication mechanisms, for specific types of access.
 <ins>Related Controls</ins>: AC-5, AC-6.
-```
-### (2) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) | MULTI-FACTOR
+   
+* (2) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) / MULTI-FACTOR
 
-### AUTHENTICATION TO NON-PRIVILEGED ACCOUNTS
+* AUTHENTICATION TO NON-PRIVILEGED ACCOUNTS
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.
 
 - 53r
 
-```
+   
 Implement multi-factor authentication for access to non-privileged accounts.
 <ins>Discussion</ins>: Multi-factor authentication requires the use of two or more different factors to
 achieve authentication. The authentication factors are defined as follows: something you
@@ -150,37 +150,37 @@ privileged accounts are authenticated using multi-factor options appropriate for
 risk. Organizations can provide additional security measures, such as additional or more
 rigorous authentication mechanisms, for specific types of access.
 <ins>Related Controls</ins>: AC-5.
-```
-### (3) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) | LOCAL ACCESS TO PRIVILEGED
+   
+* (3) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) / LOCAL ACCESS TO PRIVILEGED
 
-### ACCOUNTS
+* ACCOUNTS
 
-```
+   
 [Withdrawn: Incorporated into IA -2(1).]
-```
-### (4) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) | LOCAL ACCESS TO NON-
+   
+* (4) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) / LOCAL ACCESS TO NON-
 
-### PRIVILEGED ACCOUNTS
+* PRIVILEGED ACCOUNTS
 
-```
+   
 [Withdrawn: Incorporated into IA -2(2).]
-```
-### (5) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) | INDIVIDUAL AUTHENTICATION
+   
+* (5) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) / INDIVIDUAL AUTHENTICATION
 
-### WITH GROUP AUTHENTICATION
+* WITH GROUP AUTHENTICATION
 
-```
+   
 When shared accounts or authenticators are employed, require users to be individually
 authenticated before granting access to the shared accounts or resources.
 <ins>Discussion</ins>: Individual authentication prior to shared group authentication mitigates the risk
 of using group accounts or authenticators.
 <ins>Related Controls</ins>: None.
-```
-### (6) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) | ACCESS TO ACCOUNTS —
+   
+* (6) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) / ACCESS TO ACCOUNTS —
 
-### SEPARATE DEVICE
+* SEPARATE DEVICE
 
-```
+   
 Implement multi-factor authentication for [ Selection (one or more): local; network;
 remote ] access to [ Selection (one or more): privileged accounts; non-privileged accounts ]
 such that:
@@ -192,36 +192,36 @@ requirements ].
 user is attempting to gain access for one of the factors during multi-factor authentication is
 to reduce the likelihood of compromising authenticators or credentials stored on the
 system. Adversaries may be able to compromise such authenticators or credentials and
-```
+   
 ## subsequently impersonate authorized users. Implementing one of the factors on a separate
 
-```
+   
 device (e.g., a hardware token), provides a greater strength of mechanism and an increased
 level of assurance in the authentication process.
 <ins>Related Controls</ins>: AC-6.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.
 
 - 53r
 
-### (7) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) | ACCESS TO NON-PRIVILEGED
+* (7) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) / ACCESS TO NON-PRIVILEGED
 
-### ACCOUNTS — SEPARATE DEVICE
+* ACCOUNTS — SEPARATE DEVICE
 
-```
+   
 [Withdrawn: Incorporated into IA -2(6).]
-```
-### (8) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) | ACCESS TO ACCOUNTS —
+   
+* (8) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) / ACCESS TO ACCOUNTS —
 
-### REPLAY RESISTANT
+* REPLAY RESISTANT
 
-```
+   
 Implement replay-resistant authentication mechanisms for access to [ Selection (one or
 more): privileged accounts; non-privileged accounts ].
 <ins>Discussion</ins>: Authentication processes resist replay attacks if it is impractical to achieve
@@ -229,17 +229,17 @@ successful authentications by replaying previous authentication messages. Replay
 techniques include protocols that use nonces or challenges such as time synchronous or
 cryptographic authenticators.
 <ins>Related Controls</ins>: None.
-```
-### (9) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) | NETWORK ACCESS TO NON-
+   
+* (9) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) / NETWORK ACCESS TO NON-
 
-### PRIVILEGED ACCOUNTS — REPLAY RESISTANT
+* PRIVILEGED ACCOUNTS — REPLAY RESISTANT
 
-```
+   
 [Withdrawn: Incorporated into IA -2(8).]
-```
-### (10) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) | SINGLE SIGN-ON
+   
+* (10) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) / SINGLE SIGN-ON
 
-```
+   
 Provide a single sign-on capability for [ Assignment: organization-defined system accounts
 and services ].
 <ins>Discussion</ins>: Single sign-on enables users to log in once and gain access to multiple system
@@ -250,21 +250,21 @@ for example by providing the ability to add multi-factor authentication for appl
 systems (existing and new) that may not be able to natively support multi-factor
 authentication.
 <ins>Related Controls</ins>: None.
-```
-### (11) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) | REMOTE ACCESS — SEPARATE
+   
+* (11) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) / REMOTE ACCESS — SEPARATE
 
-### DEVICE
+* DEVICE
 
-```
+   
 [Withdrawn: Incorporated into IA -2(6).]
-```
-### (12) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) | ACCEPTANCE OF PIV
+   
+* (12) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) / ACCEPTANCE OF PIV
 
-### CREDENTIALS
+* CREDENTIALS
 
-### Accept and electronically verify Personal Identity Verification-compliant credentials.
+* Accept and electronically verify Personal Identity Verification-compliant credentials.
 
-```
+   
 <ins>Discussion</ins>: Acceptance of Personal Identity Verification (PIV)-compliant credentials applies
 to organizations implementing logical access control and physical access control systems.
 PIV-compliant credentials are those credentials issued by federal agencies that conform to
@@ -273,27 +273,27 @@ card issuers are authorized using [SP 800- 79 -2]. Acceptance of PIV-compliant c
 includes derived PIV credentials, the use of which is addressed in [SP 800-166]. The DOD
 Common Access Card (CAC) is an example of a PIV credential.
 <ins>Related Controls</ins>: None.
-```
-### (13) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) | OUT-OF-BAND
+   
+* (13) IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS) / OUT-OF-BAND
 
-### AUTHENTICATION
+* AUTHENTICATION
 
-```
+   
 Implement the following out-of-band authentication mechanisms under [ Assignment:
 organization-defined conditions ]: [ Assignment: organization-defined out-of-band
 authentication ].
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.
 
 - 53r
 
-```
+   
 <ins>Discussion</ins>: Out-of-band authentication refers to the use of two separate communication
 paths to identify and authenticate users or devices to an information system. The first path
 (i.e., the in-band path) is used to identify and authenticate users or devices and is generally
@@ -311,10 +311,10 @@ levels, or the impact or classification level of information in requested transa
 <ins>References</ins>: [FIPS 140-3], [FIPS 201 -2], [FIPS 202 ], [SP 800-63-3], [SP 800 -73-4], [SP 800 -76-2], [SP
 800 -78-4], [SP 800 -79-2], [SP 800 -156], [SP 800- 166 ], [IR 7539 ], [IR 7676 ], [IR 7817 ], [IR 7849], [IR
 7870 ], [IR 7874], [IR 7966 ].
-```
-### IA-3 DEVICE IDENTIFICATION AND AUTHENTICATION
+   
+* IA-3 DEVICE IDENTIFICATION AND AUTHENTICATION
 
-```
+   
 <ins>Control</ins>: Uniquely identify and authenticate [ Assignment: organization-defined devices and/or
 types of devices ] before establishing a [ Selection (one or more): local; remote; network ]
 connection.
@@ -330,14 +330,14 @@ strength of authentication mechanisms based on the security categories of system
 or business requirements. Because of the challenges of implementing device authentication on a
 large scale, organizations can restrict the application of the control to a limited number/type of
 devices based on mission or business needs.
-```
-```
+   
+   
 <ins>Related Controls</ins>: AC-17, AC-18, AC-19, AU-6, CA-3, CA-9, IA -4, IA -5, IA -9, IA -11, SI-4.
 <ins>Control Enhancements</ins>:
-```
-### (1) DEVICE IDENTIFICATION AND AUTHENTICATION | CRYPTOGRAPHIC BIDIRECTIONAL AUTHENTICATION
+   
+* (1) DEVICE IDENTIFICATION AND AUTHENTICATION / CRYPTOGRAPHIC BIDIRECTIONAL AUTHENTICATION
 
-```
+   
 Authenticate [ Assignment: organization-defined devices and/or types of devices ] before
 establishing [ Selection (one or more): local; remote; network ] connection using
 bidirectional authentication that is cryptographically based.
@@ -347,27 +347,27 @@ through a network. A remote connection is a connection with a device that commun
 through an external network. Bidirectional authentication provides stronger protection to
 validate the identity of other devices for connections that are of greater risk.
 <ins>Related Controls</ins>: SC-8, SC-12, SC-13.
-```
-### (2) DEVICE IDENTIFICATION AND AUTHENTICATION | CRYPTOGRAPHIC BIDIRECTIONAL NETWORK
+   
+* (2) DEVICE IDENTIFICATION AND AUTHENTICATION / CRYPTOGRAPHIC BIDIRECTIONAL NETWORK
 
-### AUTHENTICATION
+* AUTHENTICATION
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.
 
 - 53r
 
-```
+   
 [Withdrawn: Incorporated into IA -3(1).]
-```
-### (3) DEVICE IDENTIFICATION AND AUTHENTICATION | DYNAMIC ADDRESS ALLOCATION
+   
+* (3) DEVICE IDENTIFICATION AND AUTHENTICATION / DYNAMIC ADDRESS ALLOCATION
 
-```
+   
 (a) Where addresses are allocated dynamically, standardize dynamic address allocation
 lease information and the lease duration assigned to devices in accordance with
 [ Assignment: organization-defined lease information and lease duration ]; and
@@ -375,10 +375,10 @@ lease information and the lease duration assigned to devices in accordance with
 <ins>Discussion</ins>: The Dynamic Host Configuration Protocol (DHCP) is an example of a means by
 which clients can dynamically receive network address assignments.
 <ins>Related Controls</ins>: AU-2.
-```
-### (4) DEVICE IDENTIFICATION AND AUTHENTICATION | DEVICE ATTESTATION
+   
+* (4) DEVICE IDENTIFICATION AND AUTHENTICATION / DEVICE ATTESTATION
 
-```
+   
 Handle device identification and authentication based on attestation by [ Assignment:
 organization-defined configuration management process ].
 <ins>Discussion</ins>: Device attestation refers to the identification and authentication of a device
@@ -389,17 +389,17 @@ configuration management process such that the patches and updates are done secu
 and do not disrupt identification and authentication to other devices.
 <ins>Related Controls</ins>: CM-2, CM-3, CM-6.
 <ins>References</ins>: None.
-```
-### IA-4 IDENTIFIER MANAGEMENT
+   
+* IA-4 IDENTIFIER MANAGEMENT
 
-```
+   
 <ins>Control</ins>: Manage system identifiers by:
 a. Receiving authorization from [ Assignment: organization-defined personnel or roles ] to assign
 an individual, group, role, service, or device identifier;
 b. Selecting an identifier that identifies an individual, group, role, service, or device;
 c. Assigning the identifier to the intended individual, group, role, service, or device; and
-```
-```
+   
+   
 d. Preventing reuse of identifiers for [ Assignment: organization-defined time period ].
 <ins>Discussion</ins>: Common device identifiers include Media Access Control (MAC) addresses, Internet
 Protocol (IP) addresses, or device-unique token identifiers. The management of individual
@@ -412,26 +412,26 @@ service, or device identifiers to different individuals, groups, roles, services
 <ins>Related Controls</ins>: AC-5, IA -2, IA -3, IA -5, IA -8, IA -9, IA -12, MA-4, PE-2, PE-3, PE-4, PL-4, PM-12, PS-
 3 , PS-4, PS-5, SC-37.
 <ins>Control Enhancements</ins>:
-```
-### (1) IDENTIFIER MANAGEMENT | PROHIBIT ACCOUNT IDENTIFIERS AS PUBLIC IDENTIFIERS
+   
+* (1) IDENTIFIER MANAGEMENT / PROHIBIT ACCOUNT IDENTIFIERS AS PUBLIC IDENTIFIERS
 
-```
+   
 Prohibit the use of system account identifiers that are the same as public identifiers for
 individual accounts.
 <ins>Discussion</ins>: Prohibiting account identifiers as public identifiers applies to any publicly
 disclosed account identifier used for communication such as, electronic mail and instant
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.
 
 - 53r
 
-```
+   
 messaging. Prohibiting the use of systems account identifiers that are the same as some
 public identifier, such as the individual identifier section of an electronic mail address, makes
 it more difficult for adversaries to guess user identifiers. Prohibiting account identifiers as
@@ -439,20 +439,20 @@ public identifiers without the implementation of other supporting controls only 
 guessing of identifiers. Additional protections are required for authenticators and credentials
 to protect the account.
 <ins>Related Controls</ins>: AT-2, PT- 7.
-```
-### (2) IDENTIFIER MANAGEMENT | SUPERVISOR AUTHORIZATION
+   
+* (2) IDENTIFIER MANAGEMENT / SUPERVISOR AUTHORIZATION
 
-```
+   
 [Withdrawn: Incorporated into IA -12(1).]
-```
-### (3) IDENTIFIER MANAGEMENT | MULTIPLE FORMS OF CERTIFICATION
+   
+* (3) IDENTIFIER MANAGEMENT / MULTIPLE FORMS OF CERTIFICATION
 
-```
+   
 [Withdrawn: Incorporated into IA -12(2).]
-```
-### (4) IDENTIFIER MANAGEMENT | IDENTIFY USER STATUS
+   
+* (4) IDENTIFIER MANAGEMENT / IDENTIFY USER STATUS
 
-```
+   
 Manage individual identifiers by uniquely identifying each individual as [ Assignment:
 organization-defined characteristic identifying individual status ].
 <ins>Discussion</ins>: Characteristics that identify the status of individuals include contractors, foreign
@@ -461,10 +461,10 @@ characteristics provides additional information about the people with whom organ
 personnel are communicating. For example, it might be useful for a government employee
 to know that one of the individuals on an email message is a contractor.
 <ins>Related Controls</ins>: None.
-```
-### (5) IDENTIFIER MANAGEMENT | DYNAMIC MANAGEMENT
+   
+* (5) IDENTIFIER MANAGEMENT / DYNAMIC MANAGEMENT
 
-```
+   
 Manage individual identifiers dynamically in accordance with [ Assignment: organization-
 defined dynamic identifier policy ].
 <ins>Discussion</ins>: In contrast to conventional approaches to identification that presume static
@@ -474,51 +474,51 @@ previously unknown entities, organizations can anticipate and provision for the 
 establishment of identifiers. Pre-established trust relationships and mechanisms with
 appropriate authorities to validate credentials and related identifiers are essential.
 <ins>Related Controls</ins>: AC-16.
-```
-### (6) IDENTIFIER MANAGEMENT | CROSS-ORGANIZATION MANAGEMENT
+   
+* (6) IDENTIFIER MANAGEMENT / CROSS-ORGANIZATION MANAGEMENT
 
-```
+   
 Coordinate with the following external organizations for cross-organization management
 of identifiers: [ Assignment: organization-defined external organizations ].
 <ins>Discussion</ins>: Cross-organization identifier management provides the capability to identify
 individuals, groups, roles, or devices when conducting cross-organization activities involving
 the processing, storage, or transmission of information.
 <ins>Related Controls</ins>: AU-16, IA -2, IA -5.
-```
-### (7) IDENTIFIER MANAGEMENT | IN-PERSON REGISTRATION
+   
+* (7) IDENTIFIER MANAGEMENT / IN-PERSON REGISTRATION
 
-```
+   
 [Withdrawn: Incorporated into IA -12(4).]
-```
-### (8) IDENTIFIER MANAGEMENT | PAIRWISE PSEUDONYMOUS IDENTIFIERS
+   
+* (8) IDENTIFIER MANAGEMENT / PAIRWISE PSEUDONYMOUS IDENTIFIERS
 
-```
+   
 Generate pairwise pseudonymous identifiers.
 <ins>Discussion</ins>: A pairwise pseudonymous identifier is an opaque unguessable subscriber
 identifier generated by an identity provider for use at a specific individual relying party.
 Generating distinct pairwise pseudonymous identifiers with no identifying information about
 a subscriber discourages subscriber activity tracking and profiling beyond the operational
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.
 
 - 53r
 
-```
+   
 requirements established by an organization. The pairwise pseudonymous identifiers are
 unique to each relying party except in situations where relying parties can show a
 demonstrable relationship justifying an operational need for correlation, or all parties
 consent to being correlated in such a manner.
 <ins>Related Controls</ins>: IA-5.
-```
-### (9) IDENTIFIER MANAGEMENT | ATTRIBUTE MAINTENANCE AND PROTECTION
+   
+* (9) IDENTIFIER MANAGEMENT / ATTRIBUTE MAINTENANCE AND PROTECTION
 
-```
+   
 Maintain the attributes for each uniquely identified individual, device, or service in
 [ Assignment: organization-defined protected central storage ].
 <ins>Discussion</ins>: For each of the entities covered in IA-2, IA -3, IA -8, and IA -9, it is important to
@@ -526,22 +526,22 @@ maintain the attributes for each authenticated entity on an ongoing basis in a c
 (protected) store.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: [FIPS 201 -2], [SP 800- 63 -3], [SP 800 -73-4], [SP 800 -76-2], [SP 800 -78-4].
-```
-### IA-5 AUTHENTICATOR MANAGEMENT
+   
+* IA-5 AUTHENTICATOR MANAGEMENT
 
-```
+   
 <ins>Control</ins>: Manage system authenticators by:
 a. Verifying, as part of the initial authenticator distribution, the identity of the individual,
 group, role, service, or device receiving the authenticator;
 b. Establishing initial authenticator content for any authenticators issued by the organization;
-```
-```
+   
+   
 c. Ensuring that authenticators have sufficient strength of mechanism for their intended use;
 d. Establishing and implementing administrative procedures for initial authenticator
 distribution, for lost or compromised or damaged authenticators, and for revoking
 authenticators;
-```
-```
+   
+   
 e. Changing default authenticators prior to first use;
 f. Changing or refreshing authenticators [ Assignment: organization-defined time period by
 authenticator type ] or when [ Assignment: organization-defined events ] occur;
@@ -562,35 +562,35 @@ implemented via control PL-4 or PS-6 for authenticators in the possession of ind
 controls AC-3, AC-6, and SC-28 for authenticators stored in organizational systems, including
 passwords stored in hashed or encrypted formats or files containing encrypted or hashed
 passwords accessible with administrator privileges.
-```
-```
+   
+   
 Systems support authenticator management by organization-defined settings and restrictions for
 various authenticator characteristics (e.g., minimum password length, validation time window for
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.
 
 - 53r
 
-```
+   
 time synchronous one-time tokens, and number of allowed rejections during the verification
 stage of biometric authentication). Actions can be taken to safeguard individual authenticators,
 including maintaining possession of authenticators, not sharing authenticators with others, and
 immediately reporting lost, stolen, or compromised authenticators. Authenticator management
 includes issuing and revoking authenticators for temporary access when no longer needed.
-```
-```
+   
+   
 <ins>Related Controls</ins>: AC-3, AC-6, CM-6, IA -2, IA -4, IA -7, IA -8, IA -9, MA-4, PE-2, PL-4, SC-12, SC-13.
 <ins>Control Enhancements</ins>:
-```
-### (1) AUTHENTICATOR MANAGEMENT | PASSWORD-BASED AUTHENTICATION
+   
+* (1) AUTHENTICATOR MANAGEMENT / PASSWORD-BASED AUTHENTICATION
 
-```
+   
 For password-based authentication:
 (a) Maintain a list of commonly-used, expected, or compromised passwords and update
 the list [ Assignment: organization-defined frequency ] and when organizational
@@ -619,10 +619,10 @@ used, compromised, or expected passwords includes passwords obtained from previo
 breach corpuses, dictionary words, and repetitive or sequential characters. The list includes
 context-specific words, such as the name of the service, username, and derivatives thereof.
 <ins>Related Controls</ins>: IA-6.
-```
-### (2) AUTHENTICATOR MANAGEMENT | PUBLIC KEY-BASED AUTHENTICATION
+   
+* (2) AUTHENTICATOR MANAGEMENT / PUBLIC KEY-BASED AUTHENTICATION
 
-```
+   
 (a) For public key-based authentication:
 (1) Enforce authorized access to the corresponding private key; and
 (2) Map the authenticated identity to the account of the individual or group; and
@@ -631,18 +631,18 @@ context-specific words, such as the name of the service, username, and derivativ
 accepted trust anchor, including checking certificate status information; and
 (2) Implement a local cache of revocation data to support path discovery and
 validation.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.
 
 - 53r
 
-```
+   
 <ins>Discussion</ins>: Public key cryptography is a valid authentication mechanism for individuals,
 machines, and devices. For PKI solutions, status information for certification paths includes
 certificate revocation lists or certificate status protocol responses. For PIV cards, certificate
@@ -652,22 +652,22 @@ cache of revocation data to support path discovery and validation also supports 
 availability in situations where organizations are unable to access revocation information via
 the network.
 <ins>Related Controls</ins>: IA-3, SC-17.
-```
-### (3) AUTHENTICATOR MANAGEMENT | IN-PERSON OR TRUSTED EXTERNAL PARTY REGISTRATION
+   
+* (3) AUTHENTICATOR MANAGEMENT / IN-PERSON OR TRUSTED EXTERNAL PARTY REGISTRATION
 
-```
+   
 [Withdrawn: Incorporated into IA -12(4).]
-```
-### (4) AUTHENTICATOR MANAGEMENT | AUTOMATED SUPPORT FOR PASSWORD STRENGTH
+   
+* (4) AUTHENTICATOR MANAGEMENT / AUTOMATED SUPPORT FOR PASSWORD STRENGTH
 
-### DETERMINATION
+* DETERMINATION
 
-```
+   
 [Withdrawn: Incorporated into IA -5(1).]
-```
-### (5) AUTHENTICATOR MANAGEMENT | CHANGE AUTHENTICATORS PRIOR TO DELIVERY
+   
+* (5) AUTHENTICATOR MANAGEMENT / CHANGE AUTHENTICATORS PRIOR TO DELIVERY
 
-```
+   
 Require developers and installers of system components to provide unique authenticators
 or change default authenticators prior to delivery and installation.
 <ins>Discussion</ins>: Changing authenticators prior to the delivery and installation of system
@@ -679,10 +679,10 @@ shelf information technology products. Requirements for unique authenticators ca
 included in acquisition documents prepared by organizations when procuring systems or
 system components.
 <ins>Related Controls</ins>: None.
-```
-### (6) AUTHENTICATOR MANAGEMENT | PROTECTION OF AUTHENTICATORS
+   
+* (6) AUTHENTICATOR MANAGEMENT / PROTECTION OF AUTHENTICATORS
 
-```
+   
 Protect authenticators commensurate with the security category of the information to
 which use of the authenticator permits access.
 <ins>Discussion</ins>: For systems that contain multiple security categories of information without
@@ -691,10 +691,10 @@ access to the systems are protected commensurate with the highest security categ
 information on the systems. Security categories of information are determined as part of the
 security categorization process.
 <ins>Related Controls</ins>: RA-2.
-```
-### (7) AUTHENTICATOR MANAGEMENT | NO EMBEDDED UNENCRYPTED STATIC AUTHENTICATORS
+   
+* (7) AUTHENTICATOR MANAGEMENT / NO EMBEDDED UNENCRYPTED STATIC AUTHENTICATORS
 
-```
+   
 Ensure that unencrypted static authenticators are not embedded in applications or
 other forms of static storage.
 <ins>Discussion</ins>: In addition to applications, other forms of static storage include access scripts
@@ -702,20 +702,20 @@ and function keys. Organizations exercise caution when determining whether embed
 stored authenticators are in encrypted or unencrypted form. If authenticators are used in
 the manner stored, then those representations are considered unencrypted authenticators.
 <ins>Related Controls</ins>: None.
-```
-### (8) AUTHENTICATOR MANAGEMENT | MULTIPLE SYSTEM ACCOUNTS
+   
+* (8) AUTHENTICATOR MANAGEMENT / MULTIPLE SYSTEM ACCOUNTS
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.
 
 - 53r
 
-```
+   
 Implement [ Assignment: organization-defined security controls ] to manage the risk of
 compromise due to individuals having accounts on multiple systems.
 <ins>Discussion</ins>: When individuals have accounts on multiple systems and use the same
@@ -726,10 +726,10 @@ mechanism, or using some form of one-time passwords on all systems. Organization
 also use rules of behavior (see PL-4) and access agreements (see PS-6) to mitigate the risk of
 multiple system accounts.
 <ins>Related Controls</ins>: PS-6.
-```
-### (9) AUTHENTICATOR MANAGEMENT | FEDERATED CREDENTIAL MANAGEMENT
+   
+* (9) AUTHENTICATOR MANAGEMENT / FEDERATED CREDENTIAL MANAGEMENT
 
-```
+   
 Use the following external organizations to federate credentials: [ Assignment:
 organization-defined external organizations ].
 <ins>Discussion</ins>: Federation provides organizations with the capability to authenticate individuals
@@ -737,10 +737,10 @@ and devices when conducting cross-organization activities involving the processi
 or transmission of information. Using a specific list of approved external organizations for
 authentication helps to ensure that those organizations are vetted and trusted.
 <ins>Related Controls</ins>: AU-7, AU-16.
-```
-### (10) AUTHENTICATOR MANAGEMENT | DYNAMIC CREDENTIAL BINDING
+   
+* (10) AUTHENTICATOR MANAGEMENT / DYNAMIC CREDENTIAL BINDING
 
-```
+   
 Bind identities and authenticators dynamically using the following rules: [ Assignment:
 organization-defined binding rules ].
 <ins>Discussion</ins>: Authentication requires some form of binding between an identity and the
@@ -756,15 +756,15 @@ identity after authentication. In these situations, organizations can anticipate
 provisioning of identities. Pre-established trust relationships and mechanisms with
 appropriate authorities to validate identities and related credentials are essential.
 <ins>Related Controls</ins>: AU-16, IA -5.
-```
-### (11) AUTHENTICATOR MANAGEMENT | HARDWARE TOKEN-BASED AUTHENTICATION
+   
+* (11) AUTHENTICATOR MANAGEMENT / HARDWARE TOKEN-BASED AUTHENTICATION
 
-```
+   
 [Withdrawn: Incorporated into IA -2(1) and IA -2(2).]
-```
-### (12) AUTHENTICATOR MANAGEMENT | BIOMETRIC AUTHENTICATION PERFORMANCE
+   
+* (12) AUTHENTICATOR MANAGEMENT / BIOMETRIC AUTHENTICATION PERFORMANCE
 
-```
+   
 For biometric-based authentication, employ mechanisms that satisfy the following
 biometric quality requirements [ Assignment: organization-defined biometric quality
 requirements ].
@@ -776,33 +776,33 @@ serves as the basis for comparison. Matching performance is the rate at which a 
 algorithm correctly results in a match for a genuine user and rejects other users. Biometric
 performance requirements include the match rate, which reflects the accuracy of the
 biometric matching algorithm used by a system.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.
 
 - 53r
 
-```
+   
 <ins>Related Controls</ins>: AC-7.
-```
-### (13) AUTHENTICATOR MANAGEMENT | EXPIRATION OF CACHED AUTHENTICATORS
+   
+* (13) AUTHENTICATOR MANAGEMENT / EXPIRATION OF CACHED AUTHENTICATORS
 
-```
+   
 Prohibit the use of cached authenticators after [ Assignment: organization-defined time
 period ].
 <ins>Discussion</ins>: Cached authenticators are used to authenticate to the local machine when the
 network is not available. If cached authentication information is out of date, the validity of
 the authentication information may be questionable.
 <ins>Related Controls</ins>: None.
-```
-### (14) AUTHENTICATOR MANAGEMENT | MANAGING CONTENT OF PKI TRUST STORES
+   
+* (14) AUTHENTICATOR MANAGEMENT / MANAGING CONTENT OF PKI TRUST STORES
 
-```
+   
 For PKI-based authentication, employ an organization-wide methodology for managing the
 content of PKI trust stores installed across all platforms, including networks, operating
 systems, browsers, and applications.
@@ -810,10 +810,10 @@ systems, browsers, and applications.
 helps improve the accuracy and currency of PKI-based authentication credentials across the
 organization.
 <ins>Related Controls</ins>: None.
-```
-### (15) AUTHENTICATOR MANAGEMENT | GSA-APPROVED PRODUCTS AND SERVICES
+   
+* (15) AUTHENTICATOR MANAGEMENT / GSA-APPROVED PRODUCTS AND SERVICES
 
-```
+   
 Use only General Services Administration-approved products and services for identity,
 credential, and access management.
 <ins>Discussion</ins>: General Services Administration (GSA)-approved products and services are
@@ -823,12 +823,12 @@ teams to design and build functional and secure systems that comply with Federal
 Credential, and Access Management (FICAM) policies, technologies, and implementation
 patterns.
 <ins>Related Controls</ins>: None.
-```
-### (16) AUTHENTICATOR MANAGEMENT | IN-PERSON OR TRUSTED EXTERNAL PARTY AUTHENTICATOR
+   
+* (16) AUTHENTICATOR MANAGEMENT / IN-PERSON OR TRUSTED EXTERNAL PARTY AUTHENTICATOR
 
-### ISSUANCE
+* ISSUANCE
 
-```
+   
 Require that the issuance of [ Assignment: organization-defined types of and/or specific
 authenticators ] be conducted [ Selection: in person; by a trusted external party ] before
 [ Assignment: organization-defined registration authority ] with authorization by
@@ -836,12 +836,12 @@ authenticators ] be conducted [ Selection: in person; by a trusted external part
 <ins>Discussion</ins>: Issuing authenticators in person or by a trusted external party enhances and
 reinforces the trustworthiness of the identity proofing process.
 <ins>Related Controls</ins>: IA-12.
-```
-### (17) AUTHENTICATOR MANAGEMENT | PRESENTATION ATTACK DETECTION FOR BIOMETRIC
+   
+* (17) AUTHENTICATOR MANAGEMENT / PRESENTATION ATTACK DETECTION FOR BIOMETRIC
 
-### AUTHENTICATORS
+* AUTHENTICATORS
 
-```
+   
 Employ presentation attack detection mechanisms for biometric-based authentication.
 <ins>Discussion</ins>: Biometric characteristics do not constitute secrets. Such characteristics can be
 obtained by online web accesses, taking a picture of someone with a camera phone to
@@ -851,20 +851,20 @@ pattern). Presentation attack detection technologies including liveness detectio
 mitigate the risk of these types of attacks by making it difficult to produce artifacts intended
 to defeat the biometric sensor.
 <ins>Related Controls</ins>: AC-7.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.
 
 - 53r
 
-### (18) AUTHENTICATOR MANAGEMENT | PASSWORD MANAGERS
+* (18) AUTHENTICATOR MANAGEMENT / PASSWORD MANAGERS
 
-```
+   
 (a) Employ [ Assignment: organization-defined password managers ] to generate and
 manage passwords; and
 (b) Protect the passwords using [ Assignment: organization-defined controls ].
@@ -879,14 +879,14 @@ collection offline in a token.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: [FIPS 140-3], [FIPS 180 -4], [FIPS 201 -2], [FIPS 202 ], [SP 800- 63 -3], [SP 800 -73-4], [SP
 800 -76-2], [SP 800 -78-4], [IR 7539], [IR 7817 ], [IR 7849 ], [IR 7870 ], [IR 8040 ].
-```
-### IA-6 AUTHENTICATION FEEDBACK
+   
+* IA-6 AUTHENTICATION FEEDBACK
 
-```
+   
 <ins>Control</ins>: Obscure feedback of authentication information during the authentication process to
 protect the information from possible exploitation and use by unauthorized individuals.
-```
-```
+   
+   
 <ins>Discussion</ins>: Authentication feedback from systems does not provide information that would
 allow unauthorized individuals to compromise authentication mechanisms. For some types of
 systems, such as desktops or notebooks with relatively large monitors, the threat (referred to as
@@ -896,15 +896,15 @@ of typographic input errors due to small keyboards. Thus, the means for obscurin
 feedback is selected accordingly. Obscuring authentication feedback includes displaying asterisks
 when users type passwords into input devices or displaying feedback for a very limited time
 before obscuring it.
-```
-```
+   
+   
 <ins>Related Controls</ins>: AC-3.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: None.
-```
-### IA-7 CRYPTOGRAPHIC MODULE AUTHENTICATION
+   
+* IA-7 CRYPTOGRAPHIC MODULE AUTHENTICATION
 
-```
+   
 <ins>Control</ins>: Implement mechanisms for authentication to a cryptographic module that meet the
 requirements of applicable laws, executive orders, directives, policies, regulations, standards,
 and guidelines for such authentication.
@@ -914,20 +914,20 @@ assume the requested role and perform services within that role.
 <ins>Related Controls</ins>: AC-3, IA -5, SA-4, SC-12, SC-13.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [FIPS 140-3].
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.
 
 - 53r
 
-### IA-8 IDENTIFICATION AND AUTHENTICATION (NON-ORGANIZATIONAL USERS)
+* IA-8 IDENTIFICATION AND AUTHENTICATION (NON-ORGANIZATIONAL USERS)
 
-```
+   
 <ins>Control</ins>: Uniquely identify and authenticate non-organizational users or processes acting on
 behalf of non-organizational users.
 <ins>Discussion</ins>: Non-organizational users include system users other than organizational users
@@ -941,12 +941,12 @@ and systems with the need to protect and adequately mitigate risk.
 <ins>Related Controls</ins>: AC-2, AC-6, AC-14, AC-17, AC-18, AU-6, IA -2, IA -4, IA -5, IA -10, IA -11, MA-4, RA-
 3 , SA-4, SC-8.
 <ins>Control Enhancements</ins>:
-```
-### (1) IDENTIFICATION AND AUTHENTICATION (NON-ORGANIZATIONAL USERS) | ACCEPTANCE OF PIV
+   
+* (1) IDENTIFICATION AND AUTHENTICATION (NON-ORGANIZATIONAL USERS) / ACCEPTANCE OF PIV
 
-### CREDENTIALS FROM OTHER AGENCIES
+* CREDENTIALS FROM OTHER AGENCIES
 
-```
+   
 Accept and electronically verify Personal Identity Verification-compliant credentials from
 other federal agencies.
 <ins>Discussion</ins>: Acceptance of Personal Identity Verification (PIV) credentials from other federal
@@ -955,12 +955,12 @@ those credentials issued by federal agencies that conform to FIPS Publication 20
 supporting guidelines. The adequacy and reliability of PIV card issuers are addressed and
 authorized using [SP 800 -79- 2 ].
 <ins>Related Controls</ins>: PE-3.
-```
-### (2) IDENTIFICATION AND AUTHENTICATION (NON-ORGANIZATIONAL USERS) | ACCEPTANCE OF EXTERNAL
+   
+* (2) IDENTIFICATION AND AUTHENTICATION (NON-ORGANIZATIONAL USERS) / ACCEPTANCE OF EXTERNAL
 
-### AUTHENTICATORS
+* AUTHENTICATORS
 
-```
+   
 (a) Accept only external authenticators that are NIST-compliant; and
 (b) Document and maintain a list of accepted external authenticators.
 <ins>Discussion</ins>: Acceptance of only NIST-compliant external authenticators applies to
@@ -972,48 +972,48 @@ Meeting or exceeding Federal requirements allows Federal Government relying part
 trust external authenticators in connection with an authentication transaction at a specified
 authenticator assurance level.
 <ins>Related Controls</ins>: None.
-```
-### (3) IDENTIFICATION AND AUTHENTICATION (NON-ORGANIZATIONAL USERS) | USE OF FICAM-APPROVED
+   
+* (3) IDENTIFICATION AND AUTHENTICATION (NON-ORGANIZATIONAL USERS) / USE OF FICAM-APPROVED
 
-### PRODUCTS
+* PRODUCTS
 
-```
+   
 [Withdrawn: Incorporated into IA -8(2).]
-```
-### (4) IDENTIFICATION AND AUTHENTICATION (NON-ORGANIZATIONAL USERS) | USE OF DEFINED PROFILES
+   
+* (4) IDENTIFICATION AND AUTHENTICATION (NON-ORGANIZATIONAL USERS) / USE OF DEFINED PROFILES
 
-```
+   
 Conform to the following profiles for identity management [ Assignment: organization-
 defined identity management profiles ].
 <ins>Discussion</ins>: Organizations define profiles for identity management based on open identity
 management standards. To ensure that open identity management standards are viable,
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.
 
 - 53r
 
-```
+   
 robust, reliable, sustainable, and interoperable as documented, the Federal Government
 assesses and scopes the standards and technology implementations against applicable laws,
 executive orders, directives, policies, regulations, standards, and guidelines.
 <ins>Related Controls</ins>: None.
-```
-### (5) IDENTIFICATION AND AUTHENTICATION (NON-ORGANIZATIONAL USERS) | ACCEPTANCE OF PIV-I
+   
+* (5) IDENTIFICATION AND AUTHENTICATION (NON-ORGANIZATIONAL USERS) / ACCEPTANCE OF PIV-I
 
-### CREDENTIALS
+* CREDENTIALS
 
-```
+   
 Accept and verify federated or PKI credentials that meet [ Assignment: organization-
-```
+   
 ## defined policy ].
 
-```
+   
 <ins>Discussion</ins>: Acceptance of PIV-I credentials can be implemented by PIV, PIV-I, and other
 commercial or external identity providers. The acceptance and verification of Personal
 Identity Verification (PIV)-I-compliant credentials apply to both logical and physical access
@@ -1027,10 +1027,10 @@ to the Federal Bridge PIV-I Certificate Policy. A PIV-I provider is cross-certif
 (directly or through another PKI bridge) with policies that have been mapped and approved
 as meeting the requirements of the PIV-I policies defined in the FBCA certificate policy.
 <ins>Related Controls</ins>: None.
-```
-### (6) IDENTIFICATION AND AUTHENTICATION (NON-ORGANIZATIONAL USERS) | DISASSOCIABILITY
+   
+* (6) IDENTIFICATION AND AUTHENTICATION (NON-ORGANIZATIONAL USERS) / DISASSOCIABILITY
 
-```
+   
 Implement the following measures to disassociate user attributes or identifier assertion
 relationships among individuals, credential service providers, and relying parties:
 [ Assignment: organization-defined measures ].
@@ -1041,10 +1041,10 @@ make identity attributes less visible to transmitting parties can reduce these p
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: [OMB A-130], [FED PKI], [FIPS 201 -2], [SP 800- 63 -3], [SP 800- 79 -2], [SP 800 -116], [IR
 8062 ].
-```
-### IA-9 SERVICE IDENTIFICATION AND AUTHENTICATION
+   
+* IA-9 SERVICE IDENTIFICATION AND AUTHENTICATION
 
-```
+   
 <ins>Control</ins>: Uniquely identify and authenticate [ Assignment: organization-defined system services
 and applications ] before establishing communications with devices, users, or other services or
 applications.
@@ -1058,33 +1058,33 @@ architectures. In such situations, the identification and authentication decisio
 identifiers and authentication data) are provided to the services that need to act on those
 decisions.
 <ins>Related Controls</ins>: IA-3, IA -4, IA -5, SC-8.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.
 
 - 53r
 
-```
+   
 <ins>Control Enhancements</ins>:
-```
-### (1) SERVICE IDENTIFICATION AND AUTHENTICATION | INFORMATION EXCHANGE
+   
+* (1) SERVICE IDENTIFICATION AND AUTHENTICATION / INFORMATION EXCHANGE
 
 ## [Withdrawn: Incorporated into IA -9.]
 
-### (2) SERVICE IDENTIFICATION AND AUTHENTICATION | TRANSMISSION OF DECISIONS
+* (2) SERVICE IDENTIFICATION AND AUTHENTICATION / TRANSMISSION OF DECISIONS
 
-```
+   
 [Withdrawn: Incorporated into IA -9.]
 <ins>References</ins>: None.
-```
-### IA-10 ADAPTIVE AUTHENTICATION
+   
+* IA-10 ADAPTIVE AUTHENTICATION
 
-```
+   
 <ins>Control</ins>: Require individuals accessing the system to employ [ Assignment: organization-defined
 supplemental authentication techniques or mechanisms ] under specific [ Assignment:
 organization-defined circumstances or situations ].
@@ -1103,10 +1103,10 @@ multi-factor authentication.
 <ins>Related Controls</ins>: IA-2, IA -8.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [SP 800-63-3].
-```
-### IA-11 RE-AUTHENTICATION
+   
+* IA-11 RE-AUTHENTICATION
 
-```
+   
 <ins>Control</ins>: Require users to re-authenticate when [ Assignment: organization-defined
 circumstances or situations requiring re-authentication ].
 <ins>Discussion</ins>: In addition to the re-authentication requirements associated with device locks,
@@ -1116,26 +1116,26 @@ the execution of privileged functions occurs, after a fixed time period, or peri
 <ins>Related Controls</ins>: AC-3, AC-11, IA -2, IA -3, IA -4, IA -8.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: None.
-```
-### IA-12 IDENTITY PROOFING
+   
+* IA-12 IDENTITY PROOFING
 
-```
+   
 <ins>Control</ins>:
 a. Identity proof users that require accounts for logical access to systems based on appropriate
 identity assurance level requirements as specified in applicable standards and guidelines;
 b. Resolve user identities to a unique individual; and
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.
 
 - 53r
 
-```
+   
 c. Collect, validate, and verify identity evidence.
 <ins>Discussion</ins>: Identity proofing is the process of collecting, validating, and verifying a user’s
 identity information for the purposes of establishing credentials for accessing a system. Identity
@@ -1146,13 +1146,13 @@ directives, regulations, or policies that address the collection of identity evi
 personnel consult with the senior agency official for privacy and legal counsel regarding such
 requirements.
 <ins>Related Controls</ins>: AC-5, IA -1, IA -2, IA -3, IA -4, IA -5, IA -6, IA -8.
-```
-```
+   
+   
 <ins>Control Enhancements</ins>:
-```
-### (1) IDENTITY PROOFING | SUPERVISOR AUTHORIZATION
+   
+* (1) IDENTITY PROOFING / SUPERVISOR AUTHORIZATION
 
-```
+   
 Require that the registration process to receive an account for logical access includes
 supervisor or sponsor authorization.
 <ins>Discussion</ins>: Including supervisor or sponsor authorization as part of the registration process
@@ -1161,10 +1161,10 @@ of the account, the account is essential to carry out organizational missions an
 and the user’s privileges are appropriate for the anticipated responsibilities and authorities
 within the organization.
 <ins>Related Controls</ins>: None.
-```
-### (2) IDENTITY PROOFING | IDENTITY EVIDENCE
+   
+* (2) IDENTITY PROOFING / IDENTITY EVIDENCE
 
-```
+   
 Require evidence of individual identification be presented to the registration authority.
 <ins>Discussion</ins>: I dentity evidence, such as documentary evidence or a combination of
 documents and biometrics, reduces the likelihood of individuals using fraudulent
@@ -1172,10 +1172,10 @@ identification to establish an identity or at least increases the work factor of
 adversaries. The forms of acceptable evidence are consistent with the risks to the systems,
 roles, and privileges associated with the user’s account.
 <ins>Related Controls</ins>: None.
-```
-### (3) IDENTITY PROOFING | IDENTITY EVIDENCE VALIDATION AND VERIFICATION
+   
+* (3) IDENTITY PROOFING / IDENTITY EVIDENCE VALIDATION AND VERIFICATION
 
-```
+   
 Require that the presented identity evidence be validated and verified through
 [ Assignment: organizational defined methods of validation and verification ].
 <ins>Discussion</ins>: Validation and verification of identity evidence increases the assurance that
@@ -1187,32 +1187,32 @@ identity and the actual existence of the user presenting the evidence. Acceptabl
 for validating and verifying identity evidence are consistent with the risks to the systems,
 roles, and privileges associated with the users account.
 <ins>Related Controls</ins>: None.
-```
-### (4) IDENTITY PROOFING | IN-PERSON VALIDATION AND VERIFICATION
+   
+* (4) IDENTITY PROOFING / IN-PERSON VALIDATION AND VERIFICATION
 
-```
+   
 Require that the validation and verification of identity evidence be conducted in person
 before a designated registration authority.
 <ins>Discussion</ins>: In-person proofing reduces the likelihood of fraudulent credentials being issued
 because it requires the physical presence of individuals, the presentation of physical identity
 documents, and actual face-to-face interactions with designated registration authorities.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.
 
 - 53r
 
-```
+   
 <ins>Related Controls</ins>: None.
-```
-### (5) IDENTITY PROOFING | ADDRESS CONFIRMATION
+   
+* (5) IDENTITY PROOFING / ADDRESS CONFIRMATION
 
-```
+   
 Require that a [ Selection: registration code; notice of proofing ] be delivered through an
 out-of-band channel to verify the users address (physical or digital) of record.
 <ins>Discussion</ins>: To make it more difficult for adversaries to pose as legitimate users during the
@@ -1224,29 +1224,29 @@ asserted by the user. The address can include a physical or digital address. A h
 an example of a physical address. Email addresses and telephone numbers are examples of
 digital addresses.
 <ins>Related Controls</ins>: IA -12.
-```
-### (6) IDENTITY PROOFING | ACCEPT EXTERNALLY-PROOFED IDENTITIES
+   
+* (6) IDENTITY PROOFING / ACCEPT EXTERNALLY-PROOFED IDENTITIES
 
-```
+   
 Accept externally-proofed identities at [ Assignment: organization-defined identity
 assurance level ].
 <ins>Discussion</ins>: To limit unnecessary re-proofing of identities, particularly of non-PIV users,
 organizations accept proofing conducted at a commensurate level of assurance by other
 agencies or organizations. Proofing is consistent with organizational security policy and the
-```
+   
 ## identity assurance level appropriate for the system, application, or information accessed.
 
-```
+   
 Accepting externally-proofed identities is a fundamental component of managing federated
 identities across agencies and organizations.
 <ins>Related Controls</ins>: IA-3, IA -4, IA -5, IA -8.
-```
+   
 ## <ins>References</ins>: [FIPS 201 -2], [SP 800- 63 -3], [SP 800-63A], [SP 800 -79-2].
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.
@@ -1255,17 +1255,17 @@ https://doi.org/10.6028/NIST.SP.
 
 # 3.8 INCIDENT RESPONSE
 
-### Quick link to Incident Response Summary Table
+* Quick link to Incident Response Summary Table
 
-### IR-1 POLICY AND PROCEDURES
+* IR-1 POLICY AND PROCEDURES
 
-```
+   
 <ins>Control</ins>:
-```
-```
+   
+   
 a. Develop, document, and disseminate to [ Assignment: organization-defined personnel or
 roles ]:
-```
+   
 1. [ _Selection (one or more): organization-level; mission/business process-level; system-_
     _level_ ] incident response policy that:
     (a) Addresses purpose, scope, roles, responsibilities, management commitment,
@@ -1298,29 +1298,29 @@ incident response policy and procedures include assessment or audit findings, se
 incidents, or changes in laws, executive orders, directives, regulations, policies, standards, and
 guidelines. Simply restating controls does not constitute an organizational policy or procedure.
 
-```
+   
 <ins>Related Controls</ins>: PM-9, PS-8, SI-12.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [OMB A-130], [SP 800-12], [SP 800- 30 ], [SP 800-39], [SP 800- 50 ], [SP 800 -61], [SP
 800 -83], [SP 800 -100].
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.
 
 - 53r
 
-### IR-2 INCIDENT RESPONSE TRAINING
+* IR-2 INCIDENT RESPONSE TRAINING
 
-```
+   
 <ins>Control</ins>:
 a. Provide incident response training to system users consistent with assigned roles and
 responsibilities:
-```
+   
 1. Within [ _Assignment: organization-defined time period_ ] of assuming an incident response
     role or responsibility or acquiring system access;
 2. When required by system changes; and
@@ -1341,12 +1341,12 @@ assessment or audit findings, or changes in applicable laws, executive orders, d
 regulations, policies, standards, and guidelines.
 <ins>Related Controls</ins>: AT-2, AT-3, AT-4, CP-3, IR -3, IR -4, IR -8, IR -9.
 
-```
+   
 <ins>Control Enhancements</ins>:
-```
-### (1) INCIDENT RESPONSE TRAINING | SIMULATED EVENTS
+   
+* (1) INCIDENT RESPONSE TRAINING / SIMULATED EVENTS
 
-```
+   
 Incorporate simulated events into incident response training to facilitate the required
 response by personnel in crisis situations.
 <ins>Discussion</ins>: Organizations establish requirements for responding to incidents in incident
@@ -1355,38 +1355,38 @@ ensure that personnel understand their individual responsibilities and what spec
 to take in crisis situations. Incident response training includes tabletop exercises that
 simulate a breach. See IR -2(3).
 <ins>Related Controls</ins>: None.
-```
-### (2) INCIDENT RESPONSE TRAINING | AUTOMATED TRAINING ENVIRONMENTS
+   
+* (2) INCIDENT RESPONSE TRAINING / AUTOMATED TRAINING ENVIRONMENTS
 
-```
+   
 Provide an incident response training environment using [ Assignment: organization-
 defined automated mechanisms ].
 <ins>Discussion</ins>: Automated mechanisms can provide a more thorough and realistic incident
-```
+   
 ## response training environment. This can be accomplished, for example, by providing more
 
-```
+   
 complete coverage of incident response issues, selecting more realistic training scenarios
 and environments, and stressing the response capability.
 <ins>Related Controls</ins>: None.
-```
-### (3) INCIDENT RESPONSE TRAINING | BREACH
+   
+* (3) INCIDENT RESPONSE TRAINING / BREACH
 
-```
+   
 Provide incident response training on how to identify and respond to a breach, including
 the organization’s process for reporting a breach.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Discussion</ins>: For federal agencies, an incident that involves personally identifiable
 information is considered a breach. A breach results in the loss of control, compromise,
 unauthorized disclosure, unauthorized acquisition, or a similar occurrence where a person
@@ -1397,18 +1397,18 @@ individuals to report both confirmed and suspected breaches involving informatio
 medium or form, including paper, oral, and electronic. Incident response training includes
 tabletop exercises that simulate a breach. See IR -2(1).
 <ins>Related Controls</ins>: None.
-```
-```
+   
+   
 <ins>References</ins>: [OMB M-17-12], [SP 800 -50].
-```
-### IR-3 INCIDENT RESPONSE TESTING
+   
+* IR-3 INCIDENT RESPONSE TESTING
 
-```
+   
 <ins>Control</ins>: Test the effectiveness of the incident response capability for the system [ Assignment:
-```
+   
 ## organization-defined frequency ] using the following tests: [ Assignment: organization-defined
 
-```
+   
 tests ].
 <ins>Discussion</ins>: Organizations test incident response capabilities to determine their effectiveness
 and identify potential weaknesses or deficiencies. Incident response testing includes the use of
@@ -1418,10 +1418,10 @@ assets and individuals due to incident response. The use of qualitative and quan
 in determining the effectiveness of incident response processes.
 <ins>Related Controls</ins>: CP-3, CP-4, IR -2, IR -4, IR -8, PM-14.
 <ins>Control Enhancements</ins>:
-```
-### (1) INCIDENT RESPONSE TESTING | AUTOMATED TESTING
+   
+* (1) INCIDENT RESPONSE TESTING / AUTOMATED TESTING
 
-```
+   
 Test the incident response capability using [ Assignment: organization-defined automated
 mechanisms ].
 <ins>Discussion</ins>: Organizations use automated mechanisms to more thoroughly and effectively
@@ -1429,49 +1429,49 @@ test incident response capabilities. This can be accomplished by providing more 
 coverage of incident response issues, selecting realistic test scenarios and environments, and
 stressing the response capability.
 <ins>Related Controls</ins>: None.
-```
-### (2) INCIDENT RESPONSE TESTING | COORDINATION WITH RELATED PLANS
+   
+* (2) INCIDENT RESPONSE TESTING / COORDINATION WITH RELATED PLANS
 
-```
+   
 Coordinate incident response testing with organizational elements responsible for related
 plans.
 <ins>Discussion</ins>: Organizational plans related to incident response testing include business
 continuity plans, disaster recovery plans, continuity of operations plans, contingency plans,
 crisis communications plans, critical infrastructure plans, and occupant emergency plans.
 <ins>Related Controls</ins>: None.
-```
-### (3) INCIDENT RESPONSE TESTING | CONTINUOUS IMPROVEMENT
+   
+* (3) INCIDENT RESPONSE TESTING / CONTINUOUS IMPROVEMENT
 
-```
+   
 Use qualitative and quantitative data from testing to:
 (a) Determine the effectiveness of incident response processes;
 (b) Continuously improve incident response processes; and
 (c) Provide incident response measures and metrics that are accurate, consistent, and in a
 reproducible format.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Discussion</ins>: To help incident response activities function as intended, organizations may use
 metrics and evaluation criteria to assess incident response programs as part of an effort to
 continually improve response performance. These efforts facilitate improvement in incident
 response efficacy and lessen the impact of incidents.
 <ins>Related Controls</ins>: None.
-```
-```
+   
+   
 <ins>References</ins>: [OMB A-130], [SP 800 -84], [SP 800 -115].
-```
-### IR-4 INCIDENT HANDLING
+   
+* IR-4 INCIDENT HANDLING
 
-```
+   
 <ins>Control</ins>:
 a. Implement an incident handling capability for incidents that is consistent with the incident
 response plan and includes preparation, detection and analysis, containment, eradication,
@@ -1479,8 +1479,8 @@ and recovery;
 b. Coordinate incident handling activities with contingency planning activities;
 c. Incorporate lessons learned from ongoing incident handling activities into incident response
 procedures, training, and testing, and implement the resulting changes accordingly; and
-```
-```
+   
+   
 d. Ensure the rigor, intensity, scope, and results of incident handling activities are comparable
 and predictable across the organization.
 <ins>Discussion</ins>: Organizations recognize that incident response capabilities are dependent on the
@@ -1504,30 +1504,30 @@ than authorized purposes.
 <ins>Related Controls</ins>: AC-19, AU-6, AU-7, CM-6, CP-2, CP-3, CP-4, IR -2, IR -3, IR -6, IR -8, PE-6, PL-2,
 PM-12, SA-8, SC-5, SC-7, SI-3, SI-4, SI-7.
 <ins>Control Enhancements</ins>:
-```
-### (1) INCIDENT HANDLING | AUTOMATED INCIDENT HANDLING PROCESSES
+   
+* (1) INCIDENT HANDLING / AUTOMATED INCIDENT HANDLING PROCESSES
 
-```
+   
 Support the incident handling process using [ Assignment: organization-defined automated
 mechanisms ].
 <ins>Discussion</ins>: Automated mechanisms that support incident handling processes include online
 incident management systems and tools that support the collection of live response data,
 full network packet capture, and forensic analysis.
 <ins>Related Controls</ins>: None.
-```
-### (2) INCIDENT HANDLING | DYNAMIC RECONFIGURATION
+   
+* (2) INCIDENT HANDLING / DYNAMIC RECONFIGURATION
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 Include the following types of dynamic reconfiguration for [ Assignment: organization-
 defined system components ] as part of the incident response capability: [ Assignment:
 organization-defined types of dynamic reconfiguration ].
@@ -1539,12 +1539,12 @@ breaches or compromises. Organizations include specific time frames for achievin
 reconfiguration of systems in the definition of the reconfiguration capability, considering the
 potential need for rapid response to ef fectively address cyber threats.
 <ins>Related Controls</ins>: AC-2, AC-4, CM-2.
-```
-### (3) INCIDENT HANDLING | CONTINUITY OF OPERATIONS
+   
+* (3) INCIDENT HANDLING / CONTINUITY OF OPERATIONS
 
 ## Identify [ Assignment: organization-defined classes of incidents ] and take the following
 
-```
+   
 actions in response to those incidents to ensure continuation of organizational mission and
 business functions: [ Assignment: organization-defined actions to take in response to
 classes of incidents ].
@@ -1557,20 +1557,20 @@ reserved for when systems are under attack. Organizations consider whether conti
 operations requirements during an incident conflict with the capability to automatically
 disable the system as specified as part of IR -4(5).
 <ins>Related Controls</ins>: None.
-```
-### (4) INCIDENT HANDLING | INFORMATION CORRELATION
+   
+* (4) INCIDENT HANDLING / INFORMATION CORRELATION
 
-```
+   
 Correlate incident information and individual incident responses to achieve an
 organization-wide perspective on incident awareness and response.
 <ins>Discussion</ins>: Sometimes, a threat event, such as a hostile cyber-attack, can only be observed
 by bringing together information from different sources, including various reports and
 reporting procedures established by organizations.
 <ins>Related Controls</ins>: None.
-```
-### (5) INCIDENT HANDLING | AUTOMATIC DISABLING OF SYSTEM
+   
+* (5) INCIDENT HANDLING / AUTOMATIC DISABLING OF SYSTEM
 
-```
+   
 Implement a configurable capability to automatically disable the system if [ Assignment:
 organization-defined security violations ] are detected.
 <ins>Discussion</ins>: Organizations consider whether the capability to automatically disable the
@@ -1580,31 +1580,31 @@ system or exfiltrated organizational information and serious errors in software 
 that could adversely impact organizational missions or functions or jeopardize the safety of
 individuals.
 <ins>Related Controls</ins>: None.
-```
-### (6) INCIDENT HANDLING | INSIDER THREATS
+   
+* (6) INCIDENT HANDLING / INSIDER THREATS
 
-```
+   
 Implement an incident handling capability for incidents involving insider threats.
 <ins>Discussion</ins>: Explicit focus on handling incidents involving insider threats provides additional
 emphasis on this type of threat and the need for specific incident handling capabilities to
 provide appropriate and timely responses.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Related Controls</ins>: None.
-```
-### (7) INCIDENT HANDLING | INSIDER THREATS — INTRA-ORGANIZATION COORDINATION
+   
+* (7) INCIDENT HANDLING / INSIDER THREATS — INTRA-ORGANIZATION COORDINATION
 
-```
+   
 Coordinate an incident handling capability for insider threats that includes the following
 organizational entities [ Assignment: organization-defined entities ].
 <ins>Discussion</ins>: Incident handling for insider threat incidents (e.g., preparation, detection and
@@ -1615,10 +1615,10 @@ agency information security officer, operations personnel, risk executive (funct
 agency official for privacy, and legal counsel. In addition, organizations may require external
 support from federal, state, and local law enforcement agencies.
 <ins>Related Controls</ins>: None.
-```
-### (8) INCIDENT HANDLING | CORRELATION WITH EXTERNAL ORGANIZATIONS
+   
+* (8) INCIDENT HANDLING / CORRELATION WITH EXTERNAL ORGANIZATIONS
 
-```
+   
 Coordinate with [ Assignment: organization-defined external organizations ] to correlate
 and share [ Assignment: organization-defined incident information ] to achieve a cross-
 organization perspective on incident awareness and more effective incident responses.
@@ -1629,20 +1629,20 @@ management capability. This capability allows organizations to leverage informat
 variety of sources to effectively respond to incidents and breaches that could potentially
 affect the organization’s operations, assets, and individuals.
 <ins>Related Controls</ins>: AU-16, PM-16.
-```
-### (9) INCIDENT HANDLING | DYNAMIC RESPONSE CAPABILITY
+   
+* (9) INCIDENT HANDLING / DYNAMIC RESPONSE CAPABILITY
 
-```
+   
 Employ [ Assignment: organization-defined dynamic response capabilities ] to respond to
 incidents.
 <ins>Discussion</ins>: The dynamic response capability addresses the timely deployment of new or
 replacement organizational capabilities in response to incidents. This includes capabilities
 implemented at the mission and business process level and at the system level.
 <ins>Related Controls</ins>: None.
-```
-### (10) INCIDENT HANDLING | SUPPLY CHAIN COORDINATION
+   
+* (10) INCIDENT HANDLING / SUPPLY CHAIN COORDINATION
 
-```
+   
 Coordinate incident handling activities involving supply chain events with other
 organizations involved in the supply chain.
 <ins>Discussion</ins>: Organizations involved in supply chain activities include product developers,
@@ -1650,32 +1650,32 @@ system integrators, manufacturers, packagers, assemblers, distributors, vendors,
 resellers. Supply chain incidents can occur anywhere through or to the supply chain and
 include compromises or breaches that involve primary or sub-tier providers, information
 technology products, system components, development processes or personnel, and
-```
+   
 ## distribution processes or warehousing facilities. Organizations consider including processes
 
-```
+   
 for protecting and sharing incident information in information exchange agreements and
 their obligations for reporting incidents to government oversight bodies (e.g., Federal
 Acquisition Security Council).
 <ins>Related Controls</ins>: CA-3, MA-2, SA-9, SR-8.
-```
-### (11) INCIDENT HANDLING | INTEGRATED INCIDENT RESPONSE TEAM
+   
+* (11) INCIDENT HANDLING / INTEGRATED INCIDENT RESPONSE TEAM
 
-```
+   
 Establish and maintain an integrated incident response team that can be deployed to any
 location identified by the organization in [ Assignment: organization-defined time period ].
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Discussion</ins>: An integrated incident response team is a team of experts that assesses,
 documents, and responds to incidents so that organizational systems and networks can
 recover quickly and implement the necessary controls to avoid future incidents. Incident
@@ -1696,15 +1696,15 @@ development. Integrated incident response teams are better able to identify adve
 tactics, techniques, and procedures that are linked to the operations tempo or specific
 mission and business functions and to define responsive actions in a way that does not
 disrupt those mission and business functions. Incident response teams can be distributed
-```
+   
 ## within organizations to make the capability resilient.
 
-```
+   
 <ins>Related Controls</ins>: AT-3.
-```
-### (12) INCIDENT HANDLING | MALICIOUS CODE AND FORENSIC ANALYSIS
+   
+* (12) INCIDENT HANDLING / MALICIOUS CODE AND FORENSIC ANALYSIS
 
-```
+   
 Analyze malicious code and/or other residual artifacts remaining in the system after the
 incident.
 <ins>Discussion</ins>: When conducted carefully in an isolated environment, analysis of malicious code
@@ -1713,10 +1713,10 @@ into adversary tactics, techniques, and procedures. It can also indicate the ide
 defining characteristics of the adversary. In addition, malicious code analysis can help the
 organization develop responses to future incidents.
 <ins>Related Controls</ins>: None.
-```
-### (13) INCIDENT HANDLING | BEHAVIOR ANALYSIS
+   
+* (13) INCIDENT HANDLING / BEHAVIOR ANALYSIS
 
-```
+   
 Analyze anomalous or suspected adversarial behavior in or related to [ Assignment:
 organization-defined environments or resources ].
 <ins>Discussion</ins>: If the organization maintains a deception environment, an analysis of behaviors
@@ -1726,28 +1726,28 @@ External to a deception environment, the analysis of anomalous adversarial behav
 changes in system performance or usage patterns) or suspected behavior (e.g., changes in
 searches for the location of specific resources) can give the organization such insight.
 <ins>Related Controls</ins>: None.
-```
-### (14) INCIDENT HANDLING | SECURITY OPERATIONS CENTER
+   
+* (14) INCIDENT HANDLING / SECURITY OPERATIONS CENTER
 
-```
+   
 Establish and maintain a security operations center.
 <ins>Discussion</ins>: A security operations center (SOC) is the focal point for security operations and
 computer network defense for an organization. The purpose of the SOC is to defend and
 monitor an organization’s systems and networks (i.e., cyber infrastructure) on an ongoing
 basis. The SOC is also responsible for detecting, analyzing, and responding to cybersecurity
 incidents in a timely manner. The organization staffs the SOC with skilled technical and
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 operational personnel (e.g., security analysts, incident response personnel, systems security
 engineers) and implements a combination of technical, management, and operational
 controls (including monitoring, scanning, and forensics tools) to monitor, fuse, correlate,
@@ -1759,10 +1759,10 @@ capability can be obtained in a variety of ways. Larger organizations may implem
 dedicated SOC while smaller organizations may employ third-party organizations to provide
 such a capability.
 <ins>Related Controls</ins>: None.
-```
-### (15) INCIDENT HANDLING | PUBLIC RELATIONS AND REPUTATION REPAIR
+   
+* (15) INCIDENT HANDLING / PUBLIC RELATIONS AND REPUTATION REPAIR
 
-```
+   
 (a) Manage public relations associated with an incident; and
 (b) Employ measures to repair the reputation of the organization.
 <ins>Discussion</ins>: It is important for an organization to have a strategy in place for addressing
@@ -1775,10 +1775,10 @@ its constituents.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: [FASC18], [41 CFR 201], [OMB M-17-12], [SP 800 -61], [SP 800 -86], [SP 800 -101], [SP
 800 -150], [SP 800- 160 -2], [SP 800 -184], [IR 7559 ].
-```
-### IR-5 INCIDENT MONITORING
+   
+* IR-5 INCIDENT MONITORING
 
-```
+   
 <ins>Control</ins>: Track and document incidents.
 <ins>Discussion</ins>: Documenting incidents includes maintaining records about each incident, the status
 of the incident, and other pertinent information necessary for forensics as well as evaluating
@@ -1789,10 +1789,10 @@ administrator reports. IR -4 provides information on the types of incidents that
 for monitoring.
 <ins>Related Controls</ins>: AU-6, AU-7, IR -8, PE-6, PM-5, SC-5, SC-7, SI-3, SI-4, SI-7.
 <ins>Control Enhancements</ins>:
-```
-### (1) INCIDENT MONITORING | AUTOMATED TRACKING, DATA COLLECTION, AND ANALYSIS
+   
+* (1) INCIDENT MONITORING / AUTOMATED TRACKING, DATA COLLECTION, AND ANALYSIS
 
-```
+   
 Track incidents and collect and analyze incident information using [ Assignment:
 organization-defined automated mechanisms ].
 <ins>Discussion</ins>: Automated mechanisms for tracking incidents and collecting and analyzing
@@ -1800,25 +1800,25 @@ incident information include Computer Incident Response Centers or other electro
 databases of incidents and network monitoring devices.
 <ins>Related Controls</ins>: AU-7, IR -4.
 <ins>References</ins>: [SP 800 -61].
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-### IR-6 INCIDENT REPORTING
+* IR-6 INCIDENT REPORTING
 
-```
+   
 <ins>Control</ins>:
 a. Require personnel to report suspected incidents to the organizational incident response
 capability within [ Assignment: organization-defined time period ]; and
-```
-```
+   
+   
 b. Report incident information to [ Assignment: organization-defined authorities ].
 <ins>Discussion</ins>: The types of incidents reported, the content and timeliness of the reports, and the
 designated reporting authorities reflect applicable laws, executive orders, directives, regulations,
@@ -1827,19 +1827,19 @@ effectiveness assessments, security requirements for acquisitions, and selection
 technology products.
 <ins>Related Controls</ins>: CM-6, CP-2, IR -4, IR -5, IR -8, IR -9.
 <ins>Control Enhancements</ins>:
-```
-### (1) INCIDENT REPORTING | AUTOMATED REPORTING
+   
+* (1) INCIDENT REPORTING / AUTOMATED REPORTING
 
-```
+   
 Report incidents using [ Assignment: organization-defined automated mechanisms ].
 <ins>Discussion</ins>: The recipients of incident reports are specified in IR -6b. Automated reporting
 mechanisms include email, posting on websites (with automatic updates), and automated
 incident response tools and programs.
 <ins>Related Controls</ins>: IR-7.
-```
-### (2) INCIDENT REPORTING | VULNERABILITIES RELATED TO INCIDENTS
+   
+* (2) INCIDENT REPORTING / VULNERABILITIES RELATED TO INCIDENTS
 
-```
+   
 Report system vulnerabilities associated with reported incidents to [ Assignment:
 organization-defined personnel or roles ].
 <ins>Discussion</ins>: Reported incidents that uncover system vulnerabilities are analyzed by
@@ -1848,10 +1848,10 @@ agency information security officers, senior agency officials for privacy, autho
 and the risk executive (function). The analysis can serve to prioritize and initiate mitigation
 actions to address the discovered system vulnerability.
 <ins>Related Controls</ins>: None.
-```
-### (3) INCIDENT REPORTING | SUPPLY CHAIN COORDINATION
+   
+* (3) INCIDENT REPORTING / SUPPLY CHAIN COORDINATION
 
-```
+   
 Provide incident information to the provider of the product or service and other
 organizations involved in the supply chain or supply chain governance for systems or
 system components related to the incident.
@@ -1866,36 +1866,36 @@ about supply chain incidents, including the ability to improve processes or to i
 root cause of an incident.
 <ins>Related Controls</ins>: SR-8.
 <ins>References</ins>: [FASC18], [41 CFR 201], [USCERT IR], [SP 800 -61].
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-### IR-7 INCIDENT RESPONSE ASSISTANCE
+* IR-7 INCIDENT RESPONSE ASSISTANCE
 
-```
+   
 <ins>Control</ins>: Provide an incident response support resource, integral to the organizational incident
 response capability, that offers advice and assistance to users of the system for the handling and
 reporting of incidents.
-```
-```
+   
+   
 <ins>Discussion</ins>: Incident response support resources provided by organizations include help desks,
 assistance groups, automated ticketing systems to open and track incident response tickets, and
 access to forensics services or consumer redress services, when required.
 <ins>Related Controls</ins>: AT-2, AT-3, IR -4, IR -6, IR -8, PM-22, PM-26, SA-9, SI-18.
 <ins>Control Enhancements</ins>:
-```
-### (1) INCIDENT RESPONSE ASSISTANCE | AUTOMATION SUPPORT FOR AVAILABILITY OF INFORMATION AND
+   
+* (1) INCIDENT RESPONSE ASSISTANCE / AUTOMATION SUPPORT FOR AVAILABILITY OF INFORMATION AND
 
-### SUPPORT
+* SUPPORT
 
-```
+   
 Increase the availability of incident response information and support using [ Assignment:
 organization-defined automated mechanisms ].
 <ins>Discussion</ins>: Automated mechanisms can provide a push or pull capability for users to obtain
@@ -1904,10 +1904,10 @@ the assistance capability, or the assistance capability can proactively send inc
 information to users (general distribution or targeted) as part of increasing understanding of
 current response capabilities and support.
 <ins>Related Controls</ins>: None.
-```
-### (2) INCIDENT RESPONSE ASSISTANCE | COORDINATION WITH EXTERNAL PROVIDERS
+   
+* (2) INCIDENT RESPONSE ASSISTANCE / COORDINATION WITH EXTERNAL PROVIDERS
 
-```
+   
 (a) Establish a direct, cooperative relationship between its incident response capability
 and external providers of system protection capability; and
 (b) Identify organizational incident response team members to the external providers.
@@ -1918,16 +1918,16 @@ information systems and networks. It may be beneficial to have agreements in pla
 external providers to clarify the roles and responsibilities of each party before an incident
 occurs.
 <ins>Related Controls</ins>: None.
-```
-```
+   
+   
 <ins>References</ins>: [OMB A-130], [IR 7559 ].
-```
-### IR-8 INCIDENT RESPONSE PLAN
+   
+* IR-8 INCIDENT RESPONSE PLAN
 
-```
+   
 <ins>Control</ins>:
 a. Develop an incident response plan that:
-```
+   
 1. Provides the organization with a roadmap for implementing its incident response
     capability;
 2. Describes the structure and organization of the incident response capability;
@@ -1938,9 +1938,9 @@ a. Develop an incident response plan that:
 5. Defines reportable incidents;
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
@@ -1957,14 +1957,14 @@ https://doi.org/10.6028/NIST.SP.800
 b. Distribute copies of the incident response plan to [ _Assignment: organization-defined incident
 response personnel (identified by name and/or by role) and organizational elements_ ];
 
-```
+   
 c. Update the incident response plan to address system and organizational changes or
 problems encountered during plan implementation, execution, or testing;
 d. Communicate incident response plan changes to [ Assignment: organization-defined incident
 response personnel (identified by name and/or by role) and organizational elements ]; and
 e. Protect the incident response plan from unauthorized disclosure and modification.
-```
-```
+   
+   
 <ins>Discussion</ins>: It is important that organizations develop and implement a coordinated approach to
 incident response. Organizational mission and business functions determine the structure of
 incident response capabilities. As part of the incident response capabilities, organizations
@@ -1974,13 +1974,13 @@ involving personally identifiable information (i.e., breaches), include a proces
 whether notice to oversight organizations or affected individuals is appropriate and provide that
 notice accordingly.
 <ins>Related Controls</ins>: AC-2, CP-2, CP-4, IR -4, IR -7, IR -9, PE-6, PL-2, SA- 15 , SI-12, SR- 8.
-```
-```
+   
+   
 <ins>Control Enhancements</ins>:
-```
-### (1) INCIDENT RESPONSE PLAN | BREACHES
+   
+* (1) INCIDENT RESPONSE PLAN / BREACHES
 
-```
+   
 Include the following in the Incident Response Plan for breaches involving personally
 identifiable information:
 (a) A process to determine if notice to individuals or other organizations, including
@@ -1993,28 +1993,28 @@ such harms; and
 procedures relating to breaches, including notice to individuals, affected organizations, and
 oversight bodies; standards of harm; and mitigation or other specific requirements.
 <ins>Related Controls</ins>: PT-1, PT-2, PT-3, PT-4, PT-5, PT- 7.
-```
-```
+   
+   
 <ins>References</ins>: [OMB A-130], [SP 800 -61], [OMB M- 17 -12].
-```
-### IR-9 INFORMATION SPILLAGE RESPONSE
+   
+* IR-9 INFORMATION SPILLAGE RESPONSE
 
-```
+   
 <ins>Control</ins>: Respond to information spills by:
 a. Assigning [ Assignment: organization-defined personnel or roles ] with responsibility for
 responding to information spills;
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 b. Identifying the specific information involved in the system contamination;
 c. Alerting [ Assignment: organization-defined personnel or roles ] of the information spill using
 a method of communication not associated with the spill;
@@ -2035,15 +2035,15 @@ fact do not involve methods directly associated with the actual spill to minimiz
 further spreading the contamination before such contamination is isolated and eradicated.
 <ins>Related Controls</ins>: CP-2, IR -6, PM-26, PM-27, PT-2, PT-3, PT-7, RA- 7.
 <ins>Control Enhancements</ins>:
-```
-### (1) INFORMATION SPILLAGE RESPONSE | RESPONSIBLE PERSONNEL
+   
+* (1) INFORMATION SPILLAGE RESPONSE / RESPONSIBLE PERSONNEL
 
-```
+   
 [Withdrawn: Incorporated into IR -9.]
-```
-### (2) INFORMATION SPILLAGE RESPONSE | TRAINING
+   
+* (2) INFORMATION SPILLAGE RESPONSE / TRAINING
 
-```
+   
 Provide information spillage response training [ Assignment: organization-defined
 frequency ].
 <ins>Discussion</ins>: Organizations establish requirements for responding to information spillage
@@ -2051,10 +2051,10 @@ incidents in incident response plans. Incident response training on a regular ba
 ensure that organizational personnel understand their individual responsibilities and what
 specific actions to take when spillage incidents occur.
 <ins>Related Controls</ins>: AT-2, AT-3, CP-3, IR -2.
-```
-### (3) INFORMATION SPILLAGE RESPONSE | POST-SPILL OPERATIONS
+   
+* (3) INFORMATION SPILLAGE RESPONSE / POST-SPILL OPERATIONS
 
-```
+   
 Implement the following procedures to ensure that organizational personnel impacted by
 information spills can continue to carry out assigned tasks while contaminated systems are
 undergoing corrective actions: [ Assignment: organization-defined procedures ].
@@ -2063,40 +2063,40 @@ be time-consuming. Personnel may not have access to the contaminated systems whi
 corrective actions are being taken, which may potentially affect their ability to conduct
 organizational business.
 <ins>Related Controls</ins>: None.
-```
-### (4) INFORMATION SPILLAGE RESPONSE | EXPOSURE TO UNAUTHORIZED PERSONNEL
+   
+* (4) INFORMATION SPILLAGE RESPONSE / EXPOSURE TO UNAUTHORIZED PERSONNEL
 
-```
+   
 Employ the following controls for personnel exposed to information not within assigned
 access authorizations: [ Assignment: organization-defined controls ].
 <ins>Discussion</ins>: Controls include ensuring that personnel who are exposed to spilled information
 are made aware of the laws, executive orders, directives, regulations, policies, standards,
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 and guidelines regarding the information and the restrictions imposed based on exposure to
 such information.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: None.
-```
-### IR-10 INCIDENT ANALYSIS
+   
+* IR-10 INCIDENT ANALYSIS
 
-```
+   
 [Withdrawn: Incorporated into IR -4(11).]
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
@@ -2105,17 +2105,17 @@ https://doi.org/10.6028/NIST.SP.800
 
 # 3.9 MAINTENANCE
 
-### Quick link to Maintenance Summary Table
+* Quick link to Maintenance Summary Table
 
-### MA-1 POLICY AND PROCEDURES
+* MA-1 POLICY AND PROCEDURES
 
-```
+   
 <ins>Control</ins>:
-```
-```
+   
+   
 a. Develop, document, and disseminate to [ Assignment: organization-defined personnel or
 roles ]:
-```
+   
 1. [ _Selection (one or more): organization-level; mission/business process-level; system-_
     _level_ ] maintenance policy that:
     (a) Addresses purpose, scope, roles, responsibilities, management commitment,
@@ -2148,24 +2148,24 @@ policy and procedures assessment or audit findings, security or privacy incident
 applicable laws, executive orders, directives, regulations, policies, standards, and guidelines.
 Simply restating controls does not constitute an organizational policy or procedure.
 
-```
+   
 <ins>Related Controls</ins>: PM-9, PS-8, SI-12.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [OMB A-130], [SP 800-12], [SP 800- 30 ], [SP 800-39], [SP 800- 100 ].
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-### MA-2 CONTROLLED MAINTENANCE
+* MA-2 CONTROLLED MAINTENANCE
 
-```
+   
 <ins>Control</ins>:
 a. Schedule, document, and review records of maintenance, repair, and replacement on
 system components in accordance with manufacturer or vendor specifications and/or
@@ -2179,8 +2179,8 @@ maintenance, repair, or replacement;
 d. Sanitize equipment to remove the following information from associated media prior to
 removal from organizational facilities for off-site maintenance, repair, or replacement:
 [ Assignment: organization-defined information ];
-```
-```
+   
+   
 e. Check all potentially impacted controls to verify that the controls are still functioning
 properly following maintenance, repair, or replacement actions; and
 f. Include the following information in organizational maintenance records: [ Assignment:
@@ -2195,15 +2195,15 @@ or equipment that are removed or replaced. Organizations consider supply chain-r
 associated with replacement components for systems.
 <ins>Related Controls</ins>: CM-2, CM-3, CM-4, CM-5, CM-8, MA-4, MP-6, PE-16, SI-2, SR-3, SR-4, SR- 11.
 <ins>Control Enhancements</ins>:
-```
-### (1) CONTROLLED MAINTENANCE | RECORD CONTENT
+   
+* (1) CONTROLLED MAINTENANCE / RECORD CONTENT
 
-```
+   
 [Withdrawn: Incorporated into MA-2.]
-```
-### (2) CONTROLLED MAINTENANCE | AUTOMATED MAINTENANCE ACTIVITIES
+   
+* (2) CONTROLLED MAINTENANCE / AUTOMATED MAINTENANCE ACTIVITIES
 
-```
+   
 (a) Schedule, conduct, and document maintenance, repair, and replacement actions for
 the system using [ Assignment: organization-defined automated mechanisms ]; and
 (b) Produce up-to date, accurate, and complete records of all maintenance, repair, and
@@ -2213,24 +2213,24 @@ programs and activities helps to ensure the generation of timely, accurate, comp
 consistent maintenance records.
 <ins>Related Controls</ins>: MA-3.
 <ins>References</ins>: [OMB A-130], [IR 8023].
-```
-### MA-3 MAINTENANCE TOOLS
+   
+* MA-3 MAINTENANCE TOOLS
 
-```
+   
 <ins>Control</ins>:
 a. Approve, control, and monitor the use of system maintenance tools; and
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 b. Review previously approved system maintenance tools [ Assignment: organization-defined
 frequency ].
 <ins>Discussion</ins>: Approving, controlling, monitoring, and reviewing maintenance tools address
@@ -2250,10 +2250,10 @@ implementing the monitoring port of an Ethernet switch) are not addressed by mai
 tools.
 <ins>Related Controls</ins>: MA-2, PE-16.
 <ins>Control Enhancements</ins>:
-```
-### (1) MAINTENANCE TOOLS | INSPECT TOOLS
+   
+* (1) MAINTENANCE TOOLS / INSPECT TOOLS
 
-```
+   
 Inspect the maintenance tools used by maintenance personnel for improper or
 unauthorized modifications.
 <ins>Discussion</ins>: Maintenance tools can be directly brought into a facility by maintenance
@@ -2262,20 +2262,20 @@ tools, organizations determine that the tools have been modified in an improper 
 the tools contain malicious code, the incident is handled consistent with organizational
 policies and procedures for incident handling.
 <ins>Related Controls</ins>: SI-7.
-```
-### (2) MAINTENANCE TOOLS | INSPECT MEDIA
+   
+* (2) MAINTENANCE TOOLS / INSPECT MEDIA
 
-```
+   
 Check media containing diagnostic and test programs for malicious code before the media
 are used in the system.
 <ins>Discussion</ins>: If, upon inspection of media containing maintenance, diagnostic, and test
 programs, organizations determine that the media contains malicious code, the incident is
 handled consistent with organizational incident handling policies and procedures.
 <ins>Related Controls</ins>: SI-3.
-```
-### (3) MAINTENANCE TOOLS | PREVENT UNAUTHORIZED REMOVAL
+   
+* (3) MAINTENANCE TOOLS / PREVENT UNAUTHORIZED REMOVAL
 
-```
+   
 Prevent the removal of maintenance equipment containing organizational information by:
 (a) Verifying that there is no organizational information contained on the equipment;
 (b) Sanitizing or destroying the equipment;
@@ -2286,46 +2286,46 @@ explicitly authorizing removal of the equipment from the facility.
 any information provided to organizations for which the organizations serve as information
 stewards.
 <ins>Related Controls</ins>: MP-6.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-### (4) MAINTENANCE TOOLS | RESTRICTED TOOL USE
+* (4) MAINTENANCE TOOLS / RESTRICTED TOOL USE
 
-```
+   
 Restrict the use of maintenance tools to authorized personnel only.
 <ins>Discussion</ins>: Restricting the use of maintenance tools to only authorized personnel applies to
 systems that are used to carry out maintenance functions.
 <ins>Related Controls</ins>: AC-3, AC-5, AC-6.
-```
-### (5) MAINTENANCE TOOLS | EXECUTION WITH PRIVILEGE
+   
+* (5) MAINTENANCE TOOLS / EXECUTION WITH PRIVILEGE
 
-```
+   
 Monitor the use of maintenance tools that execute with increased privilege.
 <ins>Discussion</ins>: Maintenance tools that execute with increased system privilege can result in
 unauthorized access to organizational information and assets that would otherwise be
 inaccessible.
 <ins>Related Controls</ins>: AC-3, AC-6.
-```
-### (6) MAINTENANCE TOOLS | SOFTWARE UPDATES AND PATCHES
+   
+* (6) MAINTENANCE TOOLS / SOFTWARE UPDATES AND PATCHES
 
-```
+   
 Inspect maintenance tools to ensure the latest software updates and patches are installed.
 <ins>Discussion</ins>: Maintenance tools using outdated and/or unpatched software can provide a
 threat vector for adversaries and result in a significant vulnerability for organizations.
 <ins>Related Controls</ins>: AC-3, AC-6.
 <ins>References</ins>: [SP 800-88].
-```
-### MA-4 NONLOCAL MAINTENANCE
+   
+* MA-4 NONLOCAL MAINTENANCE
 
-```
+   
 <ins>Control</ins>:
 a. Approve and monitor nonlocal maintenance and diagnostic activities;
 b. Allow the use of nonlocal maintenance and diagnostic tools only as consistent with
@@ -2333,8 +2333,8 @@ organizational policy and documented in the security plan for the system;
 c. Employ strong authentication in the establishment of nonlocal maintenance and diagnostic
 sessions;
 d. Maintain records for nonlocal maintenance and diagnostic activities; and
-```
-```
+   
+   
 e. Terminate session and network connections when nonlocal maintenance is completed.
 <ins>Discussion</ins>: Nonlocal maintenance and diagnostic activities are conducted by individuals who
 communicate through either an external or internal network. Local maintenance and diagnostic
@@ -2349,38 +2349,38 @@ authentication and authenticators.
 <ins>Related Controls</ins>: AC-2, AC-3, AC-6, AC-17, AU-2, AU-3, IA -2, IA -4, IA -5, IA -8, MA-2, MA-5, PL-2,
 SC-7, SC-10.
 <ins>Control Enhancements</ins>:
-```
-### (1) NONLOCAL MAINTENANCE | LOGGING AND REVIEW
+   
+* (1) NONLOCAL MAINTENANCE / LOGGING AND REVIEW
 
-```
+   
 (a) Log [ Assignment: organization-defined audit events ] for nonlocal maintenance and
 diagnostic sessions; and
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 (b) Review the audit records of the maintenance and diagnostic sessions to detect
 anomalous behavior.
 <ins>Discussion</ins>: Audit logging for nonlocal maintenance is enforced by AU-2. Audit events are
 defined in AU-2a.
 <ins>Related Controls</ins>: AU-6, AU-12.
-```
-### (2) NONLOCAL MAINTENANCE | DOCUMENT NONLOCAL MAINTENANCE
+   
+* (2) NONLOCAL MAINTENANCE / DOCUMENT NONLOCAL MAINTENANCE
 
-```
+   
 [Withdrawn: Incorporated into MA-1, MA-4.]
-```
-### (3) NONLOCAL MAINTENANCE | COMPARABLE SECURITY AND SANITIZATION
+   
+* (3) NONLOCAL MAINTENANCE / COMPARABLE SECURITY AND SANITIZATION
 
-```
+   
 (a) Require that nonlocal maintenance and diagnostic services be performed from a
 system that implements a security capability comparable to the capability
 implemented on the system being serviced; or
@@ -2393,10 +2393,10 @@ providing maintenance services implies that the implemented controls on those sy
 tools, and equipment are at least as comprehensive as the controls on the system being
 serviced.
 <ins>Related Controls</ins>: MP-6, SI-3, SI-7.
-```
-### (4) NONLOCAL MAINTENANCE | AUTHENTICATION AND SEPARATION OF MAINTENANCE SESSIONS
+   
+* (4) NONLOCAL MAINTENANCE / AUTHENTICATION AND SEPARATION OF MAINTENANCE SESSIONS
 
-```
+   
 Protect nonlocal maintenance sessions by:
 (a) Employing [ Assignment: organization-defined authenticators that are replay
 resistant ]; and
@@ -2406,10 +2406,10 @@ either:
 (2) Logically separated communications paths.
 <ins>Discussion</ins>: Communications paths can be logically separated using encryption.
 <ins>Related Controls</ins>: None.
-```
-### (5) NONLOCAL MAINTENANCE | APPROVALS AND NOTIFICATIONS
+   
+* (5) NONLOCAL MAINTENANCE / APPROVALS AND NOTIFICATIONS
 
-```
+   
 (a) Require the approval of each nonlocal maintenance session by [ Assignment:
 organization-defined personnel or roles ]; and
 (b) Notify the following personnel or roles of the date and time of planned nonlocal
@@ -2418,36 +2418,36 @@ maintenance: [ Assignment: organization-defined personnel or roles ].
 maintenance is accomplished by personnel with sufficient information security and system
 knowledge to determine the appropriateness of the proposed maintenance.
 <ins>Related Controls</ins>: None.
-```
-### (6) NONLOCAL MAINTENANCE | CRYPTOGRAPHIC PROTECTION
+   
+* (6) NONLOCAL MAINTENANCE / CRYPTOGRAPHIC PROTECTION
 
-```
+   
 Implement the following cryptographic mechanisms to protect the integrity and
 confidentiality of nonlocal maintenance and diagnostic communications: [ Assignment:
 organization-defined cryptographic mechanisms ].
 <ins>Discussion</ins>: Failure to protect nonlocal maintenance and diagnostic communications can
 result in unauthorized individuals gaining access to organizational information. Unauthorized
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 access during remote maintenance sessions can result in a variety of hostile actions,
 including malicious code insertion, unauthorized changes to system parameters, and
 exfiltration of organizational information. Such actions can result in the loss or degradation
 of mission or business capabilities.
 <ins>Related Controls</ins>: SC-8, SC-12, SC-13.
-```
-### (7) NONLOCAL MAINTENANCE | DISCONNECT VERIFICATION
+   
+* (7) NONLOCAL MAINTENANCE / DISCONNECT VERIFICATION
 
-```
+   
 Verify session and network connection termination after th e completion of nonlocal
 maintenance and diagnostic sessions.
 <ins>Discussion</ins>: Verifying the termination of a connection once maintenance is completed
@@ -2455,10 +2455,10 @@ ensures that connections established during nonlocal maintenance and diagnostic 
 have been terminated and are no longer available for use.
 <ins>Related Controls</ins>: AC-12.
 <ins>References</ins>: [FIPS 140-3], [FIPS 197], [FIPS 201-2], [SP 800-63-3], [SP 800- 88 ].
-```
-### MA-5 MAINTENANCE PERSONNEL
+   
+* MA-5 MAINTENANCE PERSONNEL
 
-```
+   
 <ins>Control</ins>:
 a. Establish a process for maintenance personnel authorization and maintain a list of
 authorized maintenance organizations or personnel;
@@ -2480,10 +2480,10 @@ organizations may issue temporary credentials to these individuals. Temporary cr
 be for one-time use or for very limited time periods.
 <ins>Related Controls</ins>: AC-2, AC-3, AC-5, AC-6, IA -2, IA -8, MA-4, MP-2, PE-2, PE-3, PS-7, RA-3.
 <ins>Control Enhancements</ins>:
-```
-### (1) MAINTENANCE PERSONNEL | INDIVIDUALS WITHOUT APPROPRIATE ACCESS
+   
+* (1) MAINTENANCE PERSONNEL / INDIVIDUALS WITHOUT APPROPRIATE ACCESS
 
-```
+   
 (a) Implement procedures for the use of maintenance personnel that lack appropriate
 security clearances or are not U.S. citizens, that include the following requirements:
 (1) Maintenance personnel who do not have needed access authorizations,
@@ -2493,18 +2493,18 @@ organizational personnel who are fully cleared, have appropriate access
 authorizations, and are technically qualified; and
 (2) Prior to initiating maintenance or diagnostic activities by personnel who do not
 have needed access authorizations, clearances or formal access approvals, all
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 volatile information storage components within the system are sanitized and all
 nonvolatile storage media are removed or physically disconnected from the
 system and secured; and
@@ -2516,10 +2516,10 @@ not U.S. citizens are intended to deny visual and electronic access to classifie
 unclassified information contained on organizational systems. Procedures for the use of
 maintenance personnel can be documented in security plans for the systems.
 <ins>Related Controls</ins>: MP-6, PL-2.
-```
-### (2) MAINTENANCE PERSONNEL | SECURITY CLEARANCES FOR CLASSIFIED SYSTEMS
+   
+* (2) MAINTENANCE PERSONNEL / SECURITY CLEARANCES FOR CLASSIFIED SYSTEMS
 
-```
+   
 Verify that personnel performing maintenance and diagnostic activities on a system
 processing, storing, or transmitting classified information possess security clearances and
 formal access approvals for at least the highest classification level and for compartments
@@ -2530,10 +2530,10 @@ inherent risk of such exposure, organizations use maintenance personnel that are
 (i.e., possess security clearances) to the classification level of the information stored on the
 system.
 <ins>Related Controls</ins>: PS-3.
-```
-### (3) MAINTENANCE PERSONNEL | CITIZENSHIP REQUIREMENTS FOR CLASSIFIED SYSTEMS
+   
+* (3) MAINTENANCE PERSONNEL / CITIZENSHIP REQUIREMENTS FOR CLASSIFIED SYSTEMS
 
-```
+   
 Verify that personnel performing maintenance and diagnostic activities on a system
 processing, storing, or transmitting classified information are U.S. citizens.
 <ins>Discussion</ins>: Personnel who conduct maintenance on organizational systems may be exposed
@@ -2541,10 +2541,10 @@ to classified information during the course of their maintenance activities. If 
 classified information on organizational systems is restricted to U.S. citizens, the same
 restriction is applied to personnel performing maintenance on those systems.
 <ins>Related Controls</ins>: PS-3.
-```
-### (4) MAINTENANCE PERSONNEL | FOREIGN NATIONALS
+   
+* (4) MAINTENANCE PERSONNEL / FOREIGN NATIONALS
 
-```
+   
 Ensure that:
 (a) Foreign nationals with appropriate security clearances are used to conduct
 maintenance and diagnostic activities on classified systems only when the systems are
@@ -2558,20 +2558,20 @@ systems may be exposed to classified information. If non-U.S. citizens are permi
 perform maintenance and diagnostics activities on classified systems, then additional vetting
 is required to ensure agreements and restrictions are not being violated.
 <ins>Related Controls</ins>: PS-3.
-```
-### (5) MAINTENANCE PERSONNEL | NON-SYSTEM MAINTENANCE
+   
+* (5) MAINTENANCE PERSONNEL / NON-SYSTEM MAINTENANCE
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 Ensure that non-escorted personnel performing maintenance activities not directly
 associated with the system but in the physical proximity of the system, have required
 access authorizations.
@@ -2579,24 +2579,24 @@ access authorizations.
 related to the system include physical plant personnel and custodial personnel.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: None.
-```
-### MA-6 TIMELY MAINTENANCE
+   
+* MA-6 TIMELY MAINTENANCE
 
-```
+   
 <ins>Control</ins>: Obtain maintenance support and/or spare parts for [ Assignment: organization-defined
 system components ] within [ Assignment: organization-defined time period ] of failure.
 <ins>Discussion</ins>: Organizations specify the system components that result in increased risk to
 organizational operations and assets, individuals, other organizations, or the Nation when the
 functionality provided by those components is not operational. Organizational actions to obtain
 maintenance support include having appropriate contracts in place.
-```
-```
+   
+   
 <ins>Related Controls</ins>: CM-8, CP-2, CP-7, RA-7, SA-15, SI-13, SR-2, SR-3, SR-4.
 <ins>Control Enhancements</ins>:
-```
-### (1) TIMELY MAINTENANCE | PREVENTIVE MAINTENANCE
+   
+* (1) TIMELY MAINTENANCE / PREVENTIVE MAINTENANCE
 
-```
+   
 Perform preventive maintenance on [ Assignment: organization-defined system
 components ] at [ Assignment: organization-defined time intervals ].
 <ins>Discussion</ins>: Preventive maintenance includes proactive care and the servicing of system
@@ -2612,10 +2612,10 @@ statistical failure records; expert opinion; maintenance that has already been c
 similar equipment; requirements of codes, laws, or regulations within a jurisdiction; or
 measured values and performance indications.
 <ins>Related Controls</ins>: None.
-```
-### (2) TIMELY MAINTENANCE | PREDICTIVE MAINTENANCE
+   
+* (2) TIMELY MAINTENANCE / PREDICTIVE MAINTENANCE
 
-```
+   
 Perform predictive maintenance on [ Assignment: organization-defined system
 components ] at [ Assignment: organization-defined time intervals ].
 <ins>Discussion</ins>: Predictive maintenance evaluates the condition of equipment by performing
@@ -2629,20 +2629,20 @@ activities will be appropriate. Most predictive maintenance inspections are perf
 equipment is in service, thus minimizing disruption of normal system operations. Predictive
 maintenance can result in substantial cost savings and higher system reliability.
 <ins>Related Controls</ins>: None.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-### (3) TIMELY MAINTENANCE | AUTOMATED SUPPORT FOR PREDICTIVE MAINTENANCE
+* (3) TIMELY MAINTENANCE / AUTOMATED SUPPORT FOR PREDICTIVE MAINTENANCE
 
-```
+   
 Transfer predictive maintenance data to a maintenance management system using
 [ Assignment: organization-defined automated mechanisms ].
 <ins>Discussion</ins>: A computerized maintenance management system maintains a database of
@@ -2651,10 +2651,10 @@ processing of equipment condition data to trigger maintenance planning, executio
 reporting.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: None.
-```
-### MA-7 FIELD MAINTENANCE
+   
+* MA-7 FIELD MAINTENANCE
 
-```
+   
 <ins>Control</ins>: Restrict or prohibit field maintenance on [ Assignment: organization-defined systems or
 system components ] to [ Assignment: organization-defined trusted maintenance facilities ].
 <ins>Discussion</ins>: Field maintenance is the type of maintenance conducted on a system or system
@@ -2667,11 +2667,11 @@ conducted in trusted facilities with additional controls.
 <ins>Related Controls</ins>: MA-2, MA-4, MA-5.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: None.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
@@ -2680,17 +2680,17 @@ https://doi.org/10.6028/NIST.SP.800
 
 # 3.10 MEDIA PROTECTION
 
-### Quick link to Media Protection Summary Table
+* Quick link to Media Protection Summary Table
 
-### MP-1 POLICY AND PROCEDURES
+* MP-1 POLICY AND PROCEDURES
 
-```
+   
 <ins>Control</ins>:
-```
-```
+   
+   
 a. Develop, document, and disseminate to [ Assignment: organization-defined personnel or
 roles ]:
-```
+   
 1. [ _Selection (one or more): organization-level; mission/business process-level; system-_
     _level_ ] media protection policy that:
     (a) Addresses purpose, scope, roles, responsibilities, management commitment,
@@ -2728,18 +2728,18 @@ or procedure.
 <ins>References</ins>: [OMB A-130], [SP 800-12], [SP 800- 30 ], [SP 800-39], [SP 800- 100 ].
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-### MP-2 MEDIA ACCESS
+* MP-2 MEDIA ACCESS
 
-```
+   
 <ins>Control</ins>: Restrict access to [ Assignment: organization-defined types of digital and/or non-digital
 media ] to [ Assignment: organization-defined personnel or roles ].
 <ins>Discussion</ins>: System media includes digital and non-digital media. Digital media includes flash
@@ -2748,36 +2748,36 @@ magnetic), compact discs, and digital versatile discs. Non-digital media include
 microfilm. Denying access to patient medical records in a community hospital unless the
 individuals seeking access to such records are authorized healthcare providers is an example of
 restricting access to non-digital media. Limiting access to the design specifications stored on
-```
+   
 ## compact discs in the media library to individuals on the system development team is an example
 
-```
+   
 of restricting access to digital media.
 <ins>Related Controls</ins>: AC-19, AU-9, CP-2, CP-9, CP-10, MA-5, MP-4, MP-6, PE-2, PE-3, SC-12, SC-13,
 SC-34, SI-12.
 <ins>Control Enhancements</ins>:
-```
-### (1) MEDIA ACCESS | AUTOMATED RESTRICTED ACCESS
+   
+* (1) MEDIA ACCESS / AUTOMATED RESTRICTED ACCESS
 
-```
+   
 [Withdrawn: Incorporated into MP-4(2).]
-```
-### (2) MEDIA ACCESS | CRYPTOGRAPHIC PROTECTION
+   
+* (2) MEDIA ACCESS / CRYPTOGRAPHIC PROTECTION
 
-```
+   
 [Withdrawn: Incorporated into SC-28(1).]
 <ins>References</ins>: [OMB A-130], [FIPS 199 ], [SP 800 -111].
-```
-### MP-3 MEDIA MARKING
+   
+* MP-3 MEDIA MARKING
 
-```
+   
 <ins>Control</ins>:
 a. Mark system media indicating the distribution limitations, handling caveats, and applicable
 security markings (if any) of the information; and
 b. Exempt [ Assignment: organization-defined types of system media ] from marking if the media
 remain within [ Assignment: organization-defined controlled areas ].
-```
-```
+   
+   
 <ins>Discussion</ins>: Security marking refers to the application or use of human-readable security
 attributes. Digital media includes diskettes, magnetic tapes, external or removable hard disk
 drives (e.g., solid state, magnetic), flash drives, compact discs, and digital versatile discs. Non-
@@ -2792,23 +2792,23 @@ standards, and guidelines.
 <ins>Related Controls</ins>: AC-16, CP-9, MP-5, PE-22, SI-12.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [32 CFR 2002], [FIPS 199 ].
-```
-### MP-4 MEDIA STORAGE
+   
+* MP-4 MEDIA STORAGE
 
-```
+   
 <ins>Control</ins>:
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 a. Physically control and securely store [ Assignment: organization-defined types of digital
 and/or non-digital media ] within [ Assignment: organization-defined controlled areas ]; and
 b. Protect system media types defined in MP-4a until the media are destroyed or sanitized
@@ -2829,15 +2829,15 @@ personnel. In these situations, physical access controls provide adequate protec
 <ins>Related Controls</ins>: AC-19, CP-2, CP-6, CP-9, CP-10, MP-2, MP-7, PE-3, PL-2, SC-12, SC-13, SC-28,
 SC-34, SI-12.
 <ins>Control Enhancements</ins>:
-```
-### (1) MEDIA STORAGE | CRYPTOGRAPHIC PROTECTION
+   
+* (1) MEDIA STORAGE / CRYPTOGRAPHIC PROTECTION
 
-```
+   
 [Withdrawn: Incorporated into SC-28(1).]
-```
-### (2) MEDIA STORAGE | AUTOMATED RESTRICTED ACCESS
+   
+* (2) MEDIA STORAGE / AUTOMATED RESTRICTED ACCESS
 
-```
+   
 Restrict access to media storage areas and log access attempts and access granted using
 [ Assignment: organization-defined automated mechanisms ].
 <ins>Discussion</ins>: Automated mechanisms include keypads, biometric readers, or card readers on
@@ -2845,17 +2845,17 @@ the external entries to media storage areas.
 <ins>Related Controls</ins>: AC-3, AU-2, AU-6, AU-9, AU-12, PE-3.
 <ins>References</ins>: [FIPS 199 ], [SP 800 -56A], [SP 800 -56B], [SP 800 -56C], [SP 800-57-1], [SP 800-57- 2 ],
 [SP 800-57-3], [SP 800 -111].
-```
-### MP-5 MEDIA TRANSPORT
+   
+* MP-5 MEDIA TRANSPORT
 
-```
+   
 <ins>Control</ins>:
 a. Protect and control [ Assignment: organization-defined types of system media ] during
 transport outside of controlled areas using [ Assignment: organization-defined controls ];
 b. Maintain accountability for system media during transport outside of controlled areas;
 c. Document activities associated with the transport of system media; and
-```
-```
+   
+   
 d. Restrict the activities associated with the transport of system media to authorized
 personnel.
 <ins>Discussion</ins>: System media includes digital and non-digital media. Digital media includes flash
@@ -2863,26 +2863,26 @@ drives, diskettes, magnetic tapes, external or removable hard disk drives (e.g.,
 magnetic), compact discs, and digital versatile discs. Non-digital media includes microfilm and
 paper. Controlled areas are spaces for which organizations provide physical or procedural
 controls to meet requirements established for protecting information and systems. Controls to
-```
+   
 ## protect media during transport include cryptography and locked containers. Cryptographic
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 mechanisms can provide confidentiality and integrity protections depending on the mechanisms
 implemented. Activities associated with media transport include releasing media for transport,
-```
+   
 ## ensuring that media enters the appropriate transport processes, and the actual transport.
 
-```
+   
 Authorized transport and courier personnel may include individuals external to the organization.
 Maintaining accountability of media during transport includes restricting transport activities to
 authorized personnel and tracking and/or obtaining records of transport activities as the media
@@ -2893,39 +2893,39 @@ the flexibility to define record-keeping methods for the different types of medi
 of a system of transport-related records.
 <ins>Related Controls</ins>: AC-7, AC-19, CP-2, CP-9, MP-3, MP-4, PE-16, PL-2, SC-12, SC-13, SC-28, SC-34.
 <ins>Control Enhancements</ins>:
-```
-### (1) MEDIA TRANSPORT | PROTECTION OUTSIDE OF CONTROLLED AREAS
+   
+* (1) MEDIA TRANSPORT / PROTECTION OUTSIDE OF CONTROLLED AREAS
 
-```
+   
 [Withdrawn: Incorporated into MP-5.]
-```
-### (2) MEDIA TRANSPORT | DOCUMENTATION OF ACTIVITIES
+   
+* (2) MEDIA TRANSPORT / DOCUMENTATION OF ACTIVITIES
 
-```
+   
 [Withdrawn: Incorporated into MP-5.]
-```
-### (3) MEDIA TRANSPORT | CUSTODIANS
+   
+* (3) MEDIA TRANSPORT / CUSTODIANS
 
-```
+   
 Employ an identified custodian during transport of system media outside of controlled
 areas.
 <ins>Discussion</ins>: Identified custodians provide organizations with specific points of contact during
 the media transport process and facilitate individual accountability. Custodial responsibilities
 can be transferred from one individual to another if an unambiguous custodian is identified.
 <ins>Related Controls</ins>: None.
-```
-### (4) MEDIA TRANSPORT | CRYPTOGRAPHIC PROTECTION
+   
+* (4) MEDIA TRANSPORT / CRYPTOGRAPHIC PROTECTION
 
-```
+   
 [Withdrawn: Incorporated into SC-28(1).]
 <ins>References</ins>: [FIPS 199 ], [SP 800-60-1], [SP 800-60- 2 ].
-```
-### MP-6 MEDIA SANITIZATION
+   
+* MP-6 MEDIA SANITIZATION
 
-```
+   
 <ins>Control</ins>:
-```
-```
+   
+   
 a. Sanitize [ Assignment: organization-defined system media ] prior to disposal, release out of
 organizational control, or release for reuse using [ Assignment: organization-defined
 sanitization techniques and procedures ]; and
@@ -2941,18 +2941,18 @@ identification of personally identifiable information, and destruction—prevent
 information to unauthorized individuals when such media is reused or released for disposal.
 Organizations determine the appropriate sanitization methods, recognizing that destruction is
 sometimes necessary when other methods cannot be applied to media requiring sanitization.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 Organizations use discretion on the employment of approved sanitization techniques and
 procedures for media that contains information deemed to be in the public domain or publicly
 releasable or information deemed to have no adverse impact on organizations or individuals if
@@ -2963,13 +2963,13 @@ effectiveness to removing them from the document. NSA standards and policies con
 sanitization process for media that contains classified information. NARA policies control the
 sanitization process for controlled unclassified information.
 <ins>Related Controls</ins>: AC-3, AC-7, AU-11, MA-2, MA-3, MA-4, MA-5, PM-22, SI-12, SI-18, SI-19, SR-11.
-```
-```
+   
+   
 <ins>Control Enhancements</ins>:
-```
-### (1) MEDIA SANITIZATION | REVIEW, APPROVE, TRACK, DOCUMENT, AND VERIFY
+   
+* (1) MEDIA SANITIZATION / REVIEW, APPROVE, TRACK, DOCUMENT, AND VERIFY
 
-```
+   
 Review, approve, track, document, and verify media sanitization and disposal actions.
 <ins>Discussion</ins>: Organizations review and approve media to be sanitized to ensure compliance
 with records retention policies. Tracking and documenting actions include listing personnel
@@ -2979,20 +2979,20 @@ personnel who performed the sanitization, verification actions taken and personn
 performed the verification, and the disposal actions taken. Organizations verify that the
 sanitization of the media was effective prior to disposal.
 <ins>Related Controls</ins>: None.
-```
-### (2) MEDIA SANITIZATION | EQUIPMENT TESTING
+   
+* (2) MEDIA SANITIZATION / EQUIPMENT TESTING
 
-```
+   
 Test sanitization equipment and procedures [ Assignment: organization-defined frequency ]
 to ensure that the intended sanitization is being achieved.
 <ins>Discussion</ins>: Testing of sanitization equipment and procedures may be conducted by
 qualified and authorized external entities, including federal agencies or external service
 providers.
 <ins>Related Controls</ins>: None.
-```
-### (3) MEDIA SANITIZATION | NONDESTRUCTIVE TECHNIQUES
+   
+* (3) MEDIA SANITIZATION / NONDESTRUCTIVE TECHNIQUES
 
-```
+   
 Apply nondestructive sanitization techniques to portable storage devices prior to
 connecting such devices to the system under the following circumstances: [ Assignment:
 organization-defined circumstances requiring sanitization of portable storage devices ].
@@ -3007,35 +3007,35 @@ of portable storage devices when the devices are purchased from manufacturers or
 prior to initial use or when organizations cannot maintain a positive chain of custody for the
 devices.
 <ins>Related Controls</ins>: None.
-```
-### (4) MEDIA SANITIZATION | CONTROLLED UNCLASSIFIED INFORMATION
+   
+* (4) MEDIA SANITIZATION / CONTROLLED UNCLASSIFIED INFORMATION
 
-```
+   
 [Withdrawn: Incorporated into MP-6.]
-```
-### (5) MEDIA SANITIZATION | CLASSIFIED INFORMATION
+   
+* (5) MEDIA SANITIZATION / CLASSIFIED INFORMATION
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 [Withdrawn: Incorporated into MP-6.]
-```
-### (6) MEDIA SANITIZATION | MEDIA DESTRUCTION
+   
+* (6) MEDIA SANITIZATION / MEDIA DESTRUCTION
 
-```
+   
 [Withdrawn: Incorporated into MP-6.]
-```
-### (7) MEDIA SANITIZATION | DUAL AUTHORIZATION
+   
+* (7) MEDIA SANITIZATION / DUAL AUTHORIZATION
 
-```
+   
 Enforce dual authorization for the sanitization of [ Assignment: organization-defined
 system media ].
 <ins>Discussion</ins>: Organizations employ dual authorization to help ensure that system media
@@ -3048,10 +3048,10 @@ sanitization actions. Dual authorization may also be known as two-person control
 the risk of collusion, organizations consider rotating dual authorization duties to other
 individuals.
 <ins>Related Controls</ins>: AC-3, MP-2.
-```
-### (8) MEDIA SANITIZATION | REMOTE PURGING OR WIPING OF INFORMATION
+   
+* (8) MEDIA SANITIZATION / REMOTE PURGING OR WIPING OF INFORMATION
 
-```
+   
 Provide the capability to purge or wipe information from [ Assignment: organization-
 defined systems or system components ] [ Selection: remotely; under the following
 conditions: [ Assignment: organization-defined conditions ]].
@@ -3065,16 +3065,16 @@ data.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: [32 CFR 2002], [OMB A-130], [NARA CUI], [FIPS 199], [SP 800- 60 -1], [SP 800- 60 -2],
 [SP 800 -88], [SP 800-124], [IR 8023], [NSA MEDIA].
-```
-### MP-7 MEDIA USE
+   
+* MP-7 MEDIA USE
 
-```
+   
 <ins>Control</ins>:
 a. [ Selection: Restrict; Prohibit ] the use of [ Assignment: organization-defined types of system
 media ] on [ Assignment: organization-defined systems or system components ] using
 [ Assignment: organization-defined controls ]; and
-```
-```
+   
+   
 b. Prohibit the use of portable storage devices in organizational systems when such devices
 have no identifiable owner.
 <ins>Discussion</ins>: System media includes both digital and non-digital media. Digital media includes
@@ -3086,18 +3086,18 @@ restricting or prohibiting the use of flash drives or external hard disk drives.
 technical and nontechnical controls to restrict the use of system media. Organizations may
 restrict the use of portable storage devices, for example, by using physical cages on workstations
 to prohibit access to certain external ports or disabling or removing the ability to insert, read, or
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 write to such devices. Organizations may also limit the use of portable storage devices to only
 approved devices, including devices provided by the organization, devices provided by other
 approved organizations, and devices that are not personally owned. Finally, organizations may
@@ -3108,15 +3108,15 @@ devices reduces the risk of using such devices by allowing organizations to assi
 for addressing known vulnerabilities in the devices.
 <ins>Related Controls</ins>: AC-19, AC-20, PL-4, PM-12, SC-34, SC-41.
 <ins>Control Enhancements</ins>:
-```
-### (1) MEDIA USE | PROHIBIT USE WITHOUT OWNER
+   
+* (1) MEDIA USE / PROHIBIT USE WITHOUT OWNER
 
-```
+   
 [Withdrawn: Incorporated into MP-7.]
-```
-### (2) MEDIA USE | PROHIBIT USE OF SANITIZATION-RESISTANT MEDIA
+   
+* (2) MEDIA USE / PROHIBIT USE OF SANITIZATION-RESISTANT MEDIA
 
-```
+   
 Prohibit the use of sanitization-resistant media in organizational systems.
 <ins>Discussion</ins>: Sanitization resistance refers to how resistant media are to non-destructive
 sanitization techniques with respect to the capability to purge information from media.
@@ -3126,10 +3126,10 @@ includes compact flash, embedded flash on boards and devices, solid state drives
 removable media.
 <ins>Related Controls</ins>: MP-6.
 <ins>References</ins>: [FIPS 199 ], [SP 800 -111].
-```
-### MP-8 MEDIA DOWNGRADING
+   
+* MP-8 MEDIA DOWNGRADING
 
-```
+   
 <ins>Control</ins>:
 a. Establish [ Assignment: organization-defined system media downgrading process ] that
 includes employing downgrading mechanisms with strength and integrity commensurate
@@ -3138,8 +3138,8 @@ b. Verify that the system media downgrading process is commensurate with the sec
 category and/or classification level of the information to be removed and the access
 authorizations of the potential recipients of the downgraded information;
 c. Identify [ Assignment: organization-defined system media requiring downgrading ]; and
-```
-```
+   
+   
 d. Downgrade the identified system media using the established process.
 <ins>Discussion</ins>: Media downgrading applies to digital and non-digital media subject to release
 outside of the organization, whether the media is considered removable or not. When applied to
@@ -3149,62 +3149,62 @@ reconstructed. Downgrading of media includes redacting information to enable wid
 and distribution. Downgrading ensures that empty space on the media is devoid of information.
 <ins>Related Controls</ins>: None.
 <ins>Control Enhancements</ins>:
-```
-### (1) MEDIA DOWNGRADING | DOCUMENTATION OF PROCESS
+   
+* (1) MEDIA DOWNGRADING / DOCUMENTATION OF PROCESS
 
-```
+   
 Document system media downgrading actions.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Discussion</ins>: Organizations can document the media downgrading process by providing
 information, such as the downgrading technique employed, the identification number of the
 downgraded media, and the identity of the individual that authorized and/or performed the
 downgrading action.
 <ins>Related Controls</ins>: None.
-```
-### (2) MEDIA DOWNGRADING | EQUIPMENT TESTING
+   
+* (2) MEDIA DOWNGRADING / EQUIPMENT TESTING
 
-```
+   
 Test downgrading equipment and procedures [ Assignment: organization-defined
 frequency ] to ensure that downgrading actions are being achieved.
 <ins>Discussion</ins>: None.
 <ins>Related Controls</ins>: None.
-```
-### (3) MEDIA DOWNGRADING | CONTROLLED UNCLASSIFIED INFORMATION
+   
+* (3) MEDIA DOWNGRADING / CONTROLLED UNCLASSIFIED INFORMATION
 
-```
+   
 Downgrade system media containing controlled unclassified information prior to public
 release.
 <ins>Discussion</ins>: The downgrading of controlled unclassified information uses approved
 sanitization tools, techniques, and procedures.
 <ins>Related Controls</ins>: None.
-```
-### (4) MEDIA DOWNGRADING | CLASSIFIED INFORMATION
+   
+* (4) MEDIA DOWNGRADING / CLASSIFIED INFORMATION
 
-```
+   
 Downgrade system media containing classified information prior to release to individuals
 without required access authorizations.
 <ins>Discussion</ins>: Downgrading of classified information uses approved sanitization tools,
 techniques, and procedures to transfer information confirmed to be unclassified from
 classified systems to unclassified media.
 <ins>Related Controls</ins>: None.
-```
+   
 ## <ins>References</ins>: [32 CFR 2002], [NSA MEDIA].
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
@@ -3213,17 +3213,17 @@ https://doi.org/10.6028/NIST.SP.800
 
 # 3.11 PHYSICAL AND ENVIRONMENTAL PROTECTION
 
-### Quick link to Physical and Environmental Protection Summary Table
+* Quick link to Physical and Environmental Protection Summary Table
 
-### PE-1 POLICY AND PROCEDURES
+* PE-1 POLICY AND PROCEDURES
 
-```
+   
 <ins>Control</ins>:
-```
-```
+   
+   
 a. Develop, document, and disseminate to [ Assignment: organization-defined personnel or
 roles ]:
-```
+   
 1. [ _Selection (one or more): organization-level; mission/business process-level; system-_
     _level_ ] physical and environmental protection policy that:
     (a) Addresses purpose, scope, roles, responsibilities, management commitment,
@@ -3262,23 +3262,23 @@ controls does not constitute an organizational policy or procedure.
 <ins>References</ins>: [SP 800-12], [SP 800- 30 ], [SP 800-39], [SP 800- 100 ].
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-### PE-2 PHYSICAL ACCESS AUTHORIZATIONS
+* PE-2 PHYSICAL ACCESS AUTHORIZATIONS
 
-```
+   
 <ins>Control</ins>:
 a. Develop, approve, and maintain a list of individuals with authorized access to the facility
 where the system resides;
-```
-```
+   
+   
 b. Issue authorization credentials for facility access;
 c. Review the access list detailing authorized facility access by individuals [ Assignment:
 organization-defined frequency ]; and
@@ -3289,36 +3289,36 @@ credentials include ID badges, identification cards, and smart cards. Organizati
 strength of authorization credentials needed consistent with applicable laws, executive orders,
 directives, regulations, policies, standards, and guidelines. Physical access authorizations may not
 be necessary to access certain areas within facilities that are designated as publicly accessible.
-```
-```
+   
+   
 <ins>Related Controls</ins>: AT-3, AU-9, IA -4, MA-5, MP-2, PE-3, PE-4, PE-5, PE-8, PM-12, PS-3, PS-4, PS-5,
 PS-6.
 <ins>Control Enhancements</ins>:
-```
-### (1) PHYSICAL ACCESS AUTHORIZATIONS | ACCESS BY POSITION OR ROLE
+   
+* (1) PHYSICAL ACCESS AUTHORIZATIONS / ACCESS BY POSITION OR ROLE
 
-```
+   
 Authorize physical access to the facility where the system resides based on position or
 role.
 <ins>Discussion</ins>: Role-based facility access includes access by authorized permanent and
 regular/routine maintenance personnel, duty officers, and emergency medical staff.
 <ins>Related Controls</ins>: AC-2, AC-3, AC-6.
-```
-### (2) PHYSICAL ACCESS AUTHORIZATIONS | TWO FORMS OF IDENTIFICATION
+   
+* (2) PHYSICAL ACCESS AUTHORIZATIONS / TWO FORMS OF IDENTIFICATION
 
 ## Require two forms of identification from the following forms of identification for visitor
 
-```
+   
 access to the facility where the system resides: [ Assignment: organization-defined list of
 acceptable forms of identification ].
 <ins>Discussion</ins>: Acceptable forms of identification include passports, REAL ID -compliant drivers’
 licenses, and Personal Identity Verification (PIV) cards. For gaining access to facilities using
 automated mechanisms, organizations may use PIV cards, key cards, PINs, and biometrics.
 <ins>Related Controls</ins>: IA-2, IA -4, IA -5.
-```
-### (3) PHYSICAL ACCESS AUTHORIZATIONS | RESTRICT UNESCORTED ACCESS
+   
+* (3) PHYSICAL ACCESS AUTHORIZATIONS / RESTRICT UNESCORTED ACCESS
 
-```
+   
 Restrict unescorted access to the facility where the system resides to personnel with
 [ Selection (one or more): security clearances for all information contained within the
 system; formal access authorizations for all information contained within the system; need
@@ -3329,45 +3329,45 @@ know are escorted by individuals with appropriate physical access authorizations
 that information is not exposed or otherwise compromised.
 <ins>Related Controls</ins>: PS-2, PS-6.
 <ins>References</ins>: [FIPS 201-2], [SP 800- 73 -4], [SP 800- 76 -2], [SP 800- 78 -4].
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-### PE-3 PHYSICAL ACCESS CONTROL
+* PE-3 PHYSICAL ACCESS CONTROL
 
-```
+   
 <ins>Control</ins>:
 a. Enforce physical access authorizations at [ Assignment: organization-defined entry and exit
 points to the facility where the system resides ] by:
-```
+   
 1. Verifying individual access authorizations before granting access to the facility; and
 2. Controlling ingress and egress to the facility using [ _Selection (one or more):_ [ _Assignment:_
     _organization-defined physical access control systems or devices_ ]; _guards_ ];
 b. Maintain physical access audit logs for [ _Assignment: organization-defined entry or exit
 points_ ];
 
-```
+   
 c. Control access to areas within the facility designated as publicly accessible by implementing
 the following controls: [ Assignment: organization-defined physical access controls ];
 d. Escort visitors and control visitor activity [ Assignment: organization-defined circumstances
 requiring visitor escorts and control of visitor activity ];
 e. Secure keys, combinations, and other physical access devices;
-```
-```
+   
+   
 f. Inventory [ Assignment: organization-defined physical access devices ] every [ Assignment:
 organization-defined frequency ]; and
 g. Change combinations and keys [ Assignment: organization-defined frequency ] and/or when
 keys are lost, combinations are compromised, or when individuals possessing the keys or
 combinations are transferred or terminated.
-```
-```
+   
+   
 <ins>Discussion</ins>: Physical access control applies to employees and visitors. Individuals with permanent
 physical access authorizations are not considered visitors. Physical access controls for publicly
 accessible areas may include physical access control logs/records, guards, or physical access
@@ -3382,53 +3382,53 @@ that require supplemental access controls, or both. Components of systems may be
 designated as publicly accessible with organizations controlling access to the components.
 <ins>Related Controls</ins>: AT-3, AU-2, AU-6, AU-9, AU-13, CP-10, IA -3, IA -8, MA-5, MP-2, MP-4, PE-2, PE-
 4 , PE-5, PE-8, PS-2, PS-3, PS-6, PS-7, RA-3, SC-28, SI-4, SR- 3.
-```
-```
+   
+   
 <ins>Control Enhancements</ins>:
-```
-### (1) PHYSICAL ACCESS CONTROL | SYSTEM ACCESS
+   
+* (1) PHYSICAL ACCESS CONTROL / SYSTEM ACCESS
 
-```
+   
 Enforce physical access authorizations to the system in addition to the physical access
 controls for the facility at [ Assignment: organization-defined physical spaces containing
 one or more components of the system ].
 <ins>Discussion</ins>: Control of physical access to the system provides additional physical security for
 those areas within facilities where there is a concentration of system components.
 <ins>Related Controls</ins>: None.
-```
-### (2) PHYSICAL ACCESS CONTROL | FACILITY AND SYSTEMS
+   
+* (2) PHYSICAL ACCESS CONTROL / FACILITY AND SYSTEMS
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 Perform security checks [ Assignment: organization-defined frequency ] at the physical
 perimeter of the facility or system for exfiltration of information or removal of system
 components.
 <ins>Discussion</ins>: Organizations determine the extent, frequency, and/or randomness of security
 checks to adequately mitigate risk associated with exfiltration.
 <ins>Related Controls</ins>: AC-4, SC-7.
-```
-### (3) PHYSICAL ACCESS CONTROL | CONTINUOUS GUARDS
+   
+* (3) PHYSICAL ACCESS CONTROL / CONTINUOUS GUARDS
 
-```
+   
 Employ guards to control [ Assignment: organization-defined physical access points ] to the
 facility where the system resides 24 hours per day, 7 days per week.
 <ins>Discussion</ins>: Employing guards at selected physical access points to the facility provides a
 more rapid response capability for organizations. Guards also provide the opportunity for
 human surveillance in areas of the facility not covered by video surveillance.
 <ins>Related Controls</ins>: CP-6, CP-7, PE-6.
-```
-### (4) PHYSICAL ACCESS CONTROL | LOCKABLE CASINGS
+   
+* (4) PHYSICAL ACCESS CONTROL / LOCKABLE CASINGS
 
-```
+   
 Use lockable physical casings to protect [ Assignment: organization-defined system
 components ] from unauthorized physical access.
 <ins>Discussion</ins>: The greatest risk from the use of portable devices—such as smart phones,
@@ -3439,10 +3439,10 @@ multiple servers, computers, and peripherals. Lockable physical casings can be u
 conjunction with cable locks or lockdown plates to prevent the theft of the locked casing
 containing the computer equipment.
 <ins>Related Controls</ins>: None.
-```
-### (5) PHYSICAL ACCESS CONTROL | TAMPER PROTECTION
+   
+* (5) PHYSICAL ACCESS CONTROL / TAMPER PROTECTION
 
-```
+   
 Employ [ Assignment: organization-defined anti-tamper technologies ] to [ Selection (one or
 more): detect; prevent ] physical tampering or alteration of [ Assignment: organization-
 defined hardware components ] within the system.
@@ -3453,37 +3453,37 @@ types of anti-tamper technologies, including tamper-detection seals and anti-tam
 coatings. Anti-tamper programs help to detect hardware alterations through counterfeiting
 and other supply chain-related risks.
 <ins>Related Controls</ins>: SA-16, SR-9, SR-11.
-```
-### (6) PHYSICAL ACCESS CONTROL | FACILITY PENETRATION TESTING
+   
+* (6) PHYSICAL ACCESS CONTROL / FACILITY PENETRATION TESTING
 
-```
+   
 [Withdrawn: Incorporated into CA-8.]
-```
-### (7) PHYSICAL ACCESS CONTROL | PHYSICAL BARRIERS
+   
+* (7) PHYSICAL ACCESS CONTROL / PHYSICAL BARRIERS
 
-```
+   
 Limit access using physical barriers.
 <ins>Discussion</ins>: Physical barriers include bollards, concrete slabs, jersey walls, and hydraulic
 active vehicle barriers.
 <ins>Related Controls</ins>: None.
-```
-### (8) PHYSICAL ACCESS CONTROL | ACCESS CONTROL VESTIBULES
+   
+* (8) PHYSICAL ACCESS CONTROL / ACCESS CONTROL VESTIBULES
 
-```
+   
 Employ access control vestibules at [ Assignment: organization-defined locations within the
 facility ].
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Discussion</ins>: An access control vestibule, or mantrap, is part of a physical access control
 system that typically provides a space between two sets of interlocking doors. Mantraps are
 designed to prevent unauthorized individuals from following authorized individuals into
@@ -3496,10 +3496,10 @@ partially automated (i.e., using security guards to control the number of indivi
 the containment area).
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: [FIPS 201-2], [SP 800- 73 -4], [SP 800- 76 -2], [SP 800- 78 -4], [SP 800- 116 ].
-```
-### PE-4 ACCESS CONTROL FOR TRANSMISSION
+   
+* PE-4 ACCESS CONTROL FOR TRANSMISSION
 
-```
+   
 <ins>Control</ins>: Control physical access to [ Assignment: organization-defined system distribution and
 transmission lines ] within organizational facilities using [ Assignment: organization-defined
 security controls ].
@@ -3510,75 +3510,75 @@ control physical access to system distribution and transmission lines include di
 locked spare jacks, locked wiring closets, protection of cabling by conduit or cable trays, and
 wiretapping sensors.
 <ins>Related Controls</ins>: AT-3, IA -4, MP-2, MP-4, PE-2, PE-3, PE-5, PE-9, SC-7, SC-8.
-```
-```
+   
+   
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: None.
-```
-### PE-5 ACCESS CONTROL FOR OUTPUT DEVICES
+   
+* PE-5 ACCESS CONTROL FOR OUTPUT DEVICES
 
-```
+   
 <ins>Control</ins>: Control physical access to output from [ Assignment: organization-defined output
 devices ] to prevent unauthorized individuals from obtaining the output.
 <ins>Discussion</ins>: Controlling physical access to output devices includes placing output devices in
 locked rooms or other secured areas with keypad or card reader access controls and allowing
 access to authorized individuals only, placing output devices in locations that can be monitored
 by personnel, installing monitor or screen filters, and using headphones. Examples of output
-```
+   
 ## devices include monitors, printers, scanners, audio devices, facsimile machines, and copiers.
 
-```
+   
 <ins>Related Controls</ins>: PE-2, PE-3, PE-4, PE-18.
 <ins>Control Enhancements</ins>:
-```
-### (1) ACCESS CONTROL FOR OUTPUT DEVICES | ACCESS TO OUTPUT BY AUTHORIZED INDIVIDUALS
+   
+* (1) ACCESS CONTROL FOR OUTPUT DEVICES / ACCESS TO OUTPUT BY AUTHORIZED INDIVIDUALS
 
-```
+   
 [Withdrawn: Incorporated into PE-5.]
-```
-### (2) ACCESS CONTROL FOR OUTPUT DEVICES | LINK TO INDIVIDUAL IDENTITY
+   
+* (2) ACCESS CONTROL FOR OUTPUT DEVICES / LINK TO INDIVIDUAL IDENTITY
 
-```
+   
 Link individual identity to receipt of output from output devices.
 <ins>Discussion</ins>: Methods for linking individual identity to the receipt of output from output
 devices include installing security functionality on facsimile machines, copiers, and printers.
 Such functionality allows organizations to implement authentication on output devices prior
 to the release of output to individuals.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Related Controls</ins>: None.
-```
-### (3) ACCESS CONTROL FOR OUTPUT DEVICES | MARKING OUTPUT DEVICES
+   
+* (3) ACCESS CONTROL FOR OUTPUT DEVICES / MARKING OUTPUT DEVICES
 
-```
+   
 [Withdrawn: Incorporated into PE-22.]
 <ins>References</ins>: [IR 8023].
-```
-### PE-6 MONITORING PHYSICAL ACCESS
+   
+* PE-6 MONITORING PHYSICAL ACCESS
 
-```
+   
 <ins>Control</ins>:
 a. Monitor physical access to the facility where the system resides to detect and respond to
 physical security incidents;
-```
-```
+   
+   
 b. Review physical access logs [ Assignment: organization-defined frequency ] and upon
 occurrence of [ Assignment: organization-defined events or potential indications of events ];
 and
 c. Coordinate results of reviews and investigations with the organizational incident response
 capability.
-```
-```
+   
+   
 <ins>Discussion</ins>: Physical access monitoring includes publicly accessible areas within organizational
 facilities. Examples of physical access monitoring include the employment of guards, video
 surveillance equipment (i.e., cameras), and sensor devices. Reviewing physical access logs can
@@ -3591,10 +3591,10 @@ work hours, repeated accesses to areas not normally accessed, accesses for unusu
 time, and out-of-sequence accesses.
 <ins>Related Controls</ins>: AU-2, AU-6, AU-9, AU-12, CA-7, CP-10, IR -4, IR -8.
 <ins>Control Enhancements</ins>:
-```
-### (1) MONITORING PHYSICAL ACCESS | INTRUSION ALARMS AND SURVEILLANCE EQUIPMENT
+   
+* (1) MONITORING PHYSICAL ACCESS / INTRUSION ALARMS AND SURVEILLANCE EQUIPMENT
 
-```
+   
 Monitor physical access to the facility where the system resides using physical intrusion
 alarms and surveillance equipment.
 <ins>Discussion</ins>: Physical intrusion alarms can be employed to alert security personnel when
@@ -3605,10 +3605,10 @@ intrusion alarms can include different types of sensor devices, such as motion s
 contact sensors, and broken glass sensors. Surveillance equipment includes video cameras
 installed at strategic locations throughout the facility.
 <ins>Related Controls</ins>: None.
-```
-### (2) MONITORING PHYSICAL ACCESS | AUTOMATED INTRUSION RECOGNITION AND RESPONSES
+   
+* (2) MONITORING PHYSICAL ACCESS / AUTOMATED INTRUSION RECOGNITION AND RESPONSES
 
-```
+   
 Recognize [ Assignment: organization-defined classes or types of intrusions ] and initiate
 [ Assignment: organization-defined response actions ] using [ Assignment: organization-
 defined automated mechanisms ].
@@ -3616,25 +3616,25 @@ defined automated mechanisms ].
 enforcement personnel. Automated mechanisms implemented to initiate response actions
 include system alert notifications, email and text messages, and activating door locking
 mechanisms. Physical access monitoring can be coordinated with intrusion detection
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 systems and system monitoring capabilities to provide integrated threat coverage for the
 organization.
 <ins>Related Controls</ins>: SI-4.
-```
-### (3) MONITORING PHYSICAL ACCESS | VIDEO SURVEILLANCE
+   
+* (3) MONITORING PHYSICAL ACCESS / VIDEO SURVEILLANCE
 
-```
+   
 (a) Employ video surveillance of [ Assignment: organization-defined operational areas ];
 (b) Review video recordings [ Assignment: organization-defined frequency ]; and
 (c) Retain video recordings for [ Assignment: organization-defined time period ].
@@ -3645,31 +3645,31 @@ required, although organizations may choose to do so. There may be legal conside
 when performing and retaining video surveillance, especially if such surveillance is in a public
 location.
 <ins>Related Controls</ins>: None.
-```
-### (4) MONITORING PHYSICAL ACCESS | MONITORING PHYSICAL ACCESS TO SYSTEMS
+   
+* (4) MONITORING PHYSICAL ACCESS / MONITORING PHYSICAL ACCESS TO SYSTEMS
 
-```
+   
 Monitor physical access to the system in addition to the physical access monitoring of the
 facility at [ Assignment: organization-defined physical spaces containing one or more
 components of the system ].
 <ins>Discussion</ins>: Monitoring physical access to systems provides additional monitoring for those
 areas within facilities where there is a concentration of system components, including server
-```
+   
 ## rooms, media storage areas, and communications centers. Physical access monitoring can be
 
-```
+   
 coordinated with intrusion detection systems and system monitoring capabilities to provide
 comprehensive and integrated threat coverage for the organization.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: None.
-```
-### PE-7 VISITOR CONTROL
+   
+* PE-7 VISITOR CONTROL
 
 ## [Withdrawn: Incorporated into PE-2 and PE-3.]
 
-### PE-8 VISITOR ACCESS RECORDS
+* PE-8 VISITOR ACCESS RECORDS
 
-```
+   
 <ins>Control</ins>:
 a. Maintain visitor access records to the facility where the system resides for [ Assignment:
 organization-defined time period ];
@@ -3682,20 +3682,20 @@ access authorizations are current and are still required to support organization
 business functions. Access records are not required for publicly accessible areas.
 <ins>Related Controls</ins>: PE-2, PE-3, PE-6.
 <ins>Control Enhancements</ins>:
-```
-### (1) VISITOR ACCESS RECORDS | AUTOMATED RECORDS MAINTENANCE AND REVIEW
+   
+* (1) VISITOR ACCESS RECORDS / AUTOMATED RECORDS MAINTENANCE AND REVIEW
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 Maintain and review visitor access records using [ Assignment: organization-defined
 automated mechanisms ].
 <ins>Discussion</ins>: Visitor access records may be stored and maintained in a database management
@@ -3703,15 +3703,15 @@ system that is accessible by organizational personnel. Automated access to such 
 facilitates record reviews on a regular basis to determine if access authorizations are current
 and still required to support organizational mission and business functions.
 <ins>Related Controls</ins>: None.
-```
-### (2) VISITOR ACCESS RECORDS | PHYSICAL ACCESS RECORDS
+   
+* (2) VISITOR ACCESS RECORDS / PHYSICAL ACCESS RECORDS
 
-```
+   
 [Withdrawn: Incorporated into PE-2.]
-```
-### (3) VISITOR ACCESS RECORDS | LIMIT PERSONALLY IDENTIFIABLE INFORMATION ELEMENTS
+   
+* (3) VISITOR ACCESS RECORDS / LIMIT PERSONALLY IDENTIFIABLE INFORMATION ELEMENTS
 
-```
+   
 Limit personally identifiable information contained in visitor access records to the
 following elements identified in the privacy risk assessment: [ Assignment: organization-
 defined elements ].
@@ -3720,13 +3720,13 @@ records. Limiting personally identifiable information in visitor access records 
 information is not needed for operational purposes helps reduce the level of privacy risk
 created by a system.
 <ins>Related Controls</ins>: RA-3, SA-8.
-```
-```
+   
+   
 <ins>References</ins>: None.
-```
-### PE-9 POWER EQUIPMENT AND CABLING
+   
+* PE-9 POWER EQUIPMENT AND CABLING
 
-```
+   
 <ins>Control</ins>: Protect power equipment and power cabling for the system from damage and
 destruction.
 <ins>Discussion</ins>: Organizations determine the types of protection necessary for the power equipment
@@ -3737,44 +3737,44 @@ cabling outside of buildings, and power sources for self-contained components su
 vehicles, and other deployable systems.
 <ins>Related Controls</ins>: PE-4.
 <ins>Control Enhancements</ins>:
-```
-### (1) POWER EQUIPMENT AND CABLING | REDUNDANT CABLING
+   
+* (1) POWER EQUIPMENT AND CABLING / REDUNDANT CABLING
 
-```
+   
 Employ redundant power cabling paths that are physically separated by [ Assignment:
 organization-defined distance ].
 <ins>Discussion</ins>: Physically separate and redundant power cables ensure that power continues to
 flow in the event that one of the cables is cut or otherwise damaged.
 <ins>Related Controls</ins>: None.
-```
-### (2) POWER EQUIPMENT AND CABLING | AUTOMATIC VOLTAGE CONTROLS
+   
+* (2) POWER EQUIPMENT AND CABLING / AUTOMATIC VOLTAGE CONTROLS
 
-```
+   
 Employ automatic voltage controls for [ Assignment: organization-defined critical system
 components ].
 <ins>Discussion</ins>: Automatic voltage controls can monitor and control voltage. Such controls
 include voltage regulators, voltage conditioners, and voltage stabilizers.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: None.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-### PE-10 EMERGENCY SHUTOFF
+* PE-10 EMERGENCY SHUTOFF
 
-```
+   
 <ins>Control</ins>:
 a. Provide the capability of shutting off power to [ Assignment: organization-defined system or
 individual system components ] in emergency situations;
-```
-```
+   
+   
 b. Place emergency shutoff switches or devices in [ Assignment: organization-defined location
 by system or system component ] to facilitate access for authorized personnel; and
 c. Protect emergency power shutoff capability from unauthorized activation.
@@ -3783,16 +3783,16 @@ concentrations of system resources, including data centers, mainframe computer r
 rooms, and areas with computer-controlled machinery.
 <ins>Related Controls</ins>: PE-15.
 <ins>Control Enhancements</ins>:
-```
-### (1) EMERGENCY SHUTOFF | ACCIDENTAL AND UNAUTHORIZED ACTIVATION
+   
+* (1) EMERGENCY SHUTOFF / ACCIDENTAL AND UNAUTHORIZED ACTIVATION
 
-```
+   
 [Withdrawn: Incorporated into PE-10.]
 <ins>References</ins>: None.
-```
-### PE-11 EMERGENCY POWER
+   
+* PE-11 EMERGENCY POWER
 
-```
+   
 <ins>Control</ins>: Provide an uninterruptible power supply to facilitate [ Selection (one or more): an
 orderly shutdown of the system; transition of the system to long-term alternate power ] in the
 event of a primary power source loss.
@@ -3808,35 +3808,35 @@ provides sufficient time to start a standby power source, such as a backup gener
 shut down the system.
 <ins>Related Controls</ins>: AT-3, CP-2, CP-7.
 <ins>Control Enhancements</ins>:
-```
-### (1) EMERGENCY POWER | ALTERNATE POWER SUPPLY — MINIMAL OPERATIONAL CAPABILITY
+   
+* (1) EMERGENCY POWER / ALTERNATE POWER SUPPLY — MINIMAL OPERATIONAL CAPABILITY
 
-```
+   
 Provide an alternate power supply for the system that is activated [ Selection: manually;
 automatically ] and that can maintain minimally required operational capability in the
 event of an extended loss of the primary power source.
 <ins>Discussion</ins>: Provision of an alternate power supply with minimal operating capability can be
 satisfied by accessing a secondary commercial power supply or other external power supply.
 <ins>Related Controls</ins>: None.
-```
-### (2) EMERGENCY POWER | ALTERNATE POWER SUPPLY — SELF-CONTAINED
+   
+* (2) EMERGENCY POWER / ALTERNATE POWER SUPPLY — SELF-CONTAINED
 
-```
+   
 Provide an alternate power supply for the system that is activated [ Selection: manually;
 automatically ] and that is:
 (a) Self-contained;
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 (b) Not reliant on external power generation; and
 (c) Capable of maintaining [ Selection: minimally required operational capability; full
 operational capability ] in the event of an extended loss of the primary power source.
@@ -3844,10 +3844,10 @@ operational capability ] in the event of an extended loss of the primary power s
 using one or more generators with sufficient capacity to meet the needs of the organization.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: None.
-```
-### PE-12 EMERGENCY LIGHTING
+   
+* PE-12 EMERGENCY LIGHTING
 
-```
+   
 <ins>Control</ins>: Employ and maintain automatic emergency lighting for the system that activates in the
 event of a power outage or disruption and that covers emergency exits and evacuation routes
 within the facility.
@@ -3858,19 +3858,19 @@ contingency plan for the organization. If emergency lighting for the system fail
 provided, organizations consider alternate processing sites for power-related contingencies.
 <ins>Related Controls</ins>: CP-2, CP-7.
 <ins>Control Enhancements</ins>:
-```
-### (1) EMERGENCY LIGHTING | ESSENTIAL MISSION AND BUSINESS FUNCTIONS
+   
+* (1) EMERGENCY LIGHTING / ESSENTIAL MISSION AND BUSINESS FUNCTIONS
 
-```
+   
 Provide emergency lighting for all areas within the facility supporting essential mission and
 business functions.
 <ins>Discussion</ins>: Organizations define their essential missions and functions.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: None.
-```
-### PE-13 FIRE PROTECTION
+   
+* PE-13 FIRE PROTECTION
 
-```
+   
 <ins>Control</ins>: Employ and maintain fire detection and suppression systems that are supported by an
 independent energy source.
 <ins>Discussion</ins>: The provision of fire detection and suppression systems applies primarily to
@@ -3881,35 +3881,35 @@ independent energy source is an energy source, such as a microgrid, that is sepa
 separated, from the energy sources providing power for the other parts of the facility.
 <ins>Related Controls</ins>: AT-3.
 <ins>Control Enhancements</ins>:
-```
-### (1) FIRE PROTECTION | DETECTION SYSTEMS – AUTOMATIC ACTIVATION AND NOTIFICATION
+   
+* (1) FIRE PROTECTION / DETECTION SYSTEMS – AUTOMATIC ACTIVATION AND NOTIFICATION
 
-```
+   
 Employ fire detection systems that activate automatically and notify [ Assignment:
 organization-defined personnel or roles ] and [ Assignment: organization-defined
 emergency responders ] in the event of a fire.
 <ins>Discussion</ins>: Organizations can identify personnel, roles, and emergency responders if
 individuals on the notification list need to have access authorizations or clearances (e.g., to
 enter to facilities where access is restricted due to the classification or impact level of
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 information within the facility). Notification mechanisms may require independent energy
 sources to ensure that the notification capability is not adversely affected by the fire.
 <ins>Related Controls</ins>: None.
-```
-### (2) FIRE PROTECTION | SUPPRESSION SYSTEMS – AUTOMATIC ACTIVATION AND NOTIFICATION
+   
+* (2) FIRE PROTECTION / SUPPRESSION SYSTEMS – AUTOMATIC ACTIVATION AND NOTIFICATION
 
-```
+   
 (a) Employ fire suppression systems that activate automatically and notify [ Assignment:
 organization-defined personnel or roles ] and [ Assignment: organization-defined
 emergency responders ]; and
@@ -3918,22 +3918,22 @@ continuous basis.
 <ins>Discussion</ins>: Organizations can identify specific personnel, roles, and emergency responders
 if individuals on the notification list need to have appropriate access authorizations and/or
 clearances (e.g., to enter to facilities where access is restricted due to the impact level or
-```
+   
 ## classification of information within the facility). Notification mechanisms may require
 
-```
+   
 independent energy sources to ensure that the notification capability is not adversely
 affected by the fire.
 <ins>Related Controls</ins>: None.
-```
-### (3) FIRE PROTECTION | AUTOMATIC FIRE SUPPRESSION
+   
+* (3) FIRE PROTECTION / AUTOMATIC FIRE SUPPRESSION
 
-```
+   
 [Withdrawn: Incorporated into PE-13(2).]
-```
-### (4) FIRE PROTECTION | INSPECTIONS
+   
+* (4) FIRE PROTECTION / INSPECTIONS
 
-```
+   
 Ensure that the facility undergoes [ Assignment: organization-defined frequency ] fire
 protection inspections by authorized and qualified inspectors and identified deficiencies
 are resolved within [ Assignment: organization-defined time period ].
@@ -3943,13 +3943,13 @@ escorts during inspections in situations where the systems that reside within th
 contain sensitive information.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: None.
-```
-### PE-14 ENVIRONMENTAL CONTROLS
+   
+* PE-14 ENVIRONMENTAL CONTROLS
 
-```
+   
 <ins>Control</ins>:
-```
-```
+   
+   
 a. Maintain [ Selection (one or more): temperature; humidity; pressure; radiation; [ Assignment:
 organization-defined environmental control ]] levels within the facility where the system
 resides at [ Assignment: organization-defined acceptable levels ]; and
@@ -3960,23 +3960,23 @@ and server rooms). Insufficient environmental controls, especially in very harsh
 can have a significant adverse impact on the availability of systems and system components that
 are needed to support organizational mission and business functions.
 <ins>Related Controls</ins>: AT-3, CP-2.
-```
-```
+   
+   
 <ins>Control Enhancements</ins>:
-```
-### (1) ENVIRONMENTAL CONTROLS | AUTOMATIC CONTROLS
+   
+* (1) ENVIRONMENTAL CONTROLS / AUTOMATIC CONTROLS
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 Employ the following automatic environmental controls in the facility to prevent
 fluctuations potentially harmful to the system: [ Assignment: organization-defined
 automatic environmental controls ].
@@ -3984,10 +3984,10 @@ automatic environmental controls ].
 immediate response to environmental conditions that can damage, degrade, or destroy
 organizational systems or systems components.
 <ins>Related Controls</ins>: None.
-```
-### (2) ENVIRONMENTAL CONTROLS | MONITORING WITH ALARMS AND NOTIFICATIONS
+   
+* (2) ENVIRONMENTAL CONTROLS / MONITORING WITH ALARMS AND NOTIFICATIONS
 
-```
+   
 Employ environmental control monitoring that provides an alarm or notification of
 changes potentially harmful to personnel or equipment to [ Assignment: organization-
 defined personnel or roles ].
@@ -3997,10 +3997,10 @@ help minimize harm to individuals and damage to organizational assets by facilit
 timely incident response.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: None.
-```
-### PE-15 WATER DAMAGE PROTECTION
+   
+* PE-15 WATER DAMAGE PROTECTION
 
-```
+   
 <ins>Control</ins>: Protect the system from damage resulting from water leakage by providing master
 shutoff or isolation valves that are accessible, working properly, and known to key personnel.
 <ins>Discussion</ins>: The provision of water damage protection primarily applies to organizational
@@ -4009,57 +4009,57 @@ and mainframe computer rooms. Isolation valves can be employed in addition to or
 master shutoff valves to shut off water supplies in specific areas of concern without affecting
 entire organizations.
 <ins>Related Controls</ins>: AT-3, PE-10.
-```
-```
+   
+   
 <ins>Control Enhancements</ins>:
-```
-### (1) WATER DAMAGE PROTECTION | AUTOMATION SUPPORT
+   
+* (1) WATER DAMAGE PROTECTION / AUTOMATION SUPPORT
 
-```
+   
 Detect the presence of water near the system and alert [ Assignment: organization-defined
 personnel or roles ] using [ Assignment: organization-defined automated mechanisms ].
 <ins>Discussion</ins>: Automated mechanisms include notification systems, water detection sensors,
 and alarms.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: None.
-```
-### PE-16 DELIVERY AND REMOVAL
+   
+* PE-16 DELIVERY AND REMOVAL
 
-```
+   
 <ins>Control</ins>:
 a. Authorize and control [ Assignment: organization-defined types of system components ]
 entering and exiting the facility; and
-```
-```
+   
+   
 b. Maintain records of the system components.
 <ins>Discussion</ins>: Enforcing authorizations for entry and exit of system components may require
 restricting access to delivery areas and isolating the areas from the system and media libraries.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Related Controls</ins>: CM-3, CM-8, MA-2, MA-3, MP-5, PE-20, SR-2, SR-3, SR-4, SR- 6.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: None.
-```
-### PE-17 ALTERNATE WORK SITE
+   
+* PE-17 ALTERNATE WORK SITE
 
-```
+   
 <ins>Control</ins>:
 a. Determine and document the [ Assignment: organization-defined alternate work sites ]
 allowed for use by employees;
 b. Employ the following controls at alternate work sites: [ Assignment: organization-defined
 controls ];
-```
-```
+   
+   
 c. Assess the effectiveness of controls at alternate work sites; and
 d. Provide a means for employees to communicate with information security and privacy
 personnel in case of incidents.
@@ -4070,15 +4070,15 @@ different sets of controls for specific alternate work sites or types of sites d
 work-related activities conducted at the sites. Implementing and assessing the effectiveness of
 organization-defined controls and providing a means to communicate incidents at alternate work
 sites supports the contingency planning activities of organizations.
-```
-```
+   
+   
 <ins>Related Controls</ins>: AC-17, AC-18, CP-7.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [SP 800-46].
-```
-### PE-18 LOCATION OF SYSTEM COMPONENTS
+   
+* PE-18 LOCATION OF SYSTEM COMPONENTS
 
-```
+   
 <ins>Control</ins>: Position system components within the facility to minimize potential damage from
 [ Assignment: organization-defined physical and environmental hazards ] and to minimize the
 opportunity for unauthorized access.
@@ -4090,73 +4090,73 @@ systems. Such proximity can increase the risk of unauthorized access to organiza
 communications using wireless packet sniffers or microphones, or unauthorized disclosure of
 information.
 <ins>Related Controls</ins>: CP-2, PE-5, PE-19, PE-20, RA- 3.
-```
-### (1) LOCATION OF SYSTEM COMPONENTS | FACILITY SITE
+   
+* (1) LOCATION OF SYSTEM COMPONENTS / FACILITY SITE
 
-```
+   
 [Withdrawn: Moved to PE-23.]
-```
-```
+   
+   
 <ins>References</ins>: None.
-```
-### PE-19 INFORMATION LEAKAGE
+   
+* PE-19 INFORMATION LEAKAGE
 
-```
+   
 <ins>Control</ins>: Protect the system from information leakage due to electromagnetic signals
 emanations.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Discussion</ins>: Information leakage is the intentional or unintentional release of data or information
 to an untrusted environment from electromagnetic signals emanations. The security categories
 or classifications of systems (with respect to confidentiality), organizational security policies, and
 risk tolerance guide the selection of controls employed to protect systems against information
 leakage due to electromagnetic signals emanations.
-```
-```
+   
+   
 <ins>Related Controls</ins>: AC-18, PE-18, PE-20.
 <ins>Control Enhancements</ins>:
-```
-### (1) INFORMATION LEAKAGE | NATIONAL EMISSIONS AND TEMPEST POLICIES AND PROCEDURES
+   
+* (1) INFORMATION LEAKAGE / NATIONAL EMISSIONS AND TEMPEST POLICIES AND PROCEDURES
 
-```
+   
 Protect system components, associated data communications, and networks in accordance
 with national Emissions Security policies and procedures based on the security category or
 classification of the information.
 <ins>Discussion</ins>: Emissions Security (EMSEC) policies include the former TEMPEST policies.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: [FIPS 199].
-```
-### PE-20 ASSET MONITORING AND TRACKING
+   
+* PE-20 ASSET MONITORING AND TRACKING
 
-```
+   
 <ins>Control</ins>: Employ [ Assignment: organization-defined asset location technologies ] to track and
 monitor the location and movement of [ Assignment: organization-defined assets ] within
 [ Assignment: organization-defined controlled areas ].
-```
-```
+   
+   
 <ins>Discussion</ins>: Asset location technologies can help ensure that critical assets—including vehicles,
 equipment, and system components—remain in authorized locations. Organizations consult with
 the Office of the General Counsel and senior agency official for privacy regarding the deployment
 and use of asset location technologies to address potential privacy concerns.
-```
-```
+   
+   
 <ins>Related Controls</ins>: CM-8, PE-16, PM-8.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: None.
-```
-### PE-21 ELECTROMAGNETIC PULSE PROTECTION
+   
+* PE-21 ELECTROMAGNETIC PULSE PROTECTION
 
-```
+   
 <ins>Control</ins>: Employ [ Assignment: organization-defined protective measures ] against
 electromagnetic pulse damage for [ Assignment: organization-defined systems and system
 components ].
@@ -4167,29 +4167,29 @@ to mitigate EMP risk include shielding, surge suppressors, ferro-resonant transf
 grounding. EMP protection may be especially significant for systems and applications that are
 part of the U.S. critical infrastructure.
 <ins>Related Controls</ins>: PE-18, PE-19.
-```
-```
+   
+   
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: None.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-### PE-22 COMPONENT MARKING
+* PE-22 COMPONENT MARKING
 
-```
+   
 <ins>Control</ins>: Mark [ Assignment: organization-defined system hardware components ] indicating the
 impact level or classification level of the information permitted to be processed, stored, or
 transmitted by the hardware component.
-```
-```
+   
+   
 <ins>Discussion</ins>: Hardware components that may require marking include input and output devices.
 Input devices include desktop and notebook computers, keyboards, tablets, and smart phones.
 Output devices include printers, monitors/video displays, facsimile machines, scanners, copiers,
@@ -4205,34 +4205,34 @@ process, store, or transmit public information in order to indicate that such in
 publicly releasable. Marking of system hardware components reflects applicable laws, executive
 orders, directives, policies, regulations, and standards.
 <ins>Related Controls</ins>: AC-3, AC-4, AC-16, MP-3.
-```
-```
+   
+   
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [IR 8023].
-```
-### PE-23 FACILITY LOCATION
+   
+* PE-23 FACILITY LOCATION
 
-```
+   
 <ins>Control</ins>:
 a. Plan the location or site of the facility where the system resides considering physical and
 environmental hazards; and
 b. For existing facilities, consider the physical and environmental hazards in the organizational
 risk management strategy.
-```
-```
+   
+   
 <ins>Discussion</ins>: Physical and environmental hazards include floods, fires, tornadoes, earthquakes,
 hurricanes, terrorism, vandalism, an electromagnetic pulse, electrical interference, and other
 forms of incoming electromagnetic radiation. The location of system components within the
 facility is addressed in PE-18.
 <ins>Related Controls</ins>: CP-2, PE-18, PE-19, PM-8, PM-9, RA-3.
-```
-```
+   
+   
 <ins>References</ins>: None.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
@@ -4241,17 +4241,17 @@ https://doi.org/10.6028/NIST.SP.800
 
 # 3.12 PLANNING
 
-### Quick link to Planning Summary Table
+* Quick link to Planning Summary Table
 
-### PL-1 POLICY AND PROCEDURES
+* PL-1 POLICY AND PROCEDURES
 
-```
+   
 <ins>Control</ins>:
-```
-```
+   
+   
 a. Develop, document, and disseminate to [ Assignment: organization-defined personnel or
 roles ]:
-```
+   
 1. [ _Selection (one or more): organization-level; mission/business process-level; system-_
     _level_ ] planning policy that:
     (a) Addresses purpose, scope, roles, responsibilities, management commitment,
@@ -4284,27 +4284,27 @@ assessment or audit findings, security or privacy incidents, or changes in laws,
 directives, regulations, policies, standards, and guidelines. Simply restating controls does not
 constitute an organizational policy or procedure.
 
-```
+   
 <ins>Related Controls</ins>: PM-9, PS-8, SI-12.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [OMB A-130], [SP 800-12], [SP 800- 18 ], [SP 800-30], [SP 800- 39 ], [SP 800- 100 ].
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-### PL-2 SYSTEM SECURITY AND PRIVACY PLANS
+* PL-2 SYSTEM SECURITY AND PRIVACY PLANS
 
-```
+   
 <ins>Control</ins>:
 a. Develop security and privacy plans for the system that:
-```
+   
 1. Are consistent with the organization’s enterprise architecture;
 2. Explicitly define the constituent system components;
 3. Describe the operational context of the system in terms of mission and business
@@ -4316,9 +4316,9 @@ a. Develop security and privacy plans for the system that:
 
 ## 8. Provide the results of a privacy risk assessment for systems processing personally
 
-```
+   
 identifiable information;
-```
+   
 9. Describe the operational environment for the system and any dependencies on or
     connections to other systems or system components;
 10. Provide an overview of the security and privacy requirements for the system;
@@ -4350,16 +4350,16 @@ development life cycle (e.g., during capability determination, analysis of alter
 proposal, and design reviews). Section 2. 1 describes the different types of requirements that are
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 relevant to organizations during the system development life cycle and the relationship between
 requirements and controls.
 Organizations may develop a single, integrated security and privacy plan or maintain separate
@@ -4389,51 +4389,51 @@ and contingency plan testing. Planning and coordination include emergency and no
 (i.e., planned or non-urgent unplanned) situations. The process defined by organizations to plan
 and coordinate security- and privacy-related activities can also be included in other documents,
 as appropriate.
-```
-```
+   
+   
 <ins>Related Controls</ins>: AC-2, AC-6, AC-14, AC-17, AC-20, CA-2, CA-3, CA-7, CM-9, CM-13, CP-2, CP-4,
 IR -4, IR -8, MA-4, MA-5, MP-4, MP-5, PL-7, PL-8, PL-10, PL-11, PM-1, PM-7, PM-8, PM-9, PM-10,
 PM-11, RA-3, RA-8, RA-9, SA-5, SA-17, SA-22, SI-12, SR-2, SR- 4.
 <ins>Control Enhancements</ins>:
-```
-### (1) SYSTEM SECURITY AND PRIVACY PLANS | CONCEPT OF OPERATIONS
+   
+* (1) SYSTEM SECURITY AND PRIVACY PLANS / CONCEPT OF OPERATIONS
 
-```
+   
 [Withdrawn: Incorporated into PL-7.]
-```
-### (2) SYSTEM SECURITY AND PRIVACY PLANS | FUNCTIONAL ARCHITECTURE
+   
+* (2) SYSTEM SECURITY AND PRIVACY PLANS / FUNCTIONAL ARCHITECTURE
 
-```
+   
 [Withdrawn: Incorporated into PL-8.]
-```
-### (3) SYSTEM SECURITY AND PRIVACY PLANS | PLAN AND COORDINATE WITH OTHER ORGANIZATIONAL
+   
+* (3) SYSTEM SECURITY AND PRIVACY PLANS / PLAN AND COORDINATE WITH OTHER ORGANIZATIONAL
 
-### ENTITIES
+* ENTITIES
 
-```
+   
 [Withdrawn: Incorporated into PL-2.]
-```
-```
+   
+   
 <ins>References</ins>: [OMB A-130, Appendix II], [SP 800 -18], [SP 800-37], [SP 800- 160 -1], [SP 800- 160 -2].
-```
-### PL-3 SYSTEM SECURITY PLAN UPDATE
+   
+* PL-3 SYSTEM SECURITY PLAN UPDATE
 
-```
+   
 [Withdrawn: Incorporated into PL-2.]
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-### PL-4 RULES OF BEHAVIOR
+* PL-4 RULES OF BEHAVIOR
 
-```
+   
 <ins>Control</ins>:
 a. Establish and provide to individuals requiring access to the system, the rules that describe
 their responsibilities and expected behavior for information and system usage, security, and
@@ -4442,8 +4442,8 @@ b. Receive a documented acknowledgment from such individuals, indicating that th
 read, understand, and agree to abide by the rules of behavior, before authorizing access to
 information and the system;
 c. Review and update the rules of behavior [ Assignment: organization-defined frequency ]; and
-```
-```
+   
+   
 d. Require individuals who have acknowledged a previous version of the rules of behavior to
 read and re-acknowledge [ Selection (one or more): [ Assignment: organization-defined
 frequency ]; when the rules are revised or updated ].
@@ -4463,13 +4463,13 @@ acknowledgements for rules of behavior include electronic or physical signatures
 agreement check boxes or radio buttons.
 <ins>Related Controls</ins>: AC-2, AC-6, AC-8, AC-9, AC-17, AC-18, AC-19, AC-20, AT-2, AT-3, CM-11, IA -2,
 IA -4, IA -5, MP-7, PS-6, PS-8, SA-5, SI-12.
-```
-```
+   
+   
 <ins>Control Enhancements</ins>:
-```
-## (1) RULES OF BEHAVIOR | SOCIAL MEDIA AND EXTERNAL SITE/APPLICATION USAGE RESTRICTIONS
+   
+## (1) RULES OF BEHAVIOR / SOCIAL MEDIA AND EXTERNAL SITE/APPLICATION USAGE RESTRICTIONS
 
-```
+   
 Include in the rules of behavior, restrictions on:
 (a) Use of social media, social networking sites, and external sites/applications;
 (b) Posting organizational information on public websites; and
@@ -4486,30 +4486,30 @@ networking sites either directly or through inference. Non-public information in
 personally identifiable information and system account information.
 <ins>Related Controls</ins>: AC-22, AU-13.
 <ins>References</ins>: [OMB A-130], [SP 800- 18 ].
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-### PL-5 PRIVACY IMPACT ASSESSMENT
+* PL-5 PRIVACY IMPACT ASSESSMENT
 
-```
+   
 [Withdrawn: Incorporated into RA-8.]
-```
-### PL-6 SECURITY-RELATED ACTIVITY PLANNING
+   
+* PL-6 SECURITY-RELATED ACTIVITY PLANNING
 
-```
+   
 [Withdrawn: Incorporated into PL-2.]
-```
-### PL-7 CONCEPT OF OPERATIONS
+   
+* PL-7 CONCEPT OF OPERATIONS
 
-```
+   
 <ins>Control</ins>:
 a. Develop a Concept of Operations (CONOPS) for the system describing how the organization
 intends to operate the system from the perspective of information security and privacy; and
@@ -4525,13 +4525,13 @@ development life cycle documents, and systems engineering documents.
 <ins>Related Controls</ins>: PL-2, SA-2, SI-12.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [OMB A-130, Appendix II].
-```
-### PL-8 SECURITY AND PRIVACY ARCHITECTURES
+   
+* PL-8 SECURITY AND PRIVACY ARCHITECTURES
 
-```
+   
 <ins>Control</ins>:
 a. Develop security and privacy architectures for the system that:
-```
+   
 1. Describe the requirements and approach to be taken for protecting the confidentiality,
     integrity, and availability of organizational information;
 2. Describe the requirements and approach to be taken for processing personally
@@ -4540,7 +4540,7 @@ a. Develop security and privacy architectures for the system that:
     architecture; and
 4. Describe any assumptions about, and dependencies on, external systems and services;
 
-```
+   
 b. Review and update the architectures [ Assignment: organization-defined frequency ] to reflect
 changes in the enterprise architecture; and
 c. Reflect planned architecture changes in security and privacy plans, Concept of Operations
@@ -4551,18 +4551,18 @@ developed as part of the enterprise architecture. The architectures include an a
 description, the allocation of security and privacy functionality (including controls), security- and
 privacy-related information for external interfaces, information being exchanged across the
 interfaces, and the protection mechanisms associated with each interface. The architectures can
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 also include other information, such as user roles and the access privileges assigned to each role;
 security and privacy requirements; types of information processed, stored, and transmitted by
 the system; supply chain risk management requirements; restoration priorities of information
@@ -4572,10 +4572,10 @@ development life cycle process. [OMB M-19- 03 ] requires the use of the systems 
 engineering concepts described in [SP 800- 160 -1] for high value assets. Security and privacy
 architectures are reviewed and updated throughout the system development life cycle, from
 analysis of alternatives through review of the proposed architecture in the RFP responses to the
-```
+   
 ## design reviews before and during implementation (e.g., during preliminary design reviews and
 
-```
+   
 critical design reviews).
 In today’s modern computing architectures, it is becoming less common for organizations to
 control all information resources. There may be key dependencies on external information
@@ -4600,13 +4600,13 @@ PL-8, is selected when organizations outsource the development of systems or com
 external entities and when there is a need to demonstrate consistency with the organization’s
 enterprise architecture and security and privacy architectures.
 <ins>Related Controls</ins>: CM-2, CM-6, PL-2, PL-7, PL-9, PM-5, PM-7, RA-9, SA-3, SA-5, SA-8, SA-17, SC-7.
-```
-```
+   
+   
 <ins>Control Enhancements</ins>:
-```
-### (1) SECURITY AND PRIVACY ARCHITECTURES | DEFENSE IN DEPTH
+   
+* (1) SECURITY AND PRIVACY ARCHITECTURES / DEFENSE IN DEPTH
 
-```
+   
 Design the security and privacy architectures for the system using a defense-in -depth
 approach that:
 (a) Allocates [ Assignment: organization-defined controls ] to [ Assignment: organization-
@@ -4620,28 +4620,28 @@ attack information resources by increasing the work factor of the adversary; it 
 the likelihood of detection. The coordination of allocated controls is essential to ensure that
 an attack that involves one control does not create adverse, unintended consequences by
 interfering with other controls. Unintended consequences can include system lockout and
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 cascading alarms. The placement of controls in systems and organizations is an important
 activity that requires thoughtful analysis. The value of organizational assets is an important
 consideration in providing additional layering. Defense-in-depth architectural approaches
 include modularity and layering (see SA-8(3)), separation of system and user functionality
 (see SC-2), and security function isolation (see SC-3).
 <ins>Related Controls</ins>: SC-2, SC-3, SC-29, SC-36.
-```
-### (2) SECURITY AND PRIVACY ARCHITECTURES | SUPPLIER DIVERSITY
+   
+* (2) SECURITY AND PRIVACY ARCHITECTURES / SUPPLIER DIVERSITY
 
-```
+   
 Require that [ Assignment: organization-defined controls ] allocated to [ Assignment:
 organization-defined locations and architectural layers ] are obtained from different
 suppliers.
@@ -4656,10 +4656,10 @@ in systems. Products may use different tracking methods. Using multiple products
 in more assurance that personally identifiable information is inventoried.
 <ins>Related Controls</ins>: SC-29, SR-3.
 <ins>References</ins>: [OMB A-130], [SP 800- 160 -1], [SP 800- 160 -2].
-```
-### PL-9 CENTRAL MANAGEMENT
+   
+* PL-9 CENTRAL MANAGEMENT
 
-```
+   
 <ins>Control</ins>: Centrally manage [ Assignment: organization-defined controls and related processes ].
 <ins>Discussion</ins>: Central management refers to organization-wide management and implementation
 of selected controls and processes. This includes planning, implementing, assessing, authorizing,
@@ -4685,23 +4685,23 @@ AT-3(2), AT-3(3), AT-4, AU-3, AU-6(1), AU-6(3), AU-6(5), AU-6(6), AU-6(9), AU-7(
 11 , AU-13, AU-16, CA-2(1), CA-2(2), CA-2(3), CA-3(1), CA-3(2), CA-3(3), CA-7(1), CA-9, CM-2(2),
 CM-3(1), CM-3(4), CM-4, CM-6, CM-6(1), CM-7(2), CM-7(4), CM-7(5), CM-8(all), CM-9(1), CM-10,
 CM-11, CP-7(all), CP-8(all), SC-43, SI-2, SI-3, SI-4(all), SI-7, SI-8.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Related Controls</ins>: PL-8, PM-9.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [OMB A-130], [SP 800- 37 ].
-```
-```
+   
+   
 PL-10 BASELINE SELECTION
 <ins>Control</ins>: Select a control baseline for the system.
 <ins>Discussion</ins>: Control baselines are predefined sets of controls specifically assembled to address
@@ -4723,16 +4723,16 @@ compromise of the information or system on the organization’s operations and a
 individuals, other organizations, or the Nation; and considering the results from system and
 organizational risk assessments. [CNSSI 1253] provides guidance on control baselines for national
 security systems.
-```
-```
+   
+   
 <ins>Related Controls</ins>: PL-2, PL-11, RA-2, RA-3, SA- 8.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [FIPS 199], [FIPS 200 ], [SP 800-30], [SP 800- 37 ], [SP 800-39], [SP 800-53B], [SP 800-
 60- 1 ], [SP 800-60-2], [SP 800 -160-1], [CNSSI 1253].
-```
-### PL-11 BASELINE TAILORING
+   
+* PL-11 BASELINE TAILORING
 
-```
+   
 <ins>Control</ins>: Tailor the selected control baseline by applying specified tailoring actions.
 <ins>Discussion</ins>: The concept of tailoring allows organizations to specialize or customize a set of
 baseline controls by applying a defined set of tailoring actions. Tailoring actions facilitate such
@@ -4750,26 +4750,26 @@ privacy requirements from [FISMA] and [PRIVACT]. Alternatively, other communitie
 adopting different control baselines can apply the tailoring actions in [SP 800-53B] to specialize
 or customize the controls that represent the specific needs and concerns of those entities.
 <ins>Related Controls</ins>: PL-10, RA-2, RA-3, RA-9, SA-8.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [FIPS 199], [FIPS 200], [SP 800-30], [SP 800- 37 ], [SP 800-39], [SP 800-53B], [SP 800-
 60- 1 ], [SP 800-60-2], [SP 800- 160 -1], [CNSSI 1253].
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
@@ -4778,16 +4778,16 @@ https://doi.org/10.6028/NIST.SP.800
 
 # 3.13 PROGRAM MANAGEMENT
 
-### Quick link to Program Management Summary Table
+* Quick link to Program Management Summary Table
 
-### PM-1 INFORMATION SECURITY PROGRAM PLAN
+* PM-1 INFORMATION SECURITY PROGRAM PLAN
 
-```
+   
 <ins>Control</ins>:
-```
-```
+   
+   
 a. Develop and disseminate an organization-wide information security program plan that:
-```
+   
 1. Provides an overview of the requirements for the security program and a description of
     the security program management controls and common controls in place or planned
     for meeting those requirements;
@@ -4806,9 +4806,9 @@ modification.
 <ins>Discussion</ins>: An information security program plan is a formal document that provides an
 overview of the security requirements for an organization-wide information security program
 
-### PROGRAM MANAGEMENT CONTROLS
+* PROGRAM MANAGEMENT CONTROLS
 
-```
+   
 [FISMA], [PRIVACT], and [OMB A-130] require federal agencies to develop, implement, and
 provide oversight for organization-wide information security and privacy programs to help
 ensure the confidentiality, integrity, and availability of federal information processed, stored,
@@ -4818,26 +4818,26 @@ and not directed at individual information systems. The PM controls have been de
 facilitate organizational compliance with applicable federal laws, executive orders, directives,
 policies, regulations, and standards. The controls are independent of [FIPS 200] impact levels
 and, therefore, are not associated with the control baselines described in [SP 800-53B].
-```
-```
+   
+   
 Organizations document program management controls in the information security and privacy
 program plans. The organization-wide information security program plan (see PM-1) and privacy
 program plan (see PM-18) supplement system security and privacy plans (see PL-2) developed
 for organizational information systems. Together, the system security and privacy plans for the
 individual information systems and the information security and privacy program plans cover
 the totality of security and privacy controls employed by the organization.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 and describes the program management controls and common controls in place or planned for
 meeting those requirements. An information security program plan can be represented in a
 single document or compilations of documents. Privacy program plans and supply chain risk
@@ -4855,27 +4855,27 @@ program. Program management controls are distinct from common, system-specific, 
 controls because program management controls are independent of any particular system.
 Together, the individual system security plans and the organization-wide information security
 program plan provide complete coverage for the security controls employed within the
-```
+   
 ## organization.
 
-```
+   
 Common controls available for inheritance by organizational systems are documented in an
 appendix to the organization’s information security program plan unless the controls are
 included in a separate security plan for a system. The organization-wide information security
 program plan indicates which separate security plans contain descriptions of common controls.
 Events that may precipitate an update to the information security program plan include, but are
 not limited to, organization-wide assessment or audit findings, security or privacy incidents, or
-```
+   
 ## changes in laws, executive orders, directives, regulations, policies, standards, and guidelines.
 
-```
+   
 <ins>Related Controls</ins>: PL-2, PM-18, PM-30, RA-9, SI-12, SR-2.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [FISMA], [OMB A-130], [ SP 800-37], [SP 800- 39 ].
-```
-### PM-2 INFORMATION SECURITY PROGRAM LEADERSHIP ROLE
+   
+* PM-2 INFORMATION SECURITY PROGRAM LEADERSHIP ROLE
 
-```
+   
 <ins>Control</ins>: Appoint a senior agency information security officer with the mission and resources to
 coordinate, develop, implement, and maintain an organization-wide information security
 program.
@@ -4885,27 +4885,27 @@ and standards), this official is the senior agency information security officer.
 also refer to this official as the senior information security officer or chief information security
 officer.
 <ins>Related Controls</ins>: None.
-```
-```
+   
+   
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [OMB M-17-25], [SP 800- 37 ], [SP 800- 39 ].
-```
-### PM-3 INFORMATION SECURITY AND PRIVACY RESOURCES
+   
+* PM-3 INFORMATION SECURITY AND PRIVACY RESOURCES
 
-```
+   
 <ins>Control</ins>:
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 a. Include the resources needed to implement the information security and privacy programs
 in capital planning and investment requests and document all exceptions to this
 requirement;
@@ -4921,15 +4921,15 @@ capital planning and investment control process.
 <ins>Related Controls</ins>: PM-4, SA- 2.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [OMB A-130].
-```
-### PM-4 PLAN OF ACTION AND MILESTONES PROCESS
+   
+* PM-4 PLAN OF ACTION AND MILESTONES PROCESS
 
-```
+   
 <ins>Control</ins>:
 a. Implement a process to ensure that plans of action and milestones for the information
 security, privacy, and supply chain risk management programs and associated organizational
 systems:
-```
+   
 1. Are developed and maintained;
 2. Document the remedial information security, privacy, and supply chain risk
     management actions to adequately respond to risk to organizational operations and
@@ -4949,23 +4949,23 @@ organizations can help reduce risk by documenting and tracking planned remediati
 guidance on plans of action and milestones at the system level is provided in CA-5.
 <ins>Related Controls</ins>: CA-5, CA-7, PM-3, RA-7, SI-12.
 
-```
+   
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [PRIVACT], [OMB A-130], [SP 800-37].
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-### PM-5 SYSTEM INVENTORY
+* PM-5 SYSTEM INVENTORY
 
-```
+   
 <ins>Control</ins>: Develop and update [ Assignment: organization-defined frequency ] an inventory of
 organizational systems.
 <ins>Discussion</ins>: [ OMB A-130] provides guidance on developing systems inventories and associated
@@ -4973,10 +4973,10 @@ reporting requirements. System inventory refers to an organization-wide inventor
 not system components as described in CM-8.
 <ins>Related Controls</ins>: None.
 <ins>Control Enhancements</ins>:
-```
-### (1) SYSTEM INVENTORY | INVENTORY OF PERSONALLY IDENTIFIABLE INFORMATION
+   
+* (1) SYSTEM INVENTORY / INVENTORY OF PERSONALLY IDENTIFIABLE INFORMATION
 
-```
+   
 Establish, maintain, and update [ Assignment: organization-defined frequency ] an
 inventory of all systems, applications, and projects that process personally identifiable
 information.
@@ -4989,10 +4989,10 @@ process the personally identifiable information for authorized purposes and that
 processing is still relevant and necessary for the purpose specified therein.
 <ins>Related Controls</ins>: AC-3, CM-8, CM-12, CM-13, PL-8, PM-22, PT-3, PT-5, SI-12, SI-18.
 <ins>References</ins>: [IR 8062].
-```
-### PM-6 MEASURES OF PERFORMANCE
+   
+* PM-6 MEASURES OF PERFORMANCE
 
-```
+   
 <ins>Control</ins>: Develop, monitor, and report on the results of information security and privacy
 measures of performance.
 <ins>Discussion</ins>: Measures of performance are outcome-based metrics used by an organization to
@@ -5002,13 +5002,13 @@ organizations consider aligning measures of performance with the organizational 
 as defined in the risk management strategy.
 <ins>Related Controls</ins>: CA-7, PM-9.
 <ins>Control Enhancements</ins>: None.
-```
-```
+   
+   
 <ins>References</ins>: [OMB A-130], [SP 800-37], [SP 800- 39 ], [SP 800-55], [SP 800- 137 ].
-```
-### PM-7 ENTERPRISE ARCHITECTURE
+   
+* PM-7 ENTERPRISE ARCHITECTURE
 
-```
+   
 <ins>Control</ins>: Develop and maintain an enterprise architecture with consideration for information
 security, privacy, and the resulting risk to organizational operations and assets, individuals, other
 organizations, and the Nation.
@@ -5019,31 +5019,31 @@ business processes. The process of security and privacy requirements integration
 into the enterprise architecture and the organization’s security and privacy architectures
 consistent with the organizational risk management strategy. For PM-7, security and privacy
 architectures are developed at a system-of-systems level, representing all organizational
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 systems. For PL-8, the security and privacy architectures are developed at a level that represents
 an individual system. The system-level architectures are consistent with the security and privacy
 architectures defined for the organization. Security and privacy requirements and control
 integration are most effectively accomplished through the rigorous application of the Risk
 Management Framework [SP 800- 37 ] and supporting security standards and guidelines.
-```
-```
+   
+   
 <ins>Related Controls</ins>: AU-6, PL-2, PL-8, PM-11, RA-2, SA-3, SA-8, SA-17.
 <ins>Control Enhancements</ins>:
-```
-### (1) ENTERPRISE ARCHITECTURE | OFFLOADING
+   
+* (1) ENTERPRISE ARCHITECTURE / OFFLOADING
 
-```
+   
 Offload [ Assignment: organization-defined non-essential functions or services ] to other
 systems, system components, or an external provider.
 <ins>Discussion</ins>: Not every function or service that a system provides is essential to
@@ -5058,10 +5058,10 @@ putting those functions or services under the control of individuals or provider
 subject matter experts in the functions or services.
 <ins>Related Controls</ins>: SA-8.
 <ins>References</ins>: [OMB A-130], [SP 800-37], [SP 800- 39 ], [SP 800- 160 -1], [SP 800- 160 -2].
-```
-### PM-8 CRITICAL INFRASTRUCTURE PLAN
+   
+* PM-8 CRITICAL INFRASTRUCTURE PLAN
 
-```
+   
 <ins>Control</ins>: Address information security and privacy issues in the development, documentation,
 and updating of a critical infrastructure and key resources protection plan.
 <ins>Discussion</ins>: Protection strategies are based on the prioritization of critical assets and resources.
@@ -5071,13 +5071,13 @@ executive orders, directives, policies, regulations, standards, and guidelines.
 <ins>Related Controls</ins>: CP-2, CP-4, PE-18, PL-2, PM-9, PM-11, PM-18, RA-3, SI-12.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [OMB A-130], [HSPD 7], [DHS NIPP].
-```
-### PM-9 RISK MANAGEMENT STRATEGY
+   
+* PM-9 RISK MANAGEMENT STRATEGY
 
-```
+   
 <ins>Control</ins>:
 a. Develops a comprehensive strategy to manage:
-```
+   
 1. Security risk to organizational operations and assets, individuals, other organizations,
     and the Nation associated with the operation and use of organizational systems; and
 2. Privacy risk to individuals resulting from the authorized processing of personally
@@ -5087,16 +5087,16 @@ c. Review and update the risk management strategy [ _Assignment: organization-de
 frequency_ ] or as required, to address organizational changes.
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Discussion</ins>: An organization-wide risk management strategy includes an expression of the
 security and privacy risk tolerance for the organization, security and privacy risk mitigation
 strategies, acceptable risk assessment methodologies, a process for evaluating security and
@@ -5114,12 +5114,12 @@ wide risk management strategy.
 MP-1, PE-1, PL-1, PL-2, PM-2, PM-8, PM-18, PM-28, PM-30, PS-1, PT-1, PT-2, PT-3, RA-1, RA- 3 ,
 RA-9, SA-1, SA-4, SC-1, SC-38, SI-1, SI-12, SR-1, SR- 2.
 <ins>Control Enhancements</ins>: None.
-```
+   
 ## <ins>References</ins>: [OMB A-130], [SP 800-30], [SP 800- 37 ], [SP 800-39], [SP 800- 161 ], [IR 8023].
 
-### PM-10 AUTHORIZATION PROCESS
+* PM-10 AUTHORIZATION PROCESS
 
-```
+   
 <ins>Control</ins>:
 a. Manage the security and privacy state of organizational systems and the environments in
 which those systems operate through authorization processes;
@@ -5134,33 +5134,33 @@ system and common control provider. The authorization processes for the organiza
 integrated with continuous monitoring processes to facilitate ongoing understanding and
 acceptance of security and privacy risks to organizational operations, organizational assets,
 individuals, other organizations, and the Nation.
-```
-```
+   
+   
 <ins>Related Controls</ins>: CA-6, CA-7, PL-2.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [SP 800-37], [SP 800- 39 ].
-```
-### PM-11 MISSION AND BUSINESS PROCESS DEFINITION
+   
+* PM-11 MISSION AND BUSINESS PROCESS DEFINITION
 
-```
+   
 <ins>Control</ins>:
 a. Define organizational mission and business processes with consideration for information
 security and privacy and the resulting risk to organizational operations, organizational assets,
 individuals, other organizations, and the Nation; and
 b. Determine information protection and personally identifiable information processing needs
 arising from the defined mission and business processes; and
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 c. Review and revise the mission and business processes [ Assignment: organization-defined
 frequency ].
 <ins>Discussion</ins>: Protection needs are technology-independent capabilities that are required to
@@ -5184,10 +5184,10 @@ are documented in accordance with organizational policies and procedures.
 <ins>Related Controls</ins>: CP-2, PL-2, PM-7, PM-8, RA-2, RA-3, SA- 2.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [OMB A-130], [FIPS 199],[SP 800-39], [SP 800- 60 -1], [SP 800- 60 -2], [SP 800- 160 -1].
-```
-### PM-12 INSIDER THREAT PROGRAM
+   
+* PM-12 INSIDER THREAT PROGRAM
 
-```
+   
 <ins>Control</ins>: Implement an insider threat program that includes a cross-discipline insider threat
 incident handling team.
 <ins>Discussion</ins>: Organizations that handle classified information are required, under Executive Order
@@ -5212,34 +5212,34 @@ types of insider crimes are often preceded by nontechnical behaviors in the work
 ongoing patterns of disgruntled behavior and conflicts with coworkers and other colleagues.
 These precursors can guide organizational officials in more focused, targeted monitoring efforts.
 However, the use of human resource records could raise significant concerns for privacy. The
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 participation of a legal team, including consultation with the senior agency official for privacy,
 ensures that monitoring activities are performed in accordance with applicable laws, executive
 orders, directives, regulations, policies, standards, and guidelines.
 <ins>Related Controls</ins>: AC-6, AT-2, AU-6, AU-7, AU-10, AU-12, AU-13, CA-7, IA -4, IR -4, MP-7, PE-2, PM-
 16 , PS-3, PS-4, PS-5, PS-7, PS-8, SC-7, SC-38, SI-4, PM-14.
-```
-```
+   
+   
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [EO 13587], [ODNI NITP].
-```
-### PM-13 SECURITY AND PRIVACY WORKFORCE
+   
+* PM-13 SECURITY AND PRIVACY WORKFORCE
 
-```
+   
 <ins>Control</ins>: Establish a security and privacy workforce development and improvement program.
-```
-```
+   
+   
 <ins>Discussion</ins>: Security and privacy workforce development and improvement programs include
 defining the knowledge, skills, and abilities needed to perform security and privacy duties and
 tasks; developing role-based training programs for individuals assigned security and privacy roles
@@ -5254,23 +5254,23 @@ programs and focus on developing and institutionalizing the core security and pr
 of personnel needed to protect organizational operations, assets, and individuals.
 <ins>Related Controls</ins>: AT-2, AT-3.
 <ins>Control Enhancements</ins>: None.
-```
-```
+   
+   
 <ins>References</ins>: [OMB A-130], [SP 800- 181 ].
-```
-### PM-14 TESTING, TRAINING, AND MONITORING
+   
+* PM-14 TESTING, TRAINING, AND MONITORING
 
-```
+   
 <ins>Control</ins>:
 a. Implement a process for ensuring that organizational plans for conducting security and
 privacy testing, training, and monitoring activities associated with organizational systems:
-```
+   
 1. Are developed and maintained; and
 2. Continue to be executed; and
 b. Review testing, training, and monitoring plans for consistency with the organizational risk
 management strategy and organization-wide priorities for risk response actions.
 
-```
+   
 <ins>Discussion</ins>: A process for organization-wide security and privacy testing, training, and monitoring
 helps ensure that organizations provide oversight for testing, training, and monitoring activities
 and that those activities are coordinated. With the growing importance of continuous monitoring
@@ -5281,35 +5281,35 @@ part of ongoing assessments supporting a variety of controls. Security and priva
 activities, while focused on individual systems and specific roles, require coordination across all
 organizational elements. Testing, training, and monitoring plans and activities are informed by
 current threat and vulnerability assessments.
-```
-```
+   
+   
 <ins>Related Controls</ins>: AT-2, AT-3, CA-7, CP-4, IR -3, PM-12, SI-4.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [OMB A-130], [SP 800-37], [SP 800- 39 ], [SP 800-53A], [SP 800 -115], [SP 800- 137 ].
-```
-### PM-15 SECURITY AND PRIVACY GROUPS AND ASSOCIATIONS
+   
+* PM-15 SECURITY AND PRIVACY GROUPS AND ASSOCIATIONS
 
-```
+   
 <ins>Control</ins>: Establish and institutionalize contact with selected groups and associations within the
 security and privacy communities:
 a. To facilitate ongoing security and privacy education and training for organizational
 personnel;
 b. To maintain currency with recommended security and privacy practices, techniques, and
 technologies; and
-```
-```
+   
+   
 c. To share current security and privacy information, including threats, vulnerabilities, and
 incidents.
 <ins>Discussion</ins>: Ongoing contact with security and privacy groups and associations is important in an
@@ -5320,15 +5320,15 @@ and privacy groups and associations based on mission and business functions. Org
 share threat, vulnerability, and incident information as well as contextual insights, compliance
 techniques, and privacy problems consistent with applicable laws, executive orders, directives,
 policies, regulations, standards, and guidelines.
-```
-```
+   
+   
 <ins>Related Controls</ins>: SA-11, SI-5.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [OMB A-130].
-```
-### PM-16 THREAT AWARENESS PROGRAM
+   
+* PM-16 THREAT AWARENESS PROGRAM
 
-```
+   
 <ins>Control</ins>: Implement a threat awareness program that includes a cross-organization information-
 sharing capability for threat intelligence.
 <ins>Discussion</ins>: Because of the constantly changing and increasing sophistication of adversaries,
@@ -5343,37 +5343,37 @@ government cooperatives. Multilateral threat sharing includes organizations taki
 sharing consortia. Threat information may require special agreements and protection, or it may
 be freely shared.
 <ins>Related Controls</ins>: IR-4, PM-12.
-```
-```
+   
+   
 <ins>Control Enhancements</ins>:
-```
-### (1) THREAT AWARENESS PROGRAM | AUTOMATED MEANS FOR SHARING THREAT INTELLIGENCE
+   
+* (1) THREAT AWARENESS PROGRAM / AUTOMATED MEANS FOR SHARING THREAT INTELLIGENCE
 
-```
+   
 Employ automated mechanisms to maximize the effectiveness of sharing threat
 intelligence information.
 <ins>Discussion</ins>: To maximize the effectiveness of monitoring, it is important to know what
 threat observables and indicators the sensors need to be searching for. By using well-
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 established frameworks, services, and automated tools, organizations improve their ability
 to rapidly share and feed the relevant threat detection signatures into monitoring tools.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: None.
-```
-### PM-17 PROTECTING CONTROLLED UNCLASSIFIED INFORMATION ON EXTERNAL SYSTEMS
+   
+* PM-17 PROTECTING CONTROLLED UNCLASSIFIED INFORMATION ON EXTERNAL SYSTEMS
 
-```
+   
 <ins>Control</ins>:
 a. Establish policy and procedures to ensure that requirements for the protection of controlled
 unclassified information that is processed, stored or transmitted on external systems, are
@@ -5388,14 +5388,14 @@ accordance with organizational procedures, including via its contracting process
 <ins>Related Controls</ins>: CA-6, PM-10.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [32 CFR 2002], [SP 800-171], [NARA CUI].
-```
-### PM-18 PRIVACY PROGRAM PLAN
+   
+* PM-18 PRIVACY PROGRAM PLAN
 
-```
+   
 <ins>Control</ins>:
 a. Develop and disseminate an organization-wide privacy program plan that provides an
 overview of the agency’s privacy program, and:
-```
+   
 1. Includes a description of the structure of the privacy program and the resources
     dedicated to the privacy program;
 2. Provides an overview of the requirements for the privacy program and a description of
@@ -5411,22 +5411,22 @@ overview of the agency’s privacy program, and:
     being incurred to organizational operations (including mission, functions, image, and
     reputation), organizational assets, individuals, other organizations, and the Nation; and
 
-```
+   
 b. Update the plan [ Assignment: organization-defined frequency ] and to address changes in
 federal privacy laws and policy and organizational changes and problems identified during
 plan implementation or privacy control assessments.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Discussion</ins>: A privacy program plan is a formal document that provides an overview of an
 organization’s privacy program, including a description of the structure of the privacy program,
 the resources dedicated to the privacy program, the role of the senior agency official for privacy
@@ -5451,15 +5451,15 @@ Common controls are documented in an appendix to the organization’s privacy pr
 unless the controls are included in a separate privacy plan for a system. The organization-wide
 privacy program plan indicates which separate privacy plans contain descriptions of privacy
 controls.
-```
-```
+   
+   
 <ins>Related Controls</ins>: PM-8, PM-9, PM-19.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [PRIVACT], [OMB A-130].
-```
-### PM-19 PRIVACY PROGRAM LEADERSHIP ROLE
+   
+* PM-19 PRIVACY PROGRAM LEADERSHIP ROLE
 
-```
+   
 <ins>Control</ins>: Appoint a senior agency official for privacy with the authority, mission, accountability,
 and resources to coordinate, develop, and implement, applicable privacy requirements and
 manage privacy risks through the organization-wide privacy program.
@@ -5470,31 +5470,31 @@ official as the chief privacy officer. The senior agency official for privacy al
 management board (see PM-23) and the data integrity board (see PM-24).
 <ins>Related Controls</ins>: PM-18, PM-20, PM-23, PM-24.
 <ins>Control Enhancements</ins>: None.
-```
-```
+   
+   
 <ins>References</ins>: [OMB A-130].
-```
-### PM-20 DISSEMINATION OF PRIVACY PROGRAM INFORMATION
+   
+* PM-20 DISSEMINATION OF PRIVACY PROGRAM INFORMATION
 
-```
+   
 <ins>Control</ins>: Maintain a central resource webpage on the organization’s principal public website that
 serves as a central source of information about the organization’s privacy program and that:
-```
-```
+   
+   
 a. Ensures that the public has access to information about organizational privacy activities and
 can communicate with its senior agency official for privacy;
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 b. Ensures that organizational privacy practices and reports are publicly available; and
 c. Employs publicly facing email addresses and/or phone lines to enable the public to provide
 feedback and/or direct questions to privacy offices regarding privacy practices.
@@ -5505,12 +5505,12 @@ reports, privacy policies, instructions for individuals making an access or amen
 email addresses for questions/complaints, blogs, and periodic publications.
 <ins>Related Controls</ins>: AC-3, PM-19, PT-5, PT-6, PT-7, RA-8.
 <ins>Control Enhancements</ins>:
-```
-### (1) DISSEMINATION OF PRIVACY PROGRAM INFORMATION | PRIVACY POLICIES ON WEBSITES,
+   
+* (1) DISSEMINATION OF PRIVACY PROGRAM INFORMATION / PRIVACY POLICIES ON WEBSITES,
 
-### APPLICATIONS, AND DIGITAL SERVICES
+* APPLICATIONS, AND DIGITAL SERVICES
 
-```
+   
 Develop and post privacy policies on all external-facing websites, mobile applications, and
 other digital services, that:
 (a) Are written in plain language and organized in a way that is easy to understand and
@@ -5530,14 +5530,14 @@ information to the public. Organizational personnel consult with the senior agen
 for privacy and legal counsel regarding such requirements.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: [PRIVACT], [OMB A-130], [OMB M-17-06].
-```
-### PM-21 ACCOUNTING OF DISCLOSURES
+   
+* PM-21 ACCOUNTING OF DISCLOSURES
 
-```
+   
 <ins>Control</ins>:
 a. Develop and maintain an accurate accounting of disclosures of personally identifiable
 information, including:
-```
+   
 1. Date, nature, and purpose of each disclosure; and
 2. Name and address, or other contact information of the individual or organization to
     which the disclosure was made;
@@ -5547,16 +5547,16 @@ c. Make the accounting of disclosures available to the individual to whom the pe
 identifiable information relates upon request.
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Discussion</ins>: The purpose of accounting of disclosures is to allow individuals to learn to whom
 their personally identifiable information has been disclosed, to provide a basis for subsequently
 advising recipients of any corrected or disputed personally identifiable information, and to
@@ -5572,15 +5572,15 @@ information is disclosed, including commercial services that provide notificatio
 Accounting of disclosures may also be used to help organizations verify compliance with
 applicable privacy statutes and policies governing the disclosure or dissemination of information
 and dissemination restrictions.
-```
-```
+   
+   
 <ins>Related Controls</ins>: AC-3, AU-2, PT- 2.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [PRIVACT], [OMB A-130].
-```
-### PM-22 PERSONALLY IDENTIFIABLE INFORMATION QUALITY MANAGEMENT
+   
+* PM-22 PERSONALLY IDENTIFIABLE INFORMATION QUALITY MANAGEMENT
 
-```
+   
 <ins>Control</ins>: Develop and document organization-wide policies and procedures for:
 a. Reviewing for the accuracy, relevance, timeliness, and completeness of personally
 identifiable information across the information life cycle;
@@ -5608,18 +5608,18 @@ and publicly available. Organizations use discretion in determining whether data
 or corrected based on the scope of requests, the changes sought, and the impact of the changes.
 Additionally, processes include the provision of responses to individuals of decisions to deny
 requests for correction or deletion. The responses include the reasons for the decisions, a means
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 to record individual objections to the decisions, and a means of requesting reviews of the initial
 determinations.
 Organizations notify individuals or their designated representatives when their personally
@@ -5630,10 +5630,10 @@ of personally identifiable information across the data ecosystem.
 <ins>Related Controls</ins>: PM-23, SI-18.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [OMB A-130], [SP 800 -188].
-```
-### PM-23 DATA GOVERNANCE BODY
+   
+* PM-23 DATA GOVERNANCE BODY
 
-```
+   
 <ins>Control</ins>: Establish a Data Governance Body consisting of [ Assignment: organization-defined
 roles ] with [ Assignment: organization-defined responsibilities ].
 <ins>Discussion</ins>: A Data Governance Body can help ensure that the organization has coherent policies
@@ -5651,17 +5651,17 @@ information security officer, and senior agency official for privacy. Federal ag
 to establish a Data Governance Body with specific roles and responsibilities in accordance with
 the [EVIDACT] and policies set forth under [OMB M-19- 23 ].
 <ins>Related Controls</ins>: AT-2, AT-3, PM-19, PM-22, PM-24, PT-7, SI-4, SI-19.
-```
-```
+   
+   
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [EVIDACT], [OMB A-130], [OMB M-19-23], [SP 800-188].
-```
-### PM-24 DATA INTEGRITY BOARD
+   
+* PM-24 DATA INTEGRITY BOARD
 
-```
+   
 <ins>Control</ins>: Establish a Data Integrity Board to:
-```
-```
+   
+   
 a. Review proposals to conduct or participate in a matching program; and
 b. Conduct an annual review of all matching programs in which the agency has participated.
 <ins>Discussion</ins>: A Data Integrity Board is the board of senior officials designated by the head of a
@@ -5674,26 +5674,26 @@ or an automated system of records and automated records maintained by a non-fede
 personnel or payroll records. At a minimum, the Data Integrity Board includes the Inspector
 General of the agency, if any, and the senior agency official for privacy.
 <ins>Related Controls</ins>: AC-4, PM-19, PM-23, PT- 8.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [PRIVACT], [OMB A-130, Appendix II], [OMB A-108].
-```
-### PM-25 MINIMIZATION OF PERSONALLY IDENTIFIABLE INFORMATION USED IN TESTING,
+   
+* PM-25 MINIMIZATION OF PERSONALLY IDENTIFIABLE INFORMATION USED IN TESTING,
 
-### TRAINING, AND RESEARCH
+* TRAINING, AND RESEARCH
 
-```
+   
 <ins>Control</ins>:
 a. Develop, document, and implement policies and procedures that address the use of
 personally identifiable information for internal testing, training, and research;
@@ -5712,22 +5712,22 @@ research.
 <ins>Related Controls</ins>: PM-23, PT-3, SA-3, SA-8.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [OMB A-130, Appendix II].
-```
-### PM-26 COMPLAINT MANAGEMENT
+   
+* PM-26 COMPLAINT MANAGEMENT
 
-```
+   
 <ins>Control</ins>: Implement a process for receiving and responding to complaints, concerns, or questions
 from individuals about the organizational security and privacy practices that includes:
 a. Mechanisms that are easy to use and readily accessible by the public;
-```
-```
+   
+   
 b. All information necessary for successfully filing complaints;
 c. Tracking mechanisms to ensure all complaints received are reviewed and addressed within
 [ Assignment: organization-defined time period ];
 d. Acknowledgement of receipt of complaints, concerns, or questions from individuals within
 [ Assignment: organization-defined time period ]; and
-```
-```
+   
+   
 e. Response to complaints, concerns, or questions from individuals within [ Assignment:
 organization-defined time period ].
 <ins>Discussion</ins>: Complaints, concerns, and questions from individuals can serve as valuable sources
@@ -5738,35 +5738,35 @@ includes contact information for the senior agency official for privacy or other
 to receive complaints. Privacy complaints may also include personally identifiable information
 which is handled in accordance with relevant policies and processes.
 <ins>Related Controls</ins>: IR-7, IR -9, PM-22, SI-18.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [OMB A-130].
-```
-### PM-27 PRIVACY REPORTING
+   
+* PM-27 PRIVACY REPORTING
 
-```
+   
 <ins>Control</ins>:
-```
-```
+   
+   
 a. Develop [ Assignment: organization-defined privacy reports ] and disseminate to:
-```
+   
 1. [ _Assignment: organization-defined oversight bodies_ ] to demonstrate accountability with
     statutory, regulatory, and policy privacy mandates; and
 2. [ _Assignment: organization-defined officials_ ] and other personnel with responsibility for
     monitoring privacy program compliance; and
 
-```
+   
 b. Review and update privacy reports [ Assignment: organization-defined frequency ].
 <ins>Discussion</ins>: Through internal and external reporting, organizations promote accountability and
 transparency in organizational privacy operations. Reporting can also help organizations to
@@ -5781,13 +5781,13 @@ applicable privacy reporting requirements.
 <ins>Related Controls</ins>: IR-9, PM-19.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [FISMA], [OMB A-130], [OMB A-108].
-```
-### PM-28 RISK FRAMING
+   
+* PM-28 RISK FRAMING
 
-```
+   
 <ins>Control</ins>:
 a. Identify and document:
-```
+   
 1. Assumptions affecting risk assessments, risk responses, and risk monitoring;
 2. Constraints affecting risk assessments, risk responses, and risk monitoring;
 
@@ -5795,11 +5795,11 @@ a. Identify and document:
 
 ## 4. Organizational risk tolerance;
 
-```
+   
 b. Distribute the results of risk framing activities to [ Assignment: organization-defined
 personnel ]; and
-```
-```
+   
+   
 c. Review and update risk framing considerations [ Assignment: organization-defined
 frequency ].
 <ins>Discussion</ins>: Risk framing is most effective when conducted at the organization level and in
@@ -5808,27 +5808,27 @@ system owners. The assumptions, constraints, risk tolerance, priorities, and tra
 as part of the risk framing process inform the risk management strategy, which in turn informs
 the conduct of risk assessment, risk response, and risk monitoring activities. Risk framing results
 are shared with organizational personnel, including mission and business owners, information
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 owners or stewards, system owners, authorizing officials, senior agency information security
 officer, senior agency official for privacy, and senior accountable official for risk management.
 <ins>Related Controls</ins>: CA-7, PM-9, RA-3, RA- 7.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [OMB A-130], [SP 800- 39 ].
-```
-### PM-29 RISK MANAGEMENT PROGRAM LEADERSHIP ROLES
+   
+* PM-29 RISK MANAGEMENT PROGRAM LEADERSHIP ROLES
 
-```
+   
 <ins>Control</ins>:
 a. Appoint a Senior Accountable Official for Risk Management to align organizational
 information security and privacy management processes with strategic, operational, and
@@ -5837,21 +5837,21 @@ b. Establish a Risk Executive (function) to view and analyze risk from an organi
 perspective and ensure management of risk is consistent across the organization.
 <ins>Discussion</ins>: The senior accountable official for risk management leads the risk executive
 (function) in organization-wide risk management activities.
-```
-```
+   
+   
 <ins>Related Controls</ins>: PM-2, PM-19.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [SP 800-37].
-```
-### PM-30 SUPPLY CHAIN RISK MANAGEMENT STRATEGY
+   
+* PM-30 SUPPLY CHAIN RISK MANAGEMENT STRATEGY
 
-```
+   
 <ins>Control</ins>:
 a. Develop an organization-wide strategy for managing supply chain risks associated with the
 development, acquisition, maintenance, and disposal of systems, system components, and
 system services;
-```
-```
+   
+   
 b. Implement the supply chain risk management strategy consistently across the organization;
 and
 c. Review and update the supply chain risk management strategy on [ Assignment:
@@ -5872,20 +5872,20 @@ organization and mission/business levels, whereas the supply chain risk manageme
 SR- 2 ) is implemented at the system level.
 <ins>Related Controls</ins>: CM-10, PM-9, SR-1, SR-2, SR-3, SR-4, SR-5, SR-6, SR-7, SR-8, SR-9, SR-11.
 <ins>Control Enhancements</ins>:
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-### (1) SUPPLY CHAIN RISK MANAGEMENT STRATEGY | SUPPLIERS OF CRITICAL OR MISSION-ESSENTIAL ITEMS
+* (1) SUPPLY CHAIN RISK MANAGEMENT STRATEGY / SUPPLIERS OF CRITICAL OR MISSION-ESSENTIAL ITEMS
 
-```
+   
 Identify, prioritize, and assess suppliers of critical or mission-essential technologies,
 products, and services.
 <ins>Discussion</ins>: The identification and prioritization of suppliers of critical or mission-essential
@@ -5897,10 +5897,10 @@ risk mitigations are required.
 <ins>Related Controls</ins>: RA-3, SR-6.
 <ins>References</ins>: [PRIVACT], [FASC18], [41 CFR 201], [EO 13873], [OMB A-130], [OMB M-17- 06 ] [ISO
 27036 ], [ISO 20243], [ SP 800-161], [ IR 8272].
-```
-### PM-31 CONTINUOUS MONITORING STRATEGY
+   
+* PM-31 CONTINUOUS MONITORING STRATEGY
 
-```
+   
 <ins>Control</ins>: Develop an organization-wide continuous monitoring strategy and implement
 continuous monitoring programs that include:
 a. Establishing the following organization-wide metrics to be monitored: [ Assignment:
@@ -5934,27 +5934,27 @@ IR -5, MA-2b, MA-3a, MA-4a, PE-3d, PE-6, PE-14b, PE-16, PE-20, PM-6, PM-23, PS-7
 5(3)(b), SC-7a, SC-7(24)(b), SC-18c, SC-43b, SI-4.
 <ins>Related Controls</ins>: AC-2, AC-6, AC-17, AT-4, AU-6, AU-13, CA-2, CA-5, CA-6, CA-7, CM-3, CM-4,
 CM-6, CM-11, IA -5, IR -5, MA-2, MA-3, MA-4, PE-3, PE-6, PE-14, PE-16, PE-20, PL-2, PM-4, PM-6,
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-#### PM-9, PM-10, PM-12, PM-14, PM-23, PM-28, PS-7, PT-7, RA-3, RA-5, RA-7, SA-9, SA-11, SC-5, SC-
+*# PM-9, PM-10, PM-12, PM-14, PM-23, PM-28, PS-7, PT-7, RA-3, RA-5, RA-7, SA-9, SA-11, SC-5, SC-
 
-#### 7 , SC-18, SC-38, SC-43, SI-3, SI-4, SI-12, SR-2, SR- 4.
+*# 7 , SC-18, SC-38, SC-43, SI-3, SI-4, SI-12, SR-2, SR- 4.
 
-```
+   
 <ins>References</ins>: [SP 800-37], [SP 800- 39 ], [SP 800- 137 ].
-```
-### PM-32 PURPOSING
+   
+* PM-32 PURPOSING
 
-```
+   
 <ins>Control</ins>: Analyze [ Assignment: organization-defined systems or systems components ] supporting
 mission essential services or functions to ensure that the information resources are being used
 consistent with their intended purpose.
@@ -5968,13 +5968,13 @@ impactful for mission-essential services and functions. By analyzing resource us
 can identify such potential exposures.
 <ins>Related Controls</ins>: CA-7, PL-2, RA-3, RA- 9.
 <ins>Control Enhancements</ins>: None.
-```
+   
 ## <ins>References</ins>: [SP 800-137].
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
@@ -5983,17 +5983,17 @@ https://doi.org/10.6028/NIST.SP.800
 
 # 3.14 PERSONNEL SECURITY
 
-### Quick link to Personnel Security Summary Table
+* Quick link to Personnel Security Summary Table
 
-### PS-1 POLICY AND PROCEDURES
+* PS-1 POLICY AND PROCEDURES
 
-```
+   
 <ins>Control</ins>:
-```
-```
+   
+   
 a. Develop, document, and disseminate to [ Assignment: organization-defined personnel or
 roles ]:
-```
+   
 1. [ _Selection (one or more): organization-level; mission/business process-level; system-_
     _level_ ] personnel security policy that:
     (a) Addresses purpose, scope, roles, responsibilities, management commitment,
@@ -6026,29 +6026,29 @@ are not limited to, assessment or audit findings, security or privacy incidents,
 applicable laws, executive orders, directives, regulations, policies, standards, and guidelines.
 Simply restating controls does not constitute an organizational policy or procedure.
 
-```
+   
 <ins>Related Controls</ins>: PM-9, PS-8, SI-12.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [SP 800-12], [SP 800- 30 ], [SP 800-39], [SP 800- 100 ].
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-### PS-2 POSITION RISK DESIGNATION
+* PS-2 POSITION RISK DESIGNATION
 
-```
+   
 <ins>Control</ins>:
 a. Assign a risk designation to all organizational positions;
 b. Establish screening criteria for individuals filling those positions; and
-```
-```
+   
+   
 c. Review and update position risk designations [ Assignment: organization-defined frequency ].
 <ins>Discussion</ins>: Position risk designations reflect Office of Personnel Management (OPM) policy and
 guidance. Proper position designation is the foundation of an effective and consistent suitability
@@ -6068,10 +6068,10 @@ designation commensurate with the duties and responsibilities of those positions
 <ins>Related Controls</ins>: AC-5, AT-3, PE-2, PE-3, PL-2, PS-3, PS-6, SA-5, SA-21, SI-12.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [5 CFR 731], [ SP 800- 181 ].
-```
-### PS-3 PERSONNEL SCREENING
+   
+* PS-3 PERSONNEL SCREENING
 
-```
+   
 <ins>Control</ins>:
 a. Screen individuals prior to authorizing access to the system; and
 b. Rescreen individuals in accordance with [ Assignment: organization-defined conditions
@@ -6084,45 +6084,45 @@ frequencies for personnel accessing systems based on types of information proces
 transmitted by the systems.
 <ins>Related Controls</ins>: AC-2, IA -4, MA-5, PE-2, PM-12, PS-2, PS-6, PS-7, SA-21.
 <ins>Control Enhancements</ins>:
-```
-### (1) PERSONNEL SCREENING | CLASSIFIED INFORMATION
+   
+* (1) PERSONNEL SCREENING / CLASSIFIED INFORMATION
 
-```
+   
 Verify that individuals accessing a system processing, storing, or transmitting classified
 information are cleared and indoctrinated to the highest classification level of the
 information to which they have access on the system.
 <ins>Discussion</ins>: Classified information is the most sensitive information that the Federal
 Government processes, stores, or transmits. It is imperative that individuals have the
 requisite security clearances and system access authorizations prior to gaining access to such
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 information. Access authorizations are enforced by system access controls (see AC-3) and
 flow controls (see AC-4).
 <ins>Related Controls</ins>: AC-3, AC-4.
-```
-### (2) PERSONNEL SCREENING | FORMAL INDOCTRINATION
+   
+* (2) PERSONNEL SCREENING / FORMAL INDOCTRINATION
 
-```
+   
 Verify that individuals accessing a system processing, storing, or transmitting types of
 classified information that require formal indoctrination, are formally indoctrinated for all
 the relevant types of information to which they have access on the system.
 <ins>Discussion</ins>: Types of classified information that require formal indoctrination include Special
 Access Program (SAP), Restricted Data (RD), and Sensitive Compartmented Information (SCI).
 <ins>Related Controls</ins>: AC-3, AC-4.
-```
-### (3) PERSONNEL SCREENING | INFORMATION WITH SPECIAL PROTECTIVE MEASURES
+   
+* (3) PERSONNEL SCREENING / INFORMATION WITH SPECIAL PROTECTIVE MEASURES
 
-```
+   
 Verify that individuals accessing a system processing, storing, or transmitting information
 requiring special protection:
 (a) Have valid access authorizations that are demonstrated by assigned official
@@ -6132,33 +6132,33 @@ government duties; and
 unclassified information. Personnel security criteria include position sensitivity background
 screening requirements.
 <ins>Related Controls</ins>: None.
-```
-### (4) PERSONNEL SCREENING | CITIZENSHIP REQUIREMENTS
+   
+* (4) PERSONNEL SCREENING / CITIZENSHIP REQUIREMENTS
 
-```
+   
 Verify that individuals accessing a system processing, storing, or transmitting [ Assignment:
 organization-defined information types ] meet [ Assignment: organization-defined
 citizenship requirements ].
 <ins>Discussion</ins>: None.
 <ins>Related Controls</ins>: None.
-```
-```
+   
+   
 <ins>References</ins>: [EO 13526], [EO 13587], [FIPS 199], [FIPS 201-2], [SP 800-60-1], [SP 800-60-2], [SP
 800 -73-4], [SP 800- 76 -2], [SP 800- 78 -4].
-```
-### PS-4 PERSONNEL TERMINATION
+   
+* PS-4 PERSONNEL TERMINATION
 
-```
+   
 <ins>Control</ins>: Upon termination of individual employment:
-```
-```
+   
+   
 a. Disable system access within [ Assignment: organization-defined time period ];
 b. Terminate or revoke any authenticators and credentials associated with the individual;
 c. Conduct exit interviews that include a discussion of [ Assignment: organization-defined
 information security topics ];
 d. Retrieve all security-related organizational system-related property; and
-```
-```
+   
+   
 e. Retain access to organizational information and systems formerly controlled by terminated
 individual.
 <ins>Discussion</ins>: System property includes hardware authentication tokens, system administration
@@ -6167,31 +6167,31 @@ terminated individuals understand the security constraints imposed by being form
 and that proper accountability is achieved for system-related property. Security topics at exit
 interviews include reminding individuals of nondisclosure agreements and potential limitations
 on future employment. Exit interviews may not always be possible for some individuals, including
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 in cases related to the unavailability of supervisors, illnesses, or job abandonment. Exit
 interviews are important for individuals with security clearances. The timely execution of
 termination actions is essential for individuals who have been terminated for cause. In certain
 situations, organizations consider disabling the system accounts of individuals who are being
 terminated prior to the individuals being notified.
-```
-```
+   
+   
 <ins>Related Controls</ins>: AC-2, IA -4, PE-2, PM-12, PS-6, PS-7.
 <ins>Control Enhancements</ins>:
-```
-### (1) PERSONNEL TERMINATION | POST-EMPLOYMENT REQUIREMENTS
+   
+* (1) PERSONNEL TERMINATION / POST-EMPLOYMENT REQUIREMENTS
 
-```
+   
 (a) Notify terminated individuals of applicable, legally binding post-employment
 requirements for the protection of organizational information; and
 (b) Require terminated individuals to sign an acknowledgment of post-employment
@@ -6199,10 +6199,10 @@ requirements as part of the organizational termination process.
 <ins>Discussion</ins>: Organizations consult with the Office of the General Counsel regarding matters
 of post-employment requirements on terminated individuals.
 <ins>Related Controls</ins>: None.
-```
-### (2) PERSONNEL TERMINATION | AUTOMATED ACTIONS
+   
+* (2) PERSONNEL TERMINATION / AUTOMATED ACTIONS
 
-```
+   
 Use [ Assignment: organization-defined automated mechanisms ] to [ Selection (one or
 more): notify [ Assignment: organization-defined personnel or roles ] of individual
 termination actions ; disable access to system resources ].
@@ -6216,20 +6216,20 @@ can also be employed to quickly and thoroughly disable access to system resource
 employee is terminated.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: None.
-```
-### PS-5 PERSONNEL TRANSFER
+   
+* PS-5 PERSONNEL TRANSFER
 
-```
+   
 <ins>Control</ins>:
-```
-```
+   
+   
 a. Review and confirm ongoing operational need for current logical and physical access
 authorizations to systems and facilities when individuals are reassigned or transferred to
 other positions within the organization;
 b. Initiate [ Assignment: organization-defined transfer or reassignment actions ] within
 [ Assignment: organization-defined time period following the formal transfer action ];
-```
-```
+   
+   
 c. Modify access authorization as needed to correspond with any changes in operational need
 due to reassignment or transfer; and
 d. Notify [ Assignment: organization-defined personnel or roles ] within [ Assignment:
@@ -6238,39 +6238,39 @@ organization-defined time period ].
 permanent or of such extended duration as to make the actions warranted. Organizations define
 actions appropriate for the types of reassignments or transfers, whether permanent or extended.
 Actions that may be required for personnel transfers or reassignments to other positions within
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 organizations include returning old and issuing new keys, identification cards, and building
 passes; closing system accounts and establishing new accounts; changing system access
 authorizations (i.e., privileges); and providing for access to official records to which individuals
 had access at previous work locations and in previous system accounts.
 <ins>Related Controls</ins>: AC-2, IA -4, PE-2, PM-12, PS-4, PS-7.
-```
-```
+   
+   
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: None.
-```
-### PS-6 ACCESS AGREEMENTS
+   
+* PS-6 ACCESS AGREEMENTS
 
-```
+   
 <ins>Control</ins>:
-```
-```
+   
+   
 a. Develop and document access agreements for organizational systems;
 b. Review and update the access agreements [ Assignment: organization-defined frequency ];
 and
 c. Verify that individuals requiring access to organizational information and systems:
-```
+   
 1. Sign appropriate access agreements prior to being granted access; and
 2. Re-sign access agreements to maintain access to organizational systems when access
     agreements have been updated or [ _Assignment: organization-defined frequency_ ].
@@ -6282,17 +6282,17 @@ electronic signatures to acknowledge access agreements unless specifically prohi
 organizational policy.
 <ins>Related Controls</ins>: AC-17, PE-2, PL-4, PS-2, PS-3, PS-6, PS-7, PS-8, SA-21, SI-12.
 
-```
+   
 <ins>Control Enhancements</ins>:
-```
-### (1) ACCESS AGREEMENTS | INFORMATION REQUIRING SPECIAL PROTECTION
+   
+* (1) ACCESS AGREEMENTS / INFORMATION REQUIRING SPECIAL PROTECTION
 
-```
+   
 [Withdrawn: Incorporated into PS-3.]
-```
-### (2) ACCESS AGREEMENTS | CLASSIFIED INFORMATION REQUIRING SPECIAL PROTECTION
+   
+* (2) ACCESS AGREEMENTS / CLASSIFIED INFORMATION REQUIRING SPECIAL PROTECTION
 
-```
+   
 Verify that access to classified information requiring special protection is granted only to
 individuals who:
 (a) Have a valid access authorization that is demonstrated by assigned official
@@ -6304,36 +6304,36 @@ information, Special Access Program (SAP) information, and Sensitive Compartment
 Information (SCI). Personnel security criteria reflect applicable laws, executive orders,
 directives, regulations, policies, standards, and guidelines.
 <ins>Related Controls</ins>: None.
-```
-### (3) ACCESS AGREEMENTS | POST-EMPLOYMENT REQUIREMENTS
+   
+* (3) ACCESS AGREEMENTS / POST-EMPLOYMENT REQUIREMENTS
 
-```
+   
 (a) Notify individuals of applicable, legally binding post-employment requirements for
 protection of organizational information; and
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 (b) Require individuals to sign an acknowledgment of these requirements, if applicable, as
 part of granting initial access to covered information.
 <ins>Discussion</ins>: Organizations consult with the Office of the General Counsel regarding matters
 of post-employment requirements on terminated individuals.
 <ins>Related Controls</ins>: PS-4.
-```
-```
+   
+   
 <ins>References</ins>: None.
-```
-### PS-7 EXTERNAL PERSONNEL SECURITY
+   
+* PS-7 EXTERNAL PERSONNEL SECURITY
 
-```
+   
 <ins>Control</ins>:
 a. Establish personnel security requirements, including security roles and responsibilities for
 external providers;
@@ -6344,10 +6344,10 @@ d. Require external providers to notify [ Assignment: organization-defined perso
 any personnel transfers or terminations of external personnel who possess organizational
 credentials and/or badges, or who have system privileges within [ Assignment: organization-
 defined time period ]; and
-```
+   
 ## e. Monitor provider compliance with personnel security requirements.
 
-```
+   
 <ins>Discussion</ins>: External provider refers to organizations other than the organization operating or
 acquiring the system. External providers include service bureaus, contractors, and other
 organizations that provide system development, information technology services, testing or
@@ -6358,15 +6358,15 @@ system privileges issued by organizations. Notifications of external personnel c
 appropriate termination of privileges and credentials. Organizations define the transfers and
 terminations deemed reportable by security-related characteristics that include functions, roles,
 and the nature of credentials or privileges associated with transferred or terminated individuals.
-```
-```
+   
+   
 <ins>Related Controls</ins>: AT-2, AT-3, MA-5, PE-3, PS-2, PS-3, PS-4, PS-5, PS-6, SA-5, SA-9, SA-21.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [SP 800-35], [ SP 800- 63 -3].
-```
-### PS-8 PERSONNEL SANCTIONS
+   
+* PS-8 PERSONNEL SANCTIONS
 
-```
+   
 <ins>Control</ins>:
 a. Employ a formal sanctions process for individuals failing to comply with established
 information security and privacy policies and procedures; and
@@ -6375,46 +6375,46 @@ organization-defined time period ] when a formal employee sanctions process is i
 identifying the individual sanctioned and the reason for the sanction.
 <ins>Discussion</ins>: Organizational sanctions reflect applicable laws, executive orders, directives,
 regulations, policies, standards, and guidelines. Sanctions processes are described in access
-```
+   
 ## agreements and can be included as part of general personnel policies for organizations and/or
 
-```
+   
 specified in security and privacy policies. Organizations consult with the Office of the General
 Counsel regarding matters of employee sanctions.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Related Controls</ins>: All XX-1 Controls, PL-4, PM-12, PS-6, PT-1.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: None.
-```
-### PS-9 POSITION DESCRIPTIONS
+   
+* PS-9 POSITION DESCRIPTIONS
 
-```
+   
 <ins>Control</ins>: Incorporate security and privacy roles and responsibilities into organizational position
 descriptions.
 <ins>Discussion</ins>: Specification of security and privacy roles in individual organizational position
 descriptions facilitates clarity in understanding the security or privacy responsibilities associated
 with the roles and the role-based security and privacy training requirements for the roles.
-```
-```
+   
+   
 <ins>Related Controls</ins>: None.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [SP 800-181].
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
@@ -6425,24 +6425,24 @@ https://doi.org/10.6028/NIST.SP.800
 
 # TRANSPARENCY
 
-### Quick link to Personally Identifiable Information Processing and Transparency table
+* Quick link to Personally Identifiable Information Processing and Transparency table
 
-### PT-1 POLICY AND PROCEDURES
+* PT-1 POLICY AND PROCEDURES
 
-```
+   
 <ins>Control</ins>:
 a. Develop, document, and disseminate to [ Assignment: organization-defined personnel or
 roles ]:
-```
+   
 1. [ _Selection (one or more): organization-level; mission/business process-level; system-_
     _level_ ] personally identifiable information processing and transparency policy that:
 
-```
+   
 (a) Addresses purpose, scope, roles, responsibilities, management commitment,
 coordination among organizational entities, and compliance; and
 (b) Is consistent with applicable laws, executive orders, directives, regulations, policies,
 standards, and guidelines; and
-```
+   
 2. Procedures to facilitate the implementation of the personally identifiable information
     processing and transparency policy and the associated personally identifiable
     information processing and transparency controls;
@@ -6475,30 +6475,30 @@ directives, regulations, policies, standards, and guidelines. Simply restating c
 constitute an organizational policy or procedure.
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Related Controls</ins>: None.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [OMB A-130].
-```
-### PT-2 AUTHORITY TO PROCESS PERSONALLY IDENTIFIABLE INFORMATION
+   
+* PT-2 AUTHORITY TO PROCESS PERSONALLY IDENTIFIABLE INFORMATION
 
-```
+   
 <ins>Control</ins>:
 a. Determine and document the [ Assignment: organization-defined authority ] that permits the
 [ Assignment: organization-defined processing ] of personally identifiable information; and
 b. Restrict the [ Assignment: organization-defined processing ] of personally identifiable
 information to only that which is authorized.
-```
-```
+   
+   
 <ins>Discussion</ins>: The processing of personally identifiable information is an operation or set of
 operations that the information system or organization performs with respect to personally
 identifiable information across the information life cycle. Processing includes but is not limited to
@@ -6528,48 +6528,48 @@ personally identifiable information and monitoring and auditing organizational u
 identifiable information.
 <ins>Related Controls</ins>: AC-2, AC-3, CM-13, IR -9, PM-9, PM-24, PT-1, PT-3, PT-5, PT-6, RA-3, RA-8, SI-
 12 , SI-18.
-```
-```
+   
+   
 <ins>Control Enhancements</ins>:
-```
-### (1) AUTHORITY TO PROCESS PERSONALLY IDENTIFIABLE INFORMATION | DATA TAGGING
+   
+* (1) AUTHORITY TO PROCESS PERSONALLY IDENTIFIABLE INFORMATION / DATA TAGGING
 
-```
+   
 Attach data tags containing [ Assignment: organization-defined permissible processing ] to
 [ Assignment: organization-defined elements of personally identifiable information ].
 <ins>Discussion</ins>: Data tags support the tracking and enforcement of authorized processing by
 conveying the types of processing that are authorized along with the relevant elements of
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 personally identifiable information throughout the system. Data tags may also support the
 use of automated tools.
 <ins>Related Controls</ins>: AC-16, CA-6, CM-12, PM-5, PM-22, PT-4, SC-16, SC-43, SI-10, SI-15, SI-19.
-```
-### (2) AUTHORITY TO PROCESS PERSONALLY IDENTIFIABLE INFORMATION | AUTOMATION
+   
+* (2) AUTHORITY TO PROCESS PERSONALLY IDENTIFIABLE INFORMATION / AUTOMATION
 
-```
+   
 Manage enforcement of the authorized processing of personally identifiable information
 using [ Assignment: organization-defined automated mechanisms ].
 <ins>Discussion</ins>: Automated mechanisms augment verification that only authorized processing is
 occurring.
 <ins>Related Controls</ins>: CA-6, CM-12, PM-5, PM-22, PT-4, SC-16, SC-43, SI-10, SI-15, SI-19.
-```
-```
+   
+   
 <ins>References</ins>: [PRIVACT], [OMB A-130, Appendix II], [IR 8112].
-```
-### PT-3 PERSONALLY IDENTIFIABLE INFORMATION PROCESSING PURPOSES
+   
+* PT-3 PERSONALLY IDENTIFIABLE INFORMATION PROCESSING PURPOSES
 
-```
+   
 <ins>Control</ins>:
 a. Identify and document the [Assignment organization-defined purpose(s)] for processing
 personally identifiable information;
@@ -6591,8 +6591,8 @@ Once the specific processing purpose has been identified, the purpose is describ
 organization’s privacy notices, policies, and any related privacy compliance documentation,
 including privacy impact assessments, system of records notices, [PRIVACT] statements,
 computer matching notices, and other applicable Federal Register notices.
-```
-```
+   
+   
 Organizations take steps to help ensure that personally identifiable information is processed only
 for identified purposes, including training organizational personnel and monitoring and auditing
 organizational processing of personally identifiable information.
@@ -6606,23 +6606,23 @@ privacy policies, or other measures to manage privacy risks that arise from chan
 identifiable information processing purposes.
 <ins>Related Controls</ins>: AC-2, AC-3, AT-3, CM-13, IR -9, PM-9, PM-25, PT-2, PT-5, PT-6, PT-7, RA-8, SC-
 43 , SI-12, SI-18.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Control Enhancements</ins>:
-```
-### (1) PERSONALLY IDENTIFIABLE INFORMATION PROCESSING PURPOSES | DATA TAGGING
+   
+* (1) PERSONALLY IDENTIFIABLE INFORMATION PROCESSING PURPOSES / DATA TAGGING
 
-```
+   
 Attach data tags containing the following purposes to [ Assignment: organization-defined
 elements of personally identifiable information ]: [ Assignment: organization-defined
 processing purposes ].
@@ -6633,19 +6633,19 @@ identifiable information as the information transits a system, a system owner or
 can identify whether a change in processing would be compatible with the identified and
 documented purposes. Data tags may also support the use of automated tools.
 <ins>Related Controls</ins>: CA-6, CM-12, PM-5, PM-22, SC-16, SC-43, SI-10, SI-15, SI-19.
-```
-### (2) PERSONALLY IDENTIFIABLE INFORMATION PROCESSING PURPOSES | AUTOMATION
+   
+* (2) PERSONALLY IDENTIFIABLE INFORMATION PROCESSING PURPOSES / AUTOMATION
 
-```
+   
 Track processing purposes of personally identifiable information using [ Assignment:
 organization-defined automated mechanisms ].
 <ins>Discussion</ins>: Automated mechanisms augment tracking of the processing purposes.
 <ins>Related Controls</ins>: CA-6, CM-12, PM-5, PM-22, SC-16, SC-43, SI-10, SI-15, SI-19.
 <ins>References</ins>: [PRIVACT], [OMB A-130, Appendix II], [IR 8112].
-```
-### PT-4 CONSENT
+   
+* PT-4 CONSENT
 
-```
+   
 <ins>Control</ins>: Implement [ Assignment: organization-defined tools or mechanisms ] for individuals to
 consent to the processing of their personally identifiable information prior to its collection that
 facilitate individuals’ informed decision-making.
@@ -6666,39 +6666,39 @@ In addition, organizations consider providing a mechanism for individuals to rev
 it has been provided, as appropriate. Finally, organizations consider usability factors to help
 individuals understand the risks being accepted when providing consent, including the use of
 plain language and avoiding technical jargon.
-```
+   
 ## <ins>Related Controls</ins>: AC-16, PT-2, PT- 5.
 
-```
+   
 <ins>Control Enhancements</ins>:
-```
-### (1) CONSENT | TAILORED CONSENT
+   
+* (1) CONSENT / TAILORED CONSENT
 
-```
+   
 Provide [ Assignment: organization-defined mechanisms ] to allow individuals to tailor
 processing permissions to selected elements of personally identifiable information.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Discussion</ins>: While some processing may be necessary for the basic functionality of the
 product or service, other processing may not. In these circumstances, organizations allow
 individuals to select how specific personally identifiable information elements may be
 processed. More tailored consent may help reduce privacy risk, increase individual
 satisfaction, and avoid adverse behaviors, such as abandonment of the product or service.
 <ins>Related Controls</ins>: PT- 2.
-```
-### (2) CONSENT | JUST-IN-TIME CONSENT
+   
+* (2) CONSENT / JUST-IN-TIME CONSENT
 
-```
+   
 Present [ Assignment: organization-defined consent mechanisms ] to individuals at
 [ Assignment: organization-defined frequency ] and in conjunction with [ Assignment:
 organization-defined personally identifiable information processing ].
@@ -6711,10 +6711,10 @@ processing creates significant privacy risk. Organizations use discretion to det
 to use just-in-time consent and may use supporting information on demographics, focus
 groups, or surveys to learn more about individuals’ privacy interests and concerns.
 <ins>Related Controls</ins>: PT- 2.
-```
-### (3) CONSENT | REVOCATION
+   
+* (3) CONSENT / REVOCATION
 
-```
+   
 Implement [ Assignment: organization-defined tools or mechanisms ] for individuals to
 revoke consent to the processing of their personally identifiable information.
 <ins>Discussion</ins>: Revocation of consent enables individuals to exercise control over their initial
@@ -6722,10 +6722,10 @@ consent decision when circumstances change. Organizations consider usability fac
 enabling easy-to-use revocation capabilities.
 <ins>Related Controls</ins>: PT- 2.
 <ins>References</ins>: [PRIVACT], [OMB A-130], [SP 800-63-3].
-```
-### PT-5 PRIVACY NOTICE
+   
+* PT-5 PRIVACY NOTICE
 
-```
+   
 <ins>Control</ins>: Provide notice to individuals about the processing of personally identifiable information
 that:
 a. Is available to individuals upon first interacting with an organization, and subsequently at
@@ -6734,8 +6734,8 @@ b. Is clear and easy-to-understand, expressing information about personally iden
 information processing in plain language;
 c. Identifies the authority that authorizes the processing of personally identifiable information;
 d. Identifies the purposes for which personally identifiable information is to be processed; and
-```
-```
+   
+   
 e. Includes [ Assignment: organization-defined information ].
 <ins>Discussion</ins>: Privacy notices help inform individuals about how their personally identifiable
 information is being processed by the system or organization. Organizations use privacy notices
@@ -6745,18 +6745,18 @@ might have with respect to that processing and other parties with whom informati
 Laws, executive orders, directives, regulations, or policies may require that privacy notices
 include specific elements or be provided in specific formats. Federal agency personnel consult
 with the senior agency official for privacy and legal counsel regarding when and where to provide
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 privacy notices, as well as elements to include in privacy notices and required formats. In
 circumstances where laws or government-wide policies do not require privacy notices,
 organizational policies and determinations may require privacy notices and may serve as a source
@@ -6767,10 +6767,10 @@ in a privacy notice to manage such risks. To help individuals understand how the
 being processed, organizations write materials in plain language and avoid technical jargon.
 <ins>Related Controls</ins>: PM-20, PM-22, PT-2, PT-3, PT-4, PT-7, RA-3, SI-18.
 <ins>Control Enhancements</ins>:
-```
-### (1) PRIVACY NOTICE | JUST-IN-TIME NOTICE
+   
+* (1) PRIVACY NOTICE / JUST-IN-TIME NOTICE
 
-```
+   
 Present notice of personally identifiable information processing to individuals at a time
 and location where the individual provides personally identifiable information or in
 conjunction with a data action, or [ Assignment: organization-defined frequency ].
@@ -6788,10 +6788,10 @@ consent is declined. Organizations use discretion to determine when to use a jus
 notice and may use supporting information on user demographics, focus groups, or surveys
 to learn about users’ privacy interests and concerns.
 <ins>Related Controls</ins>: PM-21.
-```
-### (2) PRIVACY NOTICE | PRIVACY ACT STATEMENTS
+   
+* (2) PRIVACY NOTICE / PRIVACY ACT STATEMENTS
 
-```
+   
 Include Privacy Act statements on forms that collect information that will be maintained in
 a Privacy Act system of records, or provide Privacy Act statements on separate forms that
 can be retained by individuals.
@@ -6811,32 +6811,32 @@ providing all or any part of the information requested; and an appropriate citat
 to the relevant system of records notice. Federal agency personnel consult with the senior
 agency official for privacy and legal counsel regarding the notice provisions of the [PRIVACT].
 <ins>Related Controls</ins>: PT- 6.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [PRIVACT], [OMB A-130], [OMB A-108].
-```
-### PT-6 SYSTEM OF RECORDS NOTICE
+   
+* PT-6 SYSTEM OF RECORDS NOTICE
 
-```
+   
 <ins>Control</ins>: For systems that process information that will be maintained in a Privacy Act system of
 records:
 a. Draft system of records notices in accordance with OMB guidance and submit new and
 significantly modified system of records notices to the OMB and appropriate congressional
 committees for advance review;
 b. Publish system of records notices in the Federal Register; and
-```
-```
+   
+   
 c. Keep system of records notices accurate, up-to-date, and scoped in accordance with policy.
 <ins>Discussion</ins>: The [PRIVACT] requires that federal agencies publish a system of records notice in
 the Federal Register upon the establishment and/or modification of a [PRIVACT] system of
@@ -6850,10 +6850,10 @@ routine uses to which the records are subject, and additional details about the 
 described in [OMB A-108].
 <ins>Related Controls</ins>: AC-3, PM-20, PT-2, PT-3, PT-5.
 <ins>Control Enhancements</ins>:
-```
-### (1) SYSTEM OF RECORDS NOTICE | ROUTINE USES
+   
+* (1) SYSTEM OF RECORDS NOTICE / ROUTINE USES
 
-```
+   
 Review all routine uses published in the system of records notice at [ Assignment:
 organization-defined frequency ] to ensure continued accuracy, and to ensure that routine
 uses continue to be compatible with the purpose for which the information was collected.
@@ -6867,10 +6867,10 @@ routine use of the records maintained in the system of records, including the ca
 users of the records and the purpose of the use. Agencies may only establish routine uses by
 explicitly publishing them in the relevant system of records notice.
 <ins>Related Controls</ins>: None.
-```
-### (2) SYSTEM OF RECORDS NOTICE | EXEMPTION RULES
+   
+* (2) SYSTEM OF RECORDS NOTICE / EXEMPTION RULES
 
-```
+   
 Review all Privacy Act exemptions claimed for the system of records at [Assignment:
 organization-defined frequency] to ensure they remain appropriate and necessary in
 accordance with law, that they have been promulgated as regulations, and that they are
@@ -6879,34 +6879,34 @@ accurately described in the system of records notice.
 claim exemptions from certain requirements in the statute. In certain circumstances, these
 provisions allow agencies to promulgate regulations to exempt a system of records from
 select provisions of the [PRIVACT]. At a minimum, organizations’ [PRIVACT] exemption
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 regulations include the specific name(s) of any system(s) of records that will be exempt, the
 specific provisions of the [PRIVACT] from which the system(s) of records is to be exempted,
 the reasons for the exemption, and an explanation for why the exemption is both necessary
 and appropriate.
 <ins>Related Controls</ins>: None.
-```
-```
+   
+   
 <ins>References</ins>: [PRIVACT], [OMB A-108].
-```
-### PT-7 SPECIFIC CATEGORIES OF PERSONALLY IDENTIFIABLE INFORMATION
+   
+* PT-7 SPECIFIC CATEGORIES OF PERSONALLY IDENTIFIABLE INFORMATION
 
-```
+   
 <ins>Control</ins>: Apply [ Assignment: organization-defined processing conditions ] for specific categories of
 personally identifiable information.
-```
-```
+   
+   
 <ins>Discussion</ins>: Organizations apply any conditions or protections that may be necessary for specific
 categories of personally identifiable information. These conditions may be required by laws,
 executive orders, directives, regulations, policies, standards, or guidelines. The requirements may
@@ -6917,10 +6917,10 @@ the senior agency official for privacy and legal counsel regarding any protectio
 necessary.
 <ins>Related Controls</ins>: IR-9, PT-2, PT-3, RA-3.
 <ins>Control Enhancements</ins>:
-```
-### (1) SPECIFIC CATEGORIES OF PERSONALLY IDENTIFIABLE INFORMATION | SOCIAL SECURITY NUMBERS
+   
+* (1) SPECIFIC CATEGORIES OF PERSONALLY IDENTIFIABLE INFORMATION / SOCIAL SECURITY NUMBERS
 
-```
+   
 When a system processes Social Security numbers:
 (a) Eliminate unnecessary collection, maintenance, and use of Social Security numbers,
 and explore alternatives to their use as a personal identifier;
@@ -6934,12 +6934,12 @@ processing of Social Security numbers. Organizations take steps to eliminate unn
 uses of Social Security numbers and other sensitive information and observe any particular
 requirements that apply.
 <ins>Related Controls</ins>: IA-4.
-```
-### (2) SPECIFIC CATEGORIES OF PERSONALLY IDENTIFIABLE INFORMATION | FIRST AMENDMENT
+   
+* (2) SPECIFIC CATEGORIES OF PERSONALLY IDENTIFIABLE INFORMATION / FIRST AMENDMENT
 
-### INFORMATION
+* INFORMATION
 
-```
+   
 Prohibit the processing of information describing how any individual exercises rights
 guaranteed by the First Amendment unless expressly authorized by statute or by the
 individual or unless pertinent to and within the scope of an authorized law enforcement
@@ -6949,25 +6949,25 @@ individuals exercise rights guaranteed by the First Amendment. Organizations con
 the senior agency official for privacy and legal counsel regarding these requirements.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: [PRIVACT], [OMB A-130], [OMB A-108].
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-### PT-8 COMPUTER MATCHING REQUIREMENTS
+* PT-8 COMPUTER MATCHING REQUIREMENTS
 
-```
+   
 <ins>Control</ins>: When a system or organization processes information for the purpose of conducting a
 matching program:
 a. Obtain approval from the Data Integrity Board to conduct the matching program;
-```
-```
+   
+   
 b. Develop and enter into a computer matching agreement;
 c. Publish a matching notice in the Federal Register;
 d. Independently verify the information produced by the matching program before taking
@@ -6983,17 +6983,17 @@ records. A federal benefit match is performed to determine or verify eligibility
 under federal benefit programs or to recoup payments or delinquent debts under federal benefit
 programs. A matching program involves not just the matching activity itself but also the
 investigative follow-up and ultimate action, if any.
-```
-```
+   
+   
 <ins>Related Controls</ins>: PM-24.
 <ins>Control Enhancements</ins>: None.
-```
+   
 # <ins>References</ins>: [PRIVACT], [OMB A-130], [OMB A-108].
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
@@ -7002,17 +7002,17 @@ https://doi.org/10.6028/NIST.SP.800
 
 # 3.16 RISK ASSESSMENT
 
-### Quick link to Risk Assessment Summary Table
+* Quick link to Risk Assessment Summary Table
 
-### RA-1 POLICY AND PROCEDURES
+* RA-1 POLICY AND PROCEDURES
 
-```
+   
 <ins>Control</ins>:
-```
-```
+   
+   
 a. Develop, document, and disseminate to [ Assignment: organization-defined personnel or
 roles ]:
-```
+   
 1. [ _Selection (one or more): organization-level; mission/business process-level; system-_
     _level_ ] risk assessment policy that:
     (a) Addresses purpose, scope, roles, responsibilities, management commitment,
@@ -7045,24 +7045,24 @@ policy and procedures include assessment or audit findings, security or privacy 
 changes in laws, executive orders, directives, regulations, policies, standards, and guidelines.
 Simply restating controls does not constitute an organizational policy or procedure.
 
-```
+   
 <ins>Related Controls</ins>: PM-9, PS-8, SI-12.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [OMB A-130], [SP 800-12], [SP 800- 30 ], [SP 800-39], [SP 800- 100 ].
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-### RA-2 SECURITY CATEGORIZATION
+* RA-2 SECURITY CATEGORIZATION
 
-```
+   
 <ins>Control</ins>:
 a. Categorize the system and information it processes, stores, and transmits;
 b. Document the security categorization results, including supporting rationale, in the security
@@ -7090,10 +7090,10 @@ development life cycle to ensure that the security categories remain accurate an
 <ins>Related Controls</ins>: CM-8, MP-4, PL-2, PL-10, PL-11, PM-7, RA-3, RA-5, RA-7, RA-8, SA-8, SC-7, SC-
 38 , SI-12.
 <ins>Control Enhancements</ins>:
-```
-### (1) SECURITY CATEGORIZATION | IMPACT-LEVEL PRIORITIZATION
+   
+* (1) SECURITY CATEGORIZATION / IMPACT-LEVEL PRIORITIZATION
 
-```
+   
 Conduct an impact-level prioritization of organizational systems to obtain additional
 granularity on system impact levels.
 <ins>Discussion</ins>: Organizations apply the “high-water mark” concept to each system categorized
@@ -7111,30 +7111,30 @@ critical loss to the federal enterprise, sometimes described as high value asset
 high value assets, organizations may be more focused on complexity, aggregation, and
 information exchanges. Systems with high value assets can be prioritized by partitioning
 high-impact systems into low-high systems, moderate-high systems, and high-high systems.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 Alternatively, organizations can apply the guidance in [CNSSI 1253] for security objective-
 related categorization.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: [FIPS 199], [FIPS 200], [SP 800-30], [SP 800- 37 ], [SP 800-39], [SP 800- 60 -1], [SP 800-
 60- 2 ], [SP 800- 160 -1], [ CNSSI 1253].
-```
-### RA-3 RISK ASSESSMENT
+   
+* RA-3 RISK ASSESSMENT
 
-```
+   
 <ins>Control</ins>:
 a. Conduct a risk assessment, including:
-```
+   
 1. Identifying threats to and vulnerabilities in the system;
 2. Determining the likelihood and magnitude of harm from unauthorized access, use,
     disclosure, disruption, modification, or destruction of the system, the information it
@@ -7142,14 +7142,14 @@ a. Conduct a risk assessment, including:
 3. Determining the likelihood and impact of adverse effects on individuals arising from the
     processing of personally identifiable information;
 
-```
+   
 b. Integrate risk assessment results and risk management decisions from the organization and
 mission or business process perspectives with system-level risk assessments;
 c. Document risk assessment results in [ Selection: security and privacy plans; risk assessment
 report; [ Assignment: organization-defined document ]];
 d. Review risk assessment results [ Assignment: organization-defined frequency ];
-```
-```
+   
+   
 e. Disseminate risk assessment results to [ Assignment: organization-defined personnel or
 roles ]; and
 f. Update the risk assessment [ Assignment: organization-defined frequency ] or when there are
@@ -7173,20 +7173,20 @@ the application of tailoring guidance and in the earliest phases of capability d
 <ins>Related Controls</ins>: CA-3, CA-6, CM-4, CM-13, CP-6, CP-7, IA -8, MA-5, PE-3, PE-8, PE-18, PL-2, PL-
 10 , PL-11, PM-8, PM-9, PM-28, PT-7, RA-2, RA-5, RA-7, SA-8, SA-9, SC-38, SI-12.
 <ins>Control Enhancements</ins>:
-```
-### (1) RISK ASSESSMENT | SUPPLY CHAIN RISK ASSESSMENT
+   
+* (1) RISK ASSESSMENT / SUPPLY CHAIN RISK ASSESSMENT
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 (a) Assess supply chain risks associated with [ Assignment: organization-defined systems,
 system components, and system services ]; and
 (b) Update the supply chain risk assessment [ Assignment: organization-defined
@@ -7203,10 +7203,10 @@ supply chain-related events may be unintentional or malicious and can occur at a
 during the system life cycle. An analysis of supply chain risk can help an organization identify
 systems or components for which additional supply chain risk mitigations are required.
 <ins>Related Controls</ins>: RA-2, RA-9, PM-17, PM-30, SR-2.
-```
-### (2) RISK ASSESSMENT | USE OF ALL-SOURCE INTELLIGENCE
+   
+* (2) RISK ASSESSMENT / USE OF ALL-SOURCE INTELLIGENCE
 
-```
+   
 Use all-source intelligence to assist in the analysis of risk.
 <ins>Discussion</ins>: Organizations employ all-source intelligence to inform engineering, acquisition,
 and risk management decisions. All-source intelligence consists of information derived from
@@ -7218,10 +7218,10 @@ environment. The risk analysis may be performed on suppliers at multiple tiers i
 chain sufficient to manage risks. Organizations may develop agreements to share all-source
 intelligence information or resulting decisions with other organizations, as appropriate.
 <ins>Related Controls</ins>: None.
-```
-### (3) RISK ASSESSMENT | DYNAMIC THREAT AWARENESS
+   
+* (3) RISK ASSESSMENT / DYNAMIC THREAT AWARENESS
 
-```
+   
 Determine the current cyber threat environment on an ongoing basis using [ Assignment:
 organization-defined means ].
 <ins>Discussion</ins>: The threat awareness information that is gathered feeds into the organization’s
@@ -7229,15 +7229,15 @@ information security operations to ensure that procedures are updated in respons
 changing threat environment. For example, at higher threat levels, organizations may
 change the privilege or authentication thresholds required to perform certain operations.
 <ins>Related Controls</ins>: AT-2.
-```
-### (4) RISK ASSESSMENT | PREDICTIVE CYBER ANALYTICS
+   
+* (4) RISK ASSESSMENT / PREDICTIVE CYBER ANALYTICS
 
-```
+   
 Employ the following advanced automation and analytics capabilities to predict and
-```
+   
 ## identify risks to [ Assignment: organization-defined systems or system components ]:
 
-```
+   
 [ Assignment: organization-defined advanced automation and analytics capabilities ].
 <ins>Discussion</ins>: A properly resourced Security Operations Center (SOC) or Computer Incident
 Response Team (CIRT) may be overwhelmed by the volume of information generated by the
@@ -7246,49 +7246,49 @@ analytics to analyze the data. Advanced automation and analytics capabilities ar
 supported by artificial intelligence concepts, including machine learning. Examples include
 Automated Threat Discovery and Response (which includes broad-based collection, context-
 based analysis, and adaptive response capabilities), automated workflow operations, and
-```
+   
 ## machine assisted decision tools. Note, however, that sophisticated adversaries may be able
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 to extract information related to analytic parameters and retrain the machine learning to
 classify malicious activity as benign. Accordingly, machine learning is augmented by human
 monitoring to ensure that sophisticated adversaries are not able to conceal their activities.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: [OMB A-130], [SP 800-30], [SP 800- 39 ], [SP 800- 161 ], [IR 8023], [IR 8062], [IR 8272].
-```
-### RA-4 RISK ASSESSMENT UPDATE
+   
+* RA-4 RISK ASSESSMENT UPDATE
 
-```
+   
 [Withdrawn: Incorporated into RA-3.]
-```
-### RA-5 VULNERABILITY MONITORING AND SCANNING
+   
+* RA-5 VULNERABILITY MONITORING AND SCANNING
 
-```
+   
 <ins>Control</ins>:
 a. Monitor and scan for vulnerabilities in the system and hosted applications [ Assignment:
 organization-defined frequency and/or randomly in accordance with organization-defined
 process ] and when new vulnerabilities potentially affecting the system are identified and
 reported;
-```
-```
+   
+   
 b. Employ vulnerability monitoring tools and techniques that facilitate interoperability among
 tools and automate parts of the vulnerability management process by using standards for:
-```
+   
 1. Enumerating platforms, software flaws, and improper configurations;
 2. Formatting checklists and test procedures; and
 3. Measuring vulnerability impact;
 
-```
+   
 c. Analyze vulnerability scan reports and results from vulnerability monitoring;
 d. Remediate legitimate vulnerabilities [ Assignment: organization-defined response times ] in
 accordance with an organizational assessment of risk;
@@ -7300,17 +7300,17 @@ vulnerabilities to be scanned.
 <ins>Discussion</ins>: Security categorization of information and systems guides the frequency and
 comprehensiveness of vulnerability monitoring (including scans). Organizations determine the
 required vulnerability monitoring for system components, ensuring that the potential sources of
-```
+   
 ## vulnerabilities—such as infrastructure components (e.g., switches, routers, guards, sensors),
 
 ## networked printers, scanners, and copiers—are not overlooked. The capability to readily update
 
-```
+   
 vulnerability monitoring tools as new vulnerabilities are discovered and announced and as new
-```
+   
 ## scanning methods are developed helps to ensure that new vulnerabilities are not missed by
 
-```
+   
 employed vulnerability monitoring tools. The vulnerability monitoring tool update process helps
 to ensure that potential vulnerabilities in the system are identified and addressed as quickly as
 possible. Vulnerability monitoring and analyses for custom software may require additional
@@ -7321,18 +7321,18 @@ analyzers.
 Vulnerability monitoring includes scanning for patch levels; scanning for functions, ports,
 protocols, and services that should not be accessible to users or devices; and scanning for flow
 control mechanisms that are improperly configured or operating incorrectly. Vulnerability
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 monitoring may also include continuous vulnerability monitoring tools that use instrumentation
 to continuously analyze components. Instrumentation-based tools may improve accuracy and
 may be run throughout an organization without scanning. Vulnerability monitoring tools that
@@ -7352,8 +7352,8 @@ authorizing good-faith research and disclosure of security vulnerabilities. Orga
 expect that such research is happening with or without their authorization and can use public
 vulnerability disclosure channels to increase the likelihood that discovered vulnerabilities are
 reported directly to the organization for remediation.
-```
-```
+   
+   
 Organizations may also employ the use of financial incentives (also known as “bug bounties”) to
 further encourage external security researchers to report discovered vulnerabilities. Bug bounty
 programs can be tailored to the organization’s needs. Bounties can be operated indefinitely or
@@ -7364,15 +7364,15 @@ from privileged vantage points.
 <ins>Related Controls</ins>: CA-2, CA-7, CA-8, CM-2, CM-4, CM-6, CM-8, RA-2, RA-3, SA- 11 , SA-15, SC-38,
 SI-2, SI-3, SI-4, SI-7, SR-11.
 <ins>Control Enhancements</ins>:
-```
-### (1) VULNERABILITY MONITORING AND SCANNING | UPDATE TOOL CAPABILITY
+   
+* (1) VULNERABILITY MONITORING AND SCANNING / UPDATE TOOL CAPABILITY
 
-```
+   
 [Withdrawn: Incorporated into RA-5.]
-```
-### (2) VULNERABILITY MONITORING AND SCANNING | UPDATE VULNERABILITIES TO BE SCANNED
+   
+* (2) VULNERABILITY MONITORING AND SCANNING / UPDATE VULNERABILITIES TO BE SCANNED
 
-```
+   
 Update the system vulnerabilities to be scanned [ Selection (one or more): [ Assignment:
 organization-defined frequency ] ; prior to a new scan; when new vulnerabilities are
 identified and reported ].
@@ -7381,41 +7381,41 @@ vulnerabilities are discovered on a regular basis. It is important that newly di
 vulnerabilities are added to the list of vulnerabilities to be scanned to ensure that the
 organization can take steps to mitigate those vulnerabilities in a timely manner.
 <ins>Related Controls</ins>: SI-5.
-```
-### (3) VULNERABILITY MONITORING AND SCANNING | BREADTH AND DEPTH OF COVERAGE
+   
+* (3) VULNERABILITY MONITORING AND SCANNING / BREADTH AND DEPTH OF COVERAGE
 
-```
+   
 Define the breadth and depth of vulnerability scanning coverage.
 <ins>Discussion</ins>: The breadth of vulnerability scanning coverage can be expressed as a
 percentage of components within the system, by the particular types of systems, by the
 criticality of systems, or by the number of vulnerabilities to be checked. Conversely, the
 depth of vulnerability scanning coverage can be expressed as the level of the system design
 that the organization intends to monitor (e.g., component, module, subsystem, element).
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 Organizations can determine the sufficiency of vulnerability scanning coverage with regard
 to its risk tolerance and other factors. Scanning tools and how the tools are configured may
 affect the depth and coverage. Multiple scanning tools may be needed to achieve the
 desired depth and coverage. [SP 800 -53A] provides additional information on the breadth
-```
+   
 ## and depth of coverage.
 
-```
+   
 <ins>Related Controls</ins>: None.
-```
-### (4) VULNERABILITY MONITORING AND SCANNING | DISCOVERABLE INFORMATION
+   
+* (4) VULNERABILITY MONITORING AND SCANNING / DISCOVERABLE INFORMATION
 
-```
+   
 Determine information about the system that is discoverable and take [ Assignment:
 organization-defined corrective actions ].
 <ins>Discussion</ins>: Discoverable information includes information that adversaries could obtain
@@ -7427,10 +7427,10 @@ adversaries. This enhancement excludes intentionally discoverable information th
 part of a decoy capability (e.g., honeypots, honeynets, or deception nets) deployed by the
 organization.
 <ins>Related Controls</ins>: AU-13, SC-26.
-```
-### (5) VULNERABILITY MONITORING AND SCANNING | PRIVILEGED ACCESS
+   
+* (5) VULNERABILITY MONITORING AND SCANNING / PRIVILEGED ACCESS
 
-```
+   
 Implement privileged access authorization to [ Assignment: organization-defined system
 components ] for [ Assignment: organization-defined vulnerability scanning activities ].
 <ins>Discussion</ins>: In certain situations, the nature of the vulnerability scanning may be more
@@ -7439,31 +7439,31 @@ or controlled unclassified information, such as personally identifiable informat
 access authorization to selected system components facilitates more thorough vulnerability
 scanning and protects the sensitive nature of such scanning.
 <ins>Related Controls</ins>: None.
-```
-### (6) VULNERABILITY MONITORING AND SCANNING | AUTOMATED TREND ANALYSES
+   
+* (6) VULNERABILITY MONITORING AND SCANNING / AUTOMATED TREND ANALYSES
 
-```
+   
 Compare the results of multiple vulnerability scans using [ Assignment: organization-
 defined automated mechanisms ].
 <ins>Discussion</ins>: Using automated mechanisms to analyze multiple vulnerability scans over time
 can help determine trends in system vulnerabilities and identify patterns of attack.
 <ins>Related Controls</ins>: None.
-```
-### (7) VULNERABILITY MONITORING AND SCANNING | AUTOMATED DETECTION AND NOTIFICATION OF
+   
+* (7) VULNERABILITY MONITORING AND SCANNING / AUTOMATED DETECTION AND NOTIFICATION OF
 
-### UNAUTHORIZED COMPONENTS
+* UNAUTHORIZED COMPONENTS
 
-```
+   
 [Withdrawn: Incorporated into CM-8.]
-```
-### (8) VULNERABILITY MONITORING AND SCANNING | REVIEW HISTORIC AUDIT LOGS
+   
+* (8) VULNERABILITY MONITORING AND SCANNING / REVIEW HISTORIC AUDIT LOGS
 
-```
+   
 Review historic audit logs to determine if a vulnerability identified in a [ Assignment:
-```
+   
 ## organization-defined system ] has been previously exploited within an [ Assignment:
 
-```
+   
 organization-defined time period ].
 <ins>Discussion</ins>: Reviewing historic audit logs to determine if a recently detected vulnerability in
 a system has been previously exploited by an adversary can provide important information
@@ -7471,25 +7471,25 @@ for forensic analyses. Such analyses can help identify, for example, the extent 
 intrusion, the trade craft employed during the attack, organizational information exfiltrated
 or modified, mission or business capabilities affected, and the duration of the attack.
 <ins>Related Controls</ins>: AU-6, AU-11.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-### (9) VULNERABILITY MONITORING AND SCANNING | PENETRATION TESTING AND ANALYSES
+* (9) VULNERABILITY MONITORING AND SCANNING / PENETRATION TESTING AND ANALYSES
 
-```
+   
 [Withdrawn: Incorporated into CA-8.]
-```
-### (10) VULNERABILITY MONITORING AND SCANNING | CORRELATE SCANNING INFORMATION
+   
+* (10) VULNERABILITY MONITORING AND SCANNING / CORRELATE SCANNING INFORMATION
 
-```
+   
 Correlate the output from vulnerability scanning tools to determine the presence of multi-
 vulnerability and multi-hop attack vectors.
 <ins>Discussion</ins>: An attack vector is a path or means by which an adversary can gain access to a
@@ -7503,10 +7503,10 @@ technologies to newer technologies (e.g., transitioning from IPv4 to IPv6 networ
 During such transitions, some system components may inadvertently be unmanaged and
 create opportunities for adversary exploitation.
 <ins>Related Controls</ins>: None.
-```
-### (11) VULNERABILITY MONITORING AND SCANNING | PUBLIC DISCLOSURE PROGRAM
+   
+* (11) VULNERABILITY MONITORING AND SCANNING / PUBLIC DISCLOSURE PROGRAM
 
-```
+   
 Establish a public reporting channel for receiving reports of vulnerabilities in
 organizational systems and system components.
 <ins>Discussion</ins>: The reporting channel is publicly discoverable and contains clear language
@@ -7517,18 +7517,18 @@ properly remediate the vulnerability.
 <ins>Related Controls</ins>: None.
 <ins>References</ins>: [ISO 29147], [SP 800- 40 ], [SP 800-53A], [SP 800-70], [SP 800- 115 ], [SP 800- 126 ], [IR
 7788 ], [IR 8011-4], [IR 8023].
-```
-### RA-6 TECHNICAL SURVEILLANCE COUNTERMEASURES SURVEY
+   
+* RA-6 TECHNICAL SURVEILLANCE COUNTERMEASURES SURVEY
 
-```
+   
 <ins>Control</ins>: Employ a technical surveillance countermeasures survey at [ Assignment: organization-
 defined locations ] [ Selection (one or more): [ Assignment: organization-defined frequency ]; when
 the following events or indicators occur: [ Assignment: organization-defined events or
 indicators ]].
-```
+   
 ## <ins>Discussion</ins>: A technical surveillance countermeasures survey is a service provided by qualified
 
-```
+   
 personnel to detect the presence of technical surveillance devices and hazards and to identify
 technical security weaknesses that could be used in the conduct of a technical penetration of the
 surveyed facility. Technical surveillance countermeasures surveys also provide evaluations of the
@@ -7539,20 +7539,20 @@ adversaries.
 <ins>Related Controls</ins>: None.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: None.
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-### RA-7 RISK RESPONSE
+* RA-7 RISK RESPONSE
 
-```
+   
 <ins>Control</ins>: Respond to findings from security and privacy assessments, monitoring, and audits in
 accordance with organizational risk tolerance.
 <ins>Discussion</ins>: Organizations have many options for responding to risk including mitigating risk by
@@ -7566,18 +7566,18 @@ However, if the risk response is to mitigate the risk, and the mitigation cannot
 immediately, a plan of action and milestones entry is generated.
 <ins>Related Controls</ins>: CA-5, IR -9, PM-4, PM-28, RA-2, RA-3, SR-2.
 <ins>Control Enhancements</ins>: None.
-```
-```
+   
+   
 <ins>References</ins>: [FIPS 199], [FIPS 200], [SP 800-30], [SP 800- 37 ], [SP 800-39], [SP 800- 160 -1].
-```
-### RA-8 PRIVACY IMPACT ASSESSMENTS
+   
+* RA-8 PRIVACY IMPACT ASSESSMENTS
 
-```
+   
 <ins>Control</ins>: Conduct privacy impact assessments for systems, programs, or other activities before:
 a. Developing or procuring information technology that processes personally identifiable
 information; and
 b. Initiating a new collection of personally identifiable information that:
-```
+   
 1. Will be processed using information technology; and
 2. Includes personally identifiable information permitting the physical or virtual (online)
     contacting of a specific individual, if identical questions have been posed to, or identical
@@ -7605,16 +7605,16 @@ To conduct the privacy impact assessment, organizations can use security and pri
 assessments. Organizations may also use other related processes that may have different names,
 
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 including privacy threshold analyses. A privacy impact assessment can also serve as notice to the
 public regarding the organization’s practices with respect to privacy. Although conducting and
 publishing privacy impact assessments may be required by law, organizations may develop such
@@ -7625,15 +7625,15 @@ relating to the provision.
 <ins>Related Controls</ins>: CM-4, CM-9, CM-13, PT-2, PT-3, PT-5, RA-1, RA-2, RA-3, RA- 7.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [EGOV], [OMB A-130, Appendix II], [ OMB M-03- 22 ].
-```
-### RA-9 CRITICALITY ANALYSIS
+   
+* RA-9 CRITICALITY ANALYSIS
 
-```
+   
 <ins>Control</ins>: Identify critical system components and functions by performing a criticality analysis for
 [ Assignment: organization-defined systems, system components, or system services ] at
 [ Assignment: organization-defined decision points in the system development life cycle ].
-```
-```
+   
+   
 <ins>Discussion</ins>: Not all system components, functions, or services necessarily require significant
 protections. For example, criticality analysis is a key tenet of supply chain risk management and
 informs the prioritization of protection activities. The identification of critical system components
@@ -7663,25 +7663,25 @@ security categorization in RA-2.
 <ins>Related Controls</ins>: CP-2, PL-2, PL-8, PL-11, PM-1, RA-2, SA-8, SA- 15 , SA-20, SR- 5.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [IR 8179].
-```
-### RA-10 THREAT HUNTING
+   
+* RA-10 THREAT HUNTING
 
-```
+   
 <ins>Control</ins>:
-```
+   
 
-```
+   
 _________________________________________________________________________________________________
-```
+   
 This publication is available free of charge from:
 
 https://doi.org/10.6028/NIST.SP.800
 
 - 53r5
 
-```
+   
 a. Establish and maintain a cyber threat hunting capability to:
-```
+   
 1. Search for indicators of compromise in organizational systems; and
 2. Detect, track, and disrupt threats that evade existing controls; and
 b. Employ the threat hunting capability [ _Assignment: organization-defined frequency_ ].
@@ -7697,9 +7697,9 @@ intelligence and may create new threat intelligence, which is shared with peer o
 Information Sharing and Analysis Organizations (ISAO), Information Sharing and Analysis Centers
 (ISAC), and relevant government departments and agencies.
 
-```
+   
 <ins>Related Controls</ins>: CA-2, CA-7, CA-8, RA-3, RA-5, RA-6, SI-4.
 <ins>Control Enhancements</ins>: None.
 <ins>References</ins>: [SP 800-30].
-```
+   
 
