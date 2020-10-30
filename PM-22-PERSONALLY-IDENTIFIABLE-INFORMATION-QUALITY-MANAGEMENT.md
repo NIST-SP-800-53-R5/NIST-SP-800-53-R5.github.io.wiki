@@ -13,5 +13,7 @@ The senior agency official for privacy ensures that practical means and mechanis
 Organizations notify individuals or their designated representatives when their personally identifiable information is corrected or deleted to provide transparency and confirm the completed action. Due to the complexity of data flows and storage, other entities may need to be informed of the correction or deletion. Notice supports the consistent correction and deletion of personally identifiable information across the data ecosystem.
 
 <ins>Related Controls</ins>: PM-23, SI-18.
+
 <ins>Control Enhancements</ins>: None.
+
 <ins>References</ins>: [OMB A-130], [SP 800 -188].
