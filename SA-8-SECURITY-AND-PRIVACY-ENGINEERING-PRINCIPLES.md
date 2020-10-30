@@ -273,5 +273,4 @@ cycle process such that the introduction of unspecified functionality is prevent
 
     <ins>Related Controls</ins>: PE-8, PM-25, SC-42, SI-12.
 
-<ins>References</ins>: [PRIVACT], [OMB A-130], [FIPS 199], [FIPS 200], [SP 800-37], [SP 800-53A], [SP 800-
-60-1], [SP 800-60-2], [SP 800-160-1], [IR 8062].
+<ins>References</ins>: [PRIVACT], [OMB A-130], [FIPS 199], [FIPS 200], [SP 800-37], [SP 800-53A], [SP 800-60-1], [SP 800-60-2], [SP 800-160-1], [IR 8062].
