@@ -27,8 +27,8 @@ Organizations monitor for changes in personally identifiable information process
 * (2) PERSONALLY IDENTIFIABLE INFORMATION PROCESSING PURPOSES / AUTOMATION<br>
 **Track processing purposes of personally identifiable information using [ _Assignment: organization-defined automated mechanisms_ ].**
 
-<ins>Discussion</ins>: Automated mechanisms augment tracking of the processing purposes.
+    <ins>Discussion</ins>: Automated mechanisms augment tracking of the processing purposes.
 
-<ins>Related Controls</ins>: CA-6, CM-12, PM-5, PM-22, SC-16, SC-43, SI-10, SI-15, SI-19.
+    <ins>Related Controls</ins>: CA-6, CM-12, PM-5, PM-22, SC-16, SC-43, SI-10, SI-15, SI-19.
 
 <ins>References</ins>: [PRIVACT], [OMB A-130, Appendix II], [IR 8112].
