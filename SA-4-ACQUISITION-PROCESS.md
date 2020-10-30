@@ -102,8 +102,8 @@ Security and privacy documentation requirements address all stages of the system
     <ins>Related Controls</ins>: PT-6.
    
 * (12) ACQUISITION PROCESS / DATA OWNERSHIP<br>
-    * (a) Include organizational data ownership requirements in the acquisition contract; and
-    * (b) Require all data to be removed from the contractor’s system and returned to the organization within [ _Assignment: organization-defined time frame_ ].
+    * **(a) Include organizational data ownership requirements in the acquisition contract; and**
+    * **(b) Require all data to be removed from the contractor’s system and returned to the organization within [ _Assignment: organization-defined time frame_ ].**
 
     <ins>Discussion</ins>: Contractors who operate a system that contains data owned by an organization initiating the contract have policies and procedures in place to remove the data from their systems and/or return the data in a time frame defined by the contract.
 
