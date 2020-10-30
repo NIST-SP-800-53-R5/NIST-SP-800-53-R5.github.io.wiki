@@ -26,12 +26,3 @@
     <ins>Related Controls</ins>: None.
 
 <ins>References</ins>: [PRIVACT], [OMB A-130], [OMB A-108].   
-
-   
-_________________________________________________________________________________________________
-   
-This publication is available free of charge from:
-
-https://doi.org/10.6028/NIST.SP.800
-
-- 53r5
