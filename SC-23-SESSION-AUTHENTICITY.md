@@ -21,9 +21,9 @@
 * (3) SESSION AUTHENTICITY / UNIQUE SYSTEM-GENERATED SESSION IDENTIFIERS<br>
 **Generate a unique session identifier for each session with [ _Assignment: organization-defined randomness requirements_ ] and recognize only session identifiers that are system-generated.**
 
-<ins>Discussion</ins>: Generating unique session identifiers curtails the ability of adversaries to reuse previously valid session IDs. Employing the concept of randomness in the generation of unique session identifiers protects against brute-force attacks to determine future session identifiers.
+    <ins>Discussion</ins>: Generating unique session identifiers curtails the ability of adversaries to reuse previously valid session IDs. Employing the concept of randomness in the generation of unique session identifiers protects against brute-force attacks to determine future session identifiers.
 
-<ins>Related Controls</ins>: AC-10 , SC-12 , SC-13.
+    <ins>Related Controls</ins>: AC-10 , SC-12 , SC-13.
    
 * (4) SESSION AUTHENTICITY / UNIQUE SESSION IDENTIFIERS WITH RANDOMIZATION<br>
 [Withdrawn: Incorporated into SC-23(3).]
