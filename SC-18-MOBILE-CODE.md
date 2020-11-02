@@ -14,9 +14,9 @@
 * (1) MOBILE CODE / IDENTIFY UNACCEPTABLE CODE AND TAKE CORRECTIVE ACTIONS<br>
 **Identify [ _Assignment: organization-defined unacceptable mobile code_ ] and take [ _Assignment: organization-defined corrective actions_ ].**
 
-<ins>Discussion</ins>: Corrective actions when unacceptable mobile code is detected include blocking, quarantine, or alerting administrators. Blocking includes preventing the transmission of word processing files with embedded macros when such macros have been determined to be unacceptable mobile code.
+    <ins>Discussion</ins>: Corrective actions when unacceptable mobile code is detected include blocking, quarantine, or alerting administrators. Blocking includes preventing the transmission of word processing files with embedded macros when such macros have been determined to be unacceptable mobile code.
 
-<ins>Related Controls</ins>: None.
+    <ins>Related Controls</ins>: None.
    
 * (2) MOBILE CODE / ACQUISITION, DEVELOPMENT, AND USE<br>
 **Verify that the acquisition, development, and use of mobile code to be deployed in the system meets [ _Assignment: organization-defined mobile code requirements_ ].**
