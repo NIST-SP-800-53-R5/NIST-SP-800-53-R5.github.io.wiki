@@ -26,14 +26,14 @@
     <ins>Related Controls</ins>: None.
    
 * (3) MOBILE CODE / PREVENT DOWNLOADING AND EXECUTION<br>
-Prevent the download and execution of [ _Assignment: organization-defined unacceptable mobile code _].
+**Prevent the download and execution of [ _Assignment: organization-defined unacceptable mobile code _].**
     
     <ins>Discussion</ins>: None.
     
     <ins>Related Controls</ins>: None.
    
 * (4) MOBILE CODE / PREVENT AUTOMATIC EXECUTION<br>
-Prevent the automatic execution of mobile code in [ _Assignment: organization-defined software applications_ ] and enforce [ _Assignment: organization-defined actions_ ] prior to executing the code.
+**Prevent the automatic execution of mobile code in [ _Assignment: organization-defined software applications_ ] and enforce [ _Assignment: organization-defined actions_ ] prior to executing the code.**
 
     <ins>Discussion</ins>: Actions enforced before executing mobile code include prompting users prior to opening email attachments or clicking on web links. Preventing the automatic execution of mobile code includes disabling auto-execute features on system components that employ portable storage devices, such as compact discs, digital versatile discs, and universal serial bus devices.
 
