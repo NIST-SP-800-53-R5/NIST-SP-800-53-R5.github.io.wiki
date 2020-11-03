@@ -10,3 +10,26 @@ LAWS, POLICIES, DIRECTIVES, REGULATIONS, STANDARDS, AND GUIDELINES<sup>35</sup>
 
 [EGOV] E-Government Act [includes FISMA] (P.L. 107-347), December 2002.<br>
 [https://www.congress.gov/107/plaws/publ347/PLAW-107publ347.pdf](https://www.congress.gov/107/plaws/publ347/PLAW-107publ347.pdf)
+
+[EVIDACT] Foundations for Evidence-Based Policymaking Act of 2018 (P.L. 115-435), January 2019.<br>
+[https://www.congress.gov/115/plaws/publ435/PLAW-115publ435.pdf](https://www.congress.gov/115/plaws/publ435/PLAW-115publ435.pdf)
+
+[FASC18] Secure Technology Act [includes Federal Acquisition Supply Chain Security Act] (P.L. 115-390), December 2018.<br>
+[https://www.congress.gov/bill/115th-congress/senate-bill/3085](https://www.congress.gov/bill/115th-congress/senate-bill/3085)
+
+[FISMA] Federal Information Security Modernization Act (P.L. 113-283), December 2014.<br>
+[https://www.congress.gov/113/plaws/publ283/PLAW-113publ283.pdf](https://www.congress.gov/113/plaws/publ283/PLAW-113publ283.pdf)
+
+[FOIA96] Freedom of Information Act (FOIA), 5 U.S.C. § 552, As Amended By Public Law No. 104-231, 110 Stat. 3048, Electronic Freedom of Information Act Amendments of 1996.<br> [https://www.govinfo.gov/content/pkg/PLAW-104publ231/pdf/PLAW-104publ231.pdf](https://www.govinfo.gov/content/pkg/PLAW-104publ231/pdf/PLAW-104publ231.pdf)
+
+[PRIVACT] Privacy Act (P.L. 93-579), December 1974.<br>
+[https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg1896.pdf](https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg1896.pdf)
+
+[USA PATRIOT] USA Patriot Act (P.L. 107-56), October 2001.<br>
+[https://www.congress.gov/107/plaws/publ56/PLAW-107publ56.pdf](https://www.congress.gov/107/plaws/publ56/PLAW-107publ56.pdf)
+
+[USC 552] United States Code, 2006 Edition, Supplement 4, Title 5 - Government Organization and Employees, January 2011.<br>
+[https://www.govinfo.gov/content/pkg/USCODE-2010-title5/pdf/USCODE-2010-title5-partI-chap5-subchapII-sec552a.pdf](https://www.govinfo.gov/content/pkg/USCODE-2010-title5/pdf/USCODE-2010-title5-partI-chap5-subchapII-sec552a.pdf)
+
+[USC 2901] United States Code, 2008 Edition, Title 44 - Public Printing and Documents, Chapters 29, 31, and 33, January 2012.<br> 
+[https://www.govinfo.gov/content/pkg/USCODE-2011-title44/pdf/USCODE-2011-title44-chap29-sec2901.pdf](https://www.govinfo.gov/content/pkg/USCODE-2011-title44/pdf/USCODE-2011-title44-chap29-sec2901.pdf)
