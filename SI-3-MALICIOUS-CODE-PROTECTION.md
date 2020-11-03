@@ -30,16 +30,16 @@ In situations where malicious code cannot be detected by detection methods or te
 * (4) MALICIOUS CODE PROTECTION / UPDATES ONLY BY PRIVILEGED USERS<br>
 **Update malicious code protection mechanisms only when directed by a privileged user.**
 
-<ins>Discussion</ins>: Protection mechanisms for malicious code are typically categorized as security- related software and, as such, are only updated by organizational personnel with appropriate access privileges.
+    <ins>Discussion</ins>: Protection mechanisms for malicious code are typically categorized as security- related software and, as such, are only updated by organizational personnel with appropriate access privileges.
 
-<ins>Related Controls</ins>: CM-5.
+    <ins>Related Controls</ins>: CM-5.
    
 * (5) MALICIOUS CODE PROTECTION / PORTABLE STORAGE DEVICES<br>
 [Withdrawn: Incorporated into MP-7 .]
    
 * (6) MALICIOUS CODE PROTECTION / TESTING AND VERIFICATION<br>
-    * (a) Test malicious code protection mechanisms [ _Assignment: organization-defined frequency_ ] by introducing known benign code into the system; and
-    * (b) Verify that the detection of the code and the associated incident reporting occur.
+    * **(a) Test malicious code protection mechanisms [ _Assignment: organization-defined frequency_ ] by introducing known benign code into the system; and**
+    * **(b) Verify that the detection of the code and the associated incident reporting occur.**
 
     <ins>Discussion</ins>: None.
 
@@ -49,8 +49,8 @@ In situations where malicious code cannot be detected by detection methods or te
 [Withdrawn: Incorporated into SI-3 .]
    
 * (8) MALICIOUS CODE PROTECTION / DETECT UNAUTHORIZED COMMANDS<br>
-    * (a) Detect the following unauthorized operating system commands through the kernel application programming interface on [ _Assignment: organization-defined system hardware components_ ]: [ _Assignment: organization-defined unauthorized operating system commands_ ]; and
-    * (b) [ _Selection (one or more): issue a warning; audit the command execution; prevent the execution of the command_ ].
+    * **(a) Detect the following unauthorized operating system commands through the kernel application programming interface on [ _Assignment: organization-defined system hardware components_ ]: [ _Assignment: organization-defined unauthorized operating system commands_ ]; and**
+    * **(b) [ _Selection (one or more): issue a warning; audit the command execution; prevent the execution of the command_ ].**
 
     <ins>Discussion</ins>: Detecting unauthorized commands can be applied to critical interfaces other than kernel-based interfaces, including interfaces with virtual machines and privileged applications. Unauthorized operating system commands include commands for kernel functions from system processes that are not trusted to initiate such commands as well as commands for kernel functions that are suspicious even though commands of that type are reasonable for processes to initiate. Organizations can define the malicious commands to be detected by a combination of command types, command classes, or specific instances of commands. Organizations can also define hardware components by component type, component, component location in the network, or a combination thereof. Organizations may select different actions for different types, classes, or instances of malicious commands.
 
@@ -63,8 +63,8 @@ In situations where malicious code cannot be detected by detection methods or te
     * **(a) Employ the following tools and techniques to analyze the characteristics and behavior of malicious code: [ _Assignment: organization-defined tools and techniques_ ]; and**
     * **(b) Incorporate the results from malicious code analysis into organizational incident response and flaw remediation processes.**
 
-<ins>Discussion</ins>: The use of malicious code analysis tools provides organizations with a more in- depth understanding of adversary tradecraft (i.e., tactics, techniques, and procedures) and the functionality and purpose of specific instances of malicious code. Understanding the characteristics of malicious code facilitates effective organizational responses to current and future threats. Organizations can conduct malicious code analyses by employing reverse engineering techniques or by monitoring the behavior of executing code.
+    <ins>Discussion</ins>: The use of malicious code analysis tools provides organizations with a more in- depth understanding of adversary tradecraft (i.e., tactics, techniques, and procedures) and the functionality and purpose of specific instances of malicious code. Understanding the characteristics of malicious code facilitates effective organizational responses to current and future threats. Organizations can conduct malicious code analyses by employing reverse engineering techniques or by monitoring the behavior of executing code.
 
-<ins>Related Controls</ins>: None.
+    <ins>Related Controls</ins>: None.
 
 <ins>References</ins>: [SP 800-83], [SP 800-125B], [SP 800-177].
