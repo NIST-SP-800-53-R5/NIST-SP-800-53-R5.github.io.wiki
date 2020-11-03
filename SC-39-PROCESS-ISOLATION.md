@@ -16,7 +16,7 @@
     <ins>Related Controls</ins>: None.
    
 * (2) PROCESS ISOLATION / SEPARATE EXECUTION DOMAIN PER THREAD<br>
-Maintain a separate execution domain for each thread in [ _Assignment: organization-defined multi-threaded processing_ ].
+**Maintain a separate execution domain for each thread in [ _Assignment: organization-defined multi-threaded processing_ ].**
 
     <ins>Discussion</ins>: None.
 
