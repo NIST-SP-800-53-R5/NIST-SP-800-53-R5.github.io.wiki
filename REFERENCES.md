@@ -51,10 +51,10 @@ LAWS, POLICIES, DIRECTIVES, REGULATIONS, STANDARDS, AND GUIDELINES<sup>35</sup>
 [https://obamawhitehouse.archives.gov/the-press-office/2011/10/07/executive-order-13587-structural-reforms-improve-security-classified-net](https://obamawhitehouse.archives.gov/the-press-office/2011/10/07/executive-order-13587-structural-reforms-improve-security-classified-net)
 
 [EO 13636] Executive Order 13636, Improving Critical Infrastructure Cybersecurity, February 2013.<br>
-[https://obamawhitehouse.archives.gov/the-press-office/2013/02/12/executive- order-improving-critical-infrastructure-cybersecurity](https://obamawhitehouse.archives.gov/the-press-office/2013/02/12/executive- order-improving-critical-infrastructure-cybersecurity)
+[https://obamawhitehouse.archives.gov/the-press-office/2013/02/12/executive-order-improving-critical-infrastructure-cybersecurity](https://obamawhitehouse.archives.gov/the-press-office/2013/02/12/executive-order-improving-critical-infrastructure-cybersecurity)
 
 [EO 13800] Executive Order 13800, Strengthening the Cybersecurity of Federal Networks and Critical Infrastructure, May 2017.<br>
-[https://www.whitehouse.gov/presidential-actions/presidential-executive-order- strengthening-cybersecurity-federal-networks-critical-infrastructure](https://www.whitehouse.gov/presidential-actions/presidential-executive-order- strengthening-cybersecurity-federal-networks-critical-infrastructure)
+[https://www.whitehouse.gov/presidential-actions/presidential-executive-order-strengthening-cybersecurity-federal-networks-critical-infrastructure](https://www.whitehouse.gov/presidential-actions/presidential-executive-order-strengthening-cybersecurity-federal-networks-critical-infrastructure)
 
 [EO 13873] Executive Order 13873, Executive Order on Securing the Information and Communications Technology and Services Supply Chain, May 2019.<br>
 [https://www.whitehouse.gov/presidential-actions/executive-order-securing-information-communications-technology-services-supply-chain](https://www.whitehouse.gov/presidential-actions/executive-order-securing-information-communications-technology-services-supply-chain)
