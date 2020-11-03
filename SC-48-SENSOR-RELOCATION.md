@@ -9,7 +9,7 @@
 <ins>Control Enhancements</ins>:
    
 * (1) SENSOR RELOCATION / DYNAMIC RELOCATION OF SENSORS OR MONITORING CAPABILITIES<br>
-Dynamically relocate [ _Assignment: organization-defined sensors and monitoring capabilities_ ] to [ _Assignment: organization-defined locations_ ] under the following conditions or circumstances: [ _Assignment: organization-defined conditions or circumstances_ ].
+**Dynamically relocate [ _Assignment: organization-defined sensors and monitoring capabilities_ ] to [ _Assignment: organization-defined locations_ ] under the following conditions or circumstances: [ _Assignment: organization-defined conditions or circumstances_ ].**
 
 <ins>Discussion</ins>: None.
 
