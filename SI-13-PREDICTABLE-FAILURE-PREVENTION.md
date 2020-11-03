@@ -30,7 +30,7 @@
     <ins>Related Controls</ins>: None.
    
 * (4) PREDICTABLE FAILURE PREVENTION / STANDBY COMPONENT INSTALLATION AND NOTIFICATION<br>
-**If system component failures are detected:   **
+**If system component failures are detected:**
     * **(a) Ensure that the standby components are successfully and transparently installed within [ _Assignment: organization-defined time period_ ]; and**
     * **(b) [ _Selection (one or more): Activate [ Assignment: organization-defined alarm ]; Automatically shut down the system; [ Assignment: organization-defined action ]_].**
 
