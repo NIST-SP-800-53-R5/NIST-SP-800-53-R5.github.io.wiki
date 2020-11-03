@@ -35,3 +35,26 @@ LAWS, POLICIES, DIRECTIVES, REGULATIONS, STANDARDS, AND GUIDELINES<sup>35</sup>
 [https://www.govinfo.gov/content/pkg/USCODE-2011-title44/pdf/USCODE-2011-title44-chap29-sec2901.pdf](https://www.govinfo.gov/content/pkg/USCODE-2011-title44/pdf/USCODE-2011-title44-chap29-sec2901.pdf)
 
 <sup>35</sup> `The references cited in this appendix are those external publications that directly support the FISMA and Privacy Projects at NIST. Additional NIST standards, guidelines, and interagency reports are also cited throughout this publication, including in the references section of the applicable controls in Chapter Three. Direct links to the NIST website are provided to obtain access to those publications.`
+
+[USC 3502] “Definitions,” Title 44 U.S. Code, Sec. 3502. 2011 ed.<br>
+[https://www.govinfo.gov/app/details/USCODE-2011-title44/USCODE-2011-title44-chap35-subchapI-sec3502](https://www.govinfo.gov/app/details/USCODE-2011-title44/USCODE-2011-title44-chap35-subchapI-sec3502)
+
+[USC 11101] “Definitions,” Title 40 U.S. Code, Sec. 11101. 2018 ed.<br>
+[https://www.govinfo.gov/app/details/USCODE-2018-title40/USCODE-2018-title40-subtitleIII-chap111-sec11101](https://www.govinfo.gov/app/details/USCODE-2018-title40/USCODE-2018-title40-subtitleIII-chap111-sec11101)
+
+[EO 13526] Executive Order 13526, Classified National Security Information, December 2009.<br>
+[https://www.archives.gov/isoo/policy-documents/cnsi-eo.html](https://www.archives.gov/isoo/policy-documents/cnsi-eo.html)
+
+[EO 13556] Executive Order 13556, Controlled Unclassified Information, November 2010.<br> [https://obamawhitehouse.archives.gov/the-press-office/2010/11/04/executive-order-13556-controlled-unclassified-information](https://obamawhitehouse.archives.gov/the-press-office/2010/11/04/executive-order-13556-controlled-unclassified-information)
+
+[EO 13587] Executive Order 13587, Structural Reforms to Improve the Security of Classified Networks and the Responsible Sharing and Safeguarding of Classified Information, October 2011.<br> 
+[https://obamawhitehouse.archives.gov/the-press-office/2011/10/07/executive-order-13587-structural-reforms-improve-security-classified-net](https://obamawhitehouse.archives.gov/the-press-office/2011/10/07/executive-order-13587-structural-reforms-improve-security-classified-net)
+
+[EO 13636] Executive Order 13636, Improving Critical Infrastructure Cybersecurity, February 2013.<br>
+[https://obamawhitehouse.archives.gov/the-press-office/2013/02/12/executive- order-improving-critical-infrastructure-cybersecurity](https://obamawhitehouse.archives.gov/the-press-office/2013/02/12/executive- order-improving-critical-infrastructure-cybersecurity)
+
+[EO 13800] Executive Order 13800, Strengthening the Cybersecurity of Federal Networks and Critical Infrastructure, May 2017.<br>
+[https://www.whitehouse.gov/presidential-actions/presidential-executive-order- strengthening-cybersecurity-federal-networks-critical-infrastructure](https://www.whitehouse.gov/presidential-actions/presidential-executive-order- strengthening-cybersecurity-federal-networks-critical-infrastructure)
+
+[EO 13873] Executive Order 13873, Executive Order on Securing the Information and Communications Technology and Services Supply Chain, May 2019.<br>
+[https://www.whitehouse.gov/presidential-actions/executive-order-securing-information-communications-technology-services-supply-chain](https://www.whitehouse.gov/presidential-actions/executive-order-securing-information-communications-technology-services-supply-chain)
