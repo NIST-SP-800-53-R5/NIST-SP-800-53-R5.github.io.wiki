@@ -1,0 +1,3 @@
+## SC-33 TRANSMISSION PREPARATION INTEGRITY
+
+[Withdrawn: Incorporated into SC-8 .]
