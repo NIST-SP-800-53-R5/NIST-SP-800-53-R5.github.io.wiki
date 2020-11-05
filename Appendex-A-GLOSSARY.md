@@ -18,7 +18,7 @@ An adversary that possesses sophisticated levels of expertise and significant re
 
 **agency**  
 [OMB A-130]  
-Any executive agency or department, military department, Federal Government corporation, Federal Government- controlled corporation, or other establishment in the Executive Branch of the Federal Government, or any independent regulatory agency. See executive agency.
+Any executive agency or department, military department, Federal Government corporation, Federal Government- controlled corporation, or other establishment in the Executive Branch of the Federal Government, or any independent regulatory agency. See _executive agency_.
 
 **all-source intelligence**  
 [DODTERMS]  
@@ -100,7 +100,7 @@ A senior Federal official or executive with the authority to authorize (i.e., as
 Ensuring timely and reliable access to and use of information.
 
 **baseline**  
-See control baseline.
+See _control baseline_.
 
 **baseline configuration**  
 [SP 800-128, Adapted]  
@@ -108,7 +108,7 @@ A documented set of specifications for a system, or a configuration item within 
 
 **boundary**  
 [CNSSI 4009]  
-Physical or logical perimeter of a system. See also authorization boundary and interface.
+Physical or logical perimeter of a system. See also _authorization boundary_ and _interface_.
 
 **boundary protection**  
 Monitoring and control of communications at the external interface to a system to prevent and detect malicious and other unauthorized communications using boundary protection devices.
@@ -320,11 +320,11 @@ An access control policy that is enforced over all subjects and objects in a sys
 Enabling the processing of personally identifiable information or events without association to individuals or devices beyond the operational requirements of the system.
 
 **domain**  
-An environment or context that includes a set of system resources and a set of system entities that have the right to access the resources as defined by a common security policy, security model, or security architecture. See security domain.
+An environment or context that includes a set of system resources and a set of system entities that have the right to access the resources as defined by a common security policy, security model, or security architecture. See _security domain_.
 
 **enterprise**  
 [CNSSI 4009]  
-An organization with a defined mission/goal and a defined boundary, using systems to execute that mission, and with responsibility for managing its own risks and performance. An enterprise may consist of all or some of the following business aspects: acquisition, program management, human resources, financial management, security, and systems, information and mission management. See organization.
+An organization with a defined mission/goal and a defined boundary, using systems to execute that mission, and with responsibility for managing its own risks and performance. An enterprise may consist of all or some of the following business aspects: acquisition, program management, human resources, financial management, security, and systems, information and mission management. See _organization_.
 
 **enterprise architecture**  
 [OMB A-130]  
@@ -365,11 +365,11 @@ The capability to switch over automatically (typically without human interventio
 An information system used or operated by an executive agency, by a contractor of an executive agency, or by another organization on behalf of an executive agency.
 
 **FIPS-validated cryptography**  
-A cryptographic module validated by the Cryptographic Module Validation Program (CMVP) to meet requirements specified in FIPS Publication 140-3 (as amended). As a prerequisite to CMVP validation, the cryptographic module is required to employ a cryptographic algorithm implementation that has successfully passed validation testing by the Cryptographic Algorithm Validation Program (CAVP). See NSA-approved cryptography.
+A cryptographic module validated by the Cryptographic Module Validation Program (CMVP) to meet requirements specified in FIPS Publication 140-3 (as amended). As a prerequisite to CMVP validation, the cryptographic module is required to employ a cryptographic algorithm implementation that has successfully passed validation testing by the Cryptographic Algorithm Validation Program (CAVP). See _NSA-approved cryptography_.
 
 **firmware**  
 [CNSSI 4009]  
-Computer programs and data stored in hardware - typically in read-only memory (ROM) or programmable read-only memory (PROM) - such that the programs and data cannot be dynamically written or modified during execution of the programs. See hardware and software.
+Computer programs and data stored in hardware - typically in read-only memory (ROM) or programmable read-only memory (PROM) - such that the programs and data cannot be dynamically written or modified during execution of the programs. See _hardware_ and _software_.
 
 **hardware**  
 [CNSSI 4009]  
@@ -538,7 +538,7 @@ A system in which at least one security objective (i.e., confidentiality, integr
 **multi-factor authentication**  
 [SP 800-63-3]  
 An authentication system or an authenticator that requires more than one authentication factor for successful authentication. Multi-factor authentication can be performed using a single authenticator that provides more than one factor or by a combination of authenticators that provide different factors.
-The three authentication factors are something you know, something you have, and something you are. See authenticator.
+The three authentication factors are something you know, something you have, and something you are. See _authenticator_.
 
 **multilevel security**  
 [CNSSI 4009]  
@@ -579,7 +579,7 @@ Protection against an individual who falsely denies having performed a certain a
 Cryptography that consists of an approved algorithm, an implementation that has been approved for the protection of classified information and/or controlled unclassified information in a specific environment, and a supporting key management infrastructure.
 
 **object**  
-Passive system-related entity, including devices, files, records, tables, processes, programs, and domains that contain or receive information. Access to an object (by a subject) implies access to the information it contains. See subject.
+Passive system-related entity, including devices, files, records, tables, processes, programs, and domains that contain or receive information. Access to an object (by a subject) implies access to the information it contains. See _subject_.
 
 **operations security**  
 [CNSSI 4009]  
@@ -590,14 +590,14 @@ Systematic and proven process by which potential adversaries can be denied infor
 An entity of any size, complexity, or positioning within an organizational structure, including federal agencies, private enterprises, academic institutions, state, local, or tribal governments, or as appropriate, any of their operational elements.
 
 **organization-defined control parameter**
-The variable part of a control or control enhancement that is instantiated by an organization during the tailoring process by either assigning an organization-defined value or selecting a value from a predefined list provided as part of the control or control enhancement. See assignment operation and selection operation.
+The variable part of a control or control enhancement that is instantiated by an organization during the tailoring process by either assigning an organization-defined value or selecting a value from a predefined list provided as part of the control or control enhancement. See _assignment operation_ and _selection operation_.
 
 **organizational user**
 An organizational employee or an individual whom the organization deems to have equivalent status of an employee, including a contractor, guest researcher, or individual detailed from another organization. Policies and procedures for granting the equivalent status of employees to individuals may include need-to-know, relationship to the organization, and citizenship.
 
 **overlay**  
 [OMB A-130]  
-A specification of security or privacy controls, control enhancements, supplemental guidance, and other supporting information employed during the tailoring process, that is intended to complement (and further refine) security control baselines. The overlay specification may be more stringent or less stringent than the original security control baseline specification and can be applied to multiple information systems. See tailoring.
+A specification of security or privacy controls, control enhancements, supplemental guidance, and other supporting information employed during the tailoring process, that is intended to complement (and further refine) security control baselines. The overlay specification may be more stringent or less stringent than the original security control baseline specification and can be applied to multiple information systems. See _tailoring_.
 
 **parameter**  
 See _organization-defined control parameter_.
@@ -778,7 +778,7 @@ An abstraction that represents the basic properties or characteristics of an ent
 including records, buffers, and files within the system—and used to enable the implementation of access control and flow control policies; reflect special dissemination, handling or distribution instructions; or support other aspects of the information security policy.
 
 **security categorization**  
-The process of determining the security category for information or a system. Security categorization methodologies are described in CNSS Instruction 1253 for national security systems and in FIPS Publication 199 for other than national security systems. See security category.
+The process of determining the security category for information or a system. Security categorization methodologies are described in CNSS Instruction 1253 for national security systems and in FIPS Publication 199 for other than national security systems. See _security category_.
 
 **security category**  
 [OMB A-130]  
@@ -858,7 +858,7 @@ Official responsible for carrying out the Chief Information Officer responsibili
 Senior official, designated by the head of each agency, who has agency-wide responsibility for privacy, including implementation of privacy protections; compliance with Federal laws, regulations, and policies relating to privacy; management of privacy risks at the agency; and a central policy-making role in the agency’s development and evaluation of legislative, regulatory, and other policy proposals.
 
 **senior information security officer**  
-See senior agency information security officer.
+See _senior agency information security officer_.
 
 **sensitive compartmented information**  
 [CNSSI 4009]  
@@ -868,7 +868,7 @@ Classified information concerning or derived from intelligence sources, methods,
 A set of principles and methodologies for designing and developing software in the form of interoperable services. These services are well-defined business functions that are built as software components (i.e., discrete pieces of code and/or data structures) that can be reused for different purposes.
 
 **shared control**  
-A security or privacy control that is implemented for an information system in part as a common control and in part as a system-specific control. See hybrid control.
+A security or privacy control that is implemented for an information system in part as a common control and in part as a system-specific control. See _hybrid control_.
 
 **software**  
 [CNSSI 4009]  
@@ -888,7 +888,7 @@ The process of allowing a remote user or device to establish a non-remote connec
 Software that is secretly or surreptitiously installed into an information system to gather information on individuals or organizations without their knowledge; a type of malicious code.
 
 **subject**  
-An individual, process, or device that causes information to flow among objects or change to the system state. Also see object.
+An individual, process, or device that causes information to flow among objects or change to the system state. Also see _object_.
 
 **subsystem**  
 A major subdivision or component of an information system consisting of information, information technology, and personnel that performs one or more specific functions.
@@ -955,7 +955,7 @@ processing, storage, or transmission.
 
 **system-related security risk**  
 [SP 800-30]  
-Risk that arises through the loss of confidentiality, integrity, or availability of information or systems and that considers impacts to the organization (including assets, mission, functions, image, or reputation), individuals, other organizations, and the Nation. See risk.
+Risk that arises through the loss of confidentiality, integrity, or availability of information or systems and that considers impacts to the organization (including assets, mission, functions, image, or reputation), individuals, other organizations, and the Nation. See _risk_.
 
 **system-specific control**  
 [OMB A-130]  
@@ -970,7 +970,7 @@ An engineering discipline whose responsibility is creating and executing an inte
 A specialty engineering field strongly related to systems engineering. It applies scientific, engineering, and information assurance principles to deliver trustworthy systems that satisfy stakeholder requirements within their established risk tolerance.
 
 **tailored control baseline**  
-A set of controls that result from the application of tailoring guidance to a control baseline. See tailoring.
+A set of controls that result from the application of tailoring guidance to a control baseline. See _tailoring_.
 
 **tailoring**  
 The process by which security control baselines are modified by: identifying and designating common controls, applying scoping considerations on the applicability and implementation of baseline controls, selecting compensating security controls, assigning specific values to organization-defined security control parameters, supplementing baselines with additional security controls or control enhancements, and providing additional specification information for control implementation.
@@ -993,7 +993,7 @@ A form of risk assessment that models aspects of the attack and defense sides of
 
 **threat source**  
 [FIPS 200]  
-The intent and method targeted at the intentional exploitation of a vulnerability or a situation and method that may accidentally trigger a vulnerability. See threat agent.
+The intent and method targeted at the intentional exploitation of a vulnerability or a situation and method that may accidentally trigger a vulnerability. See _threat agent_.
 
 **transmission**  
 [CNSSI 4009]  
@@ -1011,7 +1011,7 @@ The degree to which an information system (including the information technology 
 
 **user**  
 Individual, or (system) process acting on behalf of an individual, authorized to access a system.
-See organizational user and non-organizational user.
+See _organizational user_ and _non-organizational user_.
 
 **virtual private network**  
 [CNSSI 4009]  
