@@ -8,7 +8,7 @@ NUMBER
     </td>
     <td>
 CONTROL NAME<br>
-<span style="font-size:12px">CONTROL ENHANCEMENT NAME</span>
+<span style="font-size: 15px;">CONTROL ENHANCEMENT NAME</span>
     </td>
     <td>
     </td>
