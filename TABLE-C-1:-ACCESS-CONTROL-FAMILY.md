@@ -6,8 +6,8 @@
 CONTROL NUMBER
     </td>
     <td>
-CONTROL NAME
-###### CONTROL ENHANCEMENT NAME
+CONTROL NAME<br>
+CONTROL ENHANCEMENT NAME
     </td>
     <td>
     </td>
