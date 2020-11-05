@@ -20,7 +20,7 @@ An adversary that possesses sophisticated levels of expertise and significant re
 [OMB A-130]  
 Any executive agency or department, military department, Federal Government corporation, Federal Government- controlled corporation, or other establishment in the Executive Branch of the Federal Government, or any independent regulatory agency. See executive agency.
 
-**all-source intelligence**
+**all-source intelligence**  
 [DODTERMS]  
 Intelligence products and/or organizations and activities that incorporate all sources of information, most frequently including human resources intelligence, imagery intelligence, measurement and signature intelligence, signals intelligence, and open-source data in the production of finished intelligence.
 
@@ -88,7 +88,7 @@ Access privileges granted to a user, program, or process or the act of granting 
 All components of an information system to be authorized for operation by an authorizing official. This excludes separately authorized systems to which the information system is connected.
 
 **authorization to operate**  
-[OMB A-130]
+[OMB A-130]  
 The official management decision given by a senior Federal official or officials to authorize operation of an information system and to explicitly accept the risk to agency operations (including mission, functions, image, or reputation), agency assets, individuals, other organizations, and the Nation based on the implementation of an agreed-upon set of security and privacy controls. Authorization also applies to common controls inherited by agency information systems.
 
 **authorizing official**  
@@ -582,7 +582,7 @@ Cryptography that consists of an approved algorithm, an implementation that has 
 Passive system-related entity, including devices, files, records, tables, processes, programs, and domains that contain or receive information. Access to an object (by a subject) implies access to the information it contains. See subject.
 
 **operations security**  
-[CNSSI 4009]
+[CNSSI 4009]  
 Systematic and proven process by which potential adversaries can be denied information about capabilities and intentions by identifying, controlling, and protecting generally unclassified evidence of the planning and execution of sensitive activities. The process involves five steps: identification of critical information, analysis of threats, analysis of vulnerabilities, assessment of risks, and application of appropriate countermeasures.
 
 **organization**  
@@ -921,7 +921,7 @@ A systematic process for managing cyber supply chain risk exposures, threats, an
 Any organized assembly of resources and procedures united and regulated by interaction or interdependence to accomplish a set of specific functions.
 ##### Note: Systems also include specialized systems such as industrial control systems, telephone switching and private branch exchange (PBX) systems, and environmental control systems.
 
-[ISO 15288]
+[ISO 15288]  
 Combination of interacting elements organized to achieve one or more stated purposes.
 ##### Note 1: There are many types of systems. Examples include: general and special-purpose information systems; command, control, and communication systems; crypto modules; central processing unit and graphics processor boards; industrial control systems; flight control systems; weapons, targeting, and fire control systems; medical devices and treatment systems; financial, banking, and merchandising transaction systems; and social networking systems.
 ##### Note 2: The interacting elements in the definition of system include hardware, software, data, humans, processes, facilities, materials, and naturally occurring physical entities.
@@ -946,14 +946,14 @@ Official responsible for the overall procurement, development, integration, modi
 [SP 800-37]  
 Individual with assigned responsibility for maintaining the appropriate operational security posture for a system or program.
 
-**system security plan**
+**system security plan**  
 See _security plan_.
 
-**system service**
+**system service**  
 A capability provided by a system that facilitates information
 processing, storage, or transmission.
 
-**system-related security risk**
+**system-related security risk**  
 [SP 800-30]  
 Risk that arises through the loss of confidentiality, integrity, or availability of information or systems and that considers impacts to the organization (including assets, mission, functions, image, or reputation), individuals, other organizations, and the Nation. See risk.
 
