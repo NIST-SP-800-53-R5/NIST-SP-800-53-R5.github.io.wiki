@@ -440,3 +440,123 @@ Enhanced Security Requirements for Protecting Controlled Unclassified Informatio
 
 [IR 7817] Ferraiolo H (2012) A Credential Reliability and Revocation Model for Federated Identities. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 7817. <br>
 [https://doi.org/10.6028/NIST.IR.7817](https://doi.org/10.6028/NIST.IR.7817)
+
+[IR 7849] Chandramouli R (2014) A Methodology for Developing Authentication Assurance Level Taxonomy for Smart Card-based Identity Verification. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 7849. <br>
+[https://doi.org/10.6028/NIST.IR.7849](https://doi.org/10.6028/NIST.IR.7849)
+
+[IR 7870] Cooper DA (2012) NIST Test Personal Identity Verification (PIV) Cards. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 7870. <br>
+[https://doi.org/10.6028/NIST.IR.7870](https://doi.org/10.6028/NIST.IR.7870)
+
+[IR 7874] Hu VC, Scarfone KA (2012) Guidelines for Access Control System Evaluation Metrics. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 7874.<br> [https://doi.org/10.6028/NIST.IR.7874](https://doi.org/10.6028/NIST.IR.7874)
+
+[IR 7956] Chandramouli R, Iorga M, Chokhani S (2013) Cryptographic Key Management Issues & Challenges in Cloud Services. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 7956.<br>
+[https://doi.org/10.6028/NIST.IR.7956](https://doi.org/10.6028/NIST.IR.7956)
+
+[IR 7966] Ylonen T, Turner P, Scarfone KA, Souppaya MP (2015) Security of Interactive and Automated Access Management Using Secure Shell (SSH). (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 7966. <br>
+[https://doi.org/10.6028/NIST.IR.7966](https://doi.org/10.6028/NIST.IR.7966)
+
+[IR 8011-1] Dempsey KL, Eavy P, Moore G (2017) Automation Support for Security Control Assessments: Volume 1: Overview. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 8011, Volume 1.<br>
+[https://doi.org/10.6028/NIST.IR.8011-1](https://doi.org/10.6028/NIST.IR.8011-1)
+
+[IR 8011-2] Dempsey KL, Eavy P, Moore G (2017) Automation Support for Security Control Assessments: Volume 2: Hardware Asset Management. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 8011, Volume 2.<br>
+[https://doi.org/10.6028/NIST.IR.8011-2](https://doi.org/10.6028/NIST.IR.8011-2)
+
+[IR 8011-3] Dempsey KL, Eavy P, Goren N, Moore G (2018) Automation Support for Security Control Assessments: Volume 3: Software Asset Management. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 8011, Volume 3. <br>
+[https://doi.org/10.6028/NIST.IR.8011-3](https://doi.org/10.6028/NIST.IR.8011-3)
+
+[IR 8011-4] Dempsey KL, Takamura E, Eavy P, Moore G (2020) Automation Support for Security Control Assessments: Volume 4: Software Vulnerability Management. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 8011, Volume 4.<br>
+[https://doi.org/10.6028/NIST.IR.8011-4](https://doi.org/10.6028/NIST.IR.8011-4)
+ 
+[IR 8023] Dempsey KL, Paulsen C (2015) Risk Management for Replication Devices. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 8023.<br> 
+[https://doi.org/10.6028/NIST.IR.8023](https://doi.org/10.6028/NIST.IR.8023)
+
+[IR 8040] Greene KK, Kelsey JM, Franklin JM (2016) Measuring the Usability and Security of Permuted Passwords on Mobile Platforms. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 8040.<br>
+[https://doi.org/10.6028/NIST.IR.8040](https://doi.org/10.6028/NIST.IR.8040)
+
+[IR 8062] Brooks S, Garcia M, Lefkovitz N, Lightman S, Nadeau E (2017) An Introduction to Privacy Engineering and Risk Management in Federal Systems. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 8062. <br>
+[https://doi.org/10.6028/NIST.IR.8062](https://doi.org/10.6028/NIST.IR.8062)
+
+[IR 8112] Grassi P, Lefkovitz N, Nadeau E, Galluzzo R, Dinh, A (2018) Attribute Metadata: A Proposed Schema for Evaluating Federated Attributes. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 8112. <br>
+[https://doi.org/10.6028/NIST.IR.8112](https://doi.org/10.6028/NIST.IR.8112)
+
+[IR 8179] Paulsen C, Boyens JM, Bartol N, Winkler K (2018) Criticality Analysis Process Model: Prioritizing Systems and Components. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 8179.<br>
+[https://doi.org/10.6028/NIST.IR.8179](https://doi.org/10.6028/NIST.IR.8179)
+
+[IR 8272] Paulsen C, Winkler K, Boyens JM, Ng J, Gimbi J (2020) Impact Analysis Tool for Interdependent Cyber Supply Chain Risks. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 8272.<br>
+[https://doi.org/10.6028/NIST.IR.8272](https://doi.org/10.6028/NIST.IR.8272)
+
+### MISCELLANEOUS PUBLICATIONS AND WEBSITES
+
+[USCERT IR] Department of Homeland Security, US-CERT Federal Incident Notification Guidelines, April 2017.<br> 
+[https://us-cert.cisa.gov/incident-notification-guidelines](https://us-cert.cisa.gov/incident-notification-guidelines)
+
+[DHS TIC] Department of Homeland Security, Trusted Internet Connections (TIC).<br> 
+[https://www.dhs.gov/trusted-internet-connections](https://www.dhs.gov/trusted-internet-connections)
+
+[DSB 2017] Department of Defense, Defense Science Board, Task Force on Cyber Deterrence, February 2017.<br>
+[https://dsb.cto.mil/reports/2010s/DSB-CyberDeterrenceReport_02-28- 17_Final.pdf](https://dsb.cto.mil/reports/2010s/DSB-CyberDeterrenceReport_02-28- 17_Final.pdf)
+
+[DOD STIG] Defense Information Systems Agency, Security Technical Implementation Guides (STIG).<br>
+[https://public.cyber.mil/stigs](https://public.cyber.mil/stigs)
+
+[DODTERMS] Department of Defense, Dictionary of Military and Associated Terms.<br> [http://www.dtic.mil/dtic/tr/fulltext/u2/a485800.pdf](http://www.dtic.mil/dtic/tr/fulltext/u2/a485800.pdf)
+
+[FED PKI]General Services Administration, Federal Public Key Infrastructure.<br> 
+[https://www.idmanagement.gov/topics/fpki](https://www.idmanagement.gov/topics/fpki)
+    
+[FISMA IMP] Federal Information Security Modernization Act (FISMA) Implementation Project.<br>
+[https://nist.gov/RMF](https://nist.gov/RMF)
+
+[IETF 4949] Internet Engineering Task Force (IETF), Request for Comments: 4949, Internet Security Glossary, Version 2, August 2007. <br>
+[https://tools.ietf.org/html/rfc4949](https://tools.ietf.org/html/rfc4949)
+
+[IETF 5905] Internet Engineering Task Force (IETF), Request for Comments: 5905, Network Time Protocol Version 4: Protocol and Algorithms Specification, June 2010.<br>
+[https://tools.ietf.org/pdf/rfc5905.pdf](https://tools.ietf.org/pdf/rfc5905.pdf)
+
+[LAMPSON73] B. W. Lampson, A Note on the Confinement Problem, Communications of the ACM 16, 10, pp. 613-615, October 1973.<br>
+
+[NARA CUI] National Archives and Records Administration, Controlled Unclassified Information (CUI) Registry.<br>
+[https://www.archives.gov/cui](https://www.archives.gov/cui)
+
+[NIAP CCEVS] National Information Assurance Partnership, Common Criteria Evaluation and Validation Scheme.<br>
+[https://www.niap-ccevs.org](https://www.niap-ccevs.org)
+
+[NIST CAVP] National Institute of Standards and Technology (2020) Cryptographic Algorithm Validation Program. Available at<br>
+[https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program](https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program)
+
+[NIST CMVP] National Institute of Standards and Technology (2020) Cryptographic Module Validation Program. Available at <br>
+[https://csrc.nist.gov/projects/cryptographic-module-validation-program](https://csrc.nist.gov/projects/cryptographic-module-validation-program)
+
+[NIST CSF] National Institute of Standards and Technology (2018) Framework for Improving Critical Infrastructure Cybersecurity, Version 1.1. (National Institute of Standards and Technology, Gaithersburg, MD). <br>
+[https://doi.org/10.6028/NIST.CSWP.04162018](https://doi.org/10.6028/NIST.CSWP.04162018)
+
+[NIST PF] National Institute of Standards and Technology (2020) Privacy Framework: A Tool for Improving Privacy through Enterprise Risk Management, Version 1.0. (National Institute of Standards and Technology, Gaithersburg, MD). <br>
+[https://doi.org/10.6028/NIST.CSWP.01162020](https://doi.org/10.6028/NIST.CSWP.01162020)
+
+[NCPR] National Institute of Standards and Technology (2020) National Checklist Program Repository. Available at<br>
+[https://nvd.nist.gov/ncp/repository](https://nvd.nist.gov/ncp/repository)
+
+[NVD 800-53] National Institute of Standards and Technology (2020) National Vulnerability Database: NIST Special Publication 800-53 [database of controls]. Available at<br>
+[https://nvd.nist.gov/800-53](https://nvd.nist.gov/800-53)
+
+[NEUM04] Principled Assuredly Trustworthy Composable Architectures, P. Neumann, CDRL A001 Final Report, SRI International, December 2004. <br>
+[http://www.csl.sri.com/users/neumann/chats4.pdf](http://www.csl.sri.com/users/neumann/chats4.pdf)
+
+[NSA CSFC] National Security Agency, Commercial Solutions for Classified Program (CSfC).<br>
+[https://www.nsa.gov/resources/everyone/csfc](https://www.nsa.gov/resources/everyone/csfc)
+
+[NSA MEDIA] National Security Agency, Media Destruction Guidance. <br>
+[https://www.nsa.gov/resources/everyone/media-destruction](https://www.nsa.gov/resources/everyone/media-destruction)
+
+[ODNI CTF] Office of the Director of National Intelligence (ODNI) Cyber Threat Framework.<br>
+[https://www.dni.gov/index.php/cyber-threat-framework](https://www.dni.gov/index.php/cyber-threat-framework)
+
+[POPEK74] G. Popek, The Principle of Kernel Design, in 1974 NCC, AFIPS Cong. Proc., Vol. 43, pp. 977-978.<br>
+
+[SALTZER75] J. Saltzer and M. Schroeder, The Protection of Information in Computer Systems, in Proceedings of the IEEE 63(9), September 1975, pp. 1278-1308.<br>
+
+[SP 800-53 RES] NIST Special Publication 800-53, Revision 5 Resource Center.<br>
+[https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
+
+[USGCB] National Institute of Standards and Technology (2020) United States Government Configuration Baseline. Available at<br> 
+[https://csrc.nist.gov/projects/united-states-government-configuration-baseline](https://csrc.nist.gov/projects/united-states-government-configuration-baseline)
