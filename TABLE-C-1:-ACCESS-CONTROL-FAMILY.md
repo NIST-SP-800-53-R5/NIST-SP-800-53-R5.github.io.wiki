@@ -3,11 +3,12 @@
 <table>
   <tr>
     <td>
-CONTROL NUMBER
+CONTROL<br>
+NUMBER
     </td>
     <td>
 CONTROL NAME<br>
-CONTROL ENHANCEMENT NAME
+<span style="font-size:12px">CONTROL ENHANCEMENT NAME</span>
     </td>
     <td>
     </td>
