@@ -14,7 +14,7 @@ Advanced Persistent Threat
 **BIOS**  
 Basic Input/Output System
 
-**CA**
+**CA**  
 Certificate Authority/Certificate Authorities
 
 **CAVP**  
@@ -26,7 +26,7 @@ Compact Disc
 **CD-R**  
 Compact Disc-Recordable
 
-**CIPSEA**
+**CIPSEA**  
 Confidential Information Protection and Statistical Efficiency Act 
 
 **CIRT**  
@@ -197,16 +197,16 @@ Portable Document Format
 **PII**  
 Personally Identifiable Information
 
-**PIN**
+**PIN**  
 Personal Identification Number
 
-**PIV**
+**PIV**  
 Personal Identity Verification
 
-**PIV-I**
+**PIV-I**  
 Personal Identity Verification-Interoperable 
 
-**PKI**
+**PKI**  
 Public Key Infrastructure
 
 **RBAC**  
@@ -281,5 +281,5 @@ Virtual Private Network
 **WORM**  
 Write-Once, Read-Many
 
-**XML**
+**XML**  
 Extensible Markup Language
