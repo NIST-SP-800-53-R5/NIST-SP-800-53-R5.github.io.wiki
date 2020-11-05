@@ -46,5 +46,5 @@ See organization-defined control parameters and selection operation.
 [ISO/IEC 15026, Adapted]  
 Grounds for justified confidence that a [security or privacy] claim
 has been or will be achieved.  
-##### Note 1: Assurance is typically obtained relative to a set of specific claims. The scope and focus of such claims may vary (e.g., security claims, safety claims) and the claims themselves may be interrelated.  
-##### Note 2: Assurance is obtained through techniques and methods that generate credible evidence to substantiate claims.  
+###### Note 1: Assurance is typically obtained relative to a set of specific claims. The scope and focus of such claims may vary (e.g., security claims, safety claims) and the claims themselves may be interrelated.  
+###### Note 2: Assurance is obtained through techniques and methods that generate credible evidence to substantiate claims.  
