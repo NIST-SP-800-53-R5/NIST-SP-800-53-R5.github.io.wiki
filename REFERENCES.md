@@ -281,3 +281,162 @@ LAWS, POLICIES, DIRECTIVES, REGULATIONS, STANDARDS, AND GUIDELINES<sup>35</sup>
 [SP 800-73-4] Cooper DA, Ferraiolo H, Mehta KL, Francomacaro S, Chandramouli R, Mohler J (2015) Interfaces for Personal Identity Verification. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-73-4, Includes updates as of February 8, 2016. <br>
 [https://doi.org/10.6028/NIST.SP.800-73-4](https://doi.org/10.6028/NIST.SP.800-73-4)
 
+[SP 800-76-2] Grother PJ, Salamon WJ, Chandramouli R (2013) Biometric Specifications for Personal Identity Verification. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-76-2.<br> [https://doi.org/10.6028/NIST.SP.800-76-2](https://doi.org/10.6028/NIST.SP.800-76-2)
+
+[SP 800-77] Barker EB, Dang QH, Frankel SE, Scarfone KA, Wouters P (2020) Guide to IPsec VPNs. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-77, Rev. 1.<br> 
+[https://doi.org/10.6028/NIST.SP.800-77r1](https://doi.org/10.6028/NIST.SP.800-77r1)
+ 
+[SP 800-78-4] Polk T, Dodson DF, Burr WE, Ferraiolo H, Cooper DA (2015) Cryptographic Algorithms and Key Sizes for Personal Identity Verification. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-78-4.<br>
+[https://doi.org/10.6028/NIST.SP.800-78-4](https://doi.org/10.6028/NIST.SP.800-78-4)
+
+[SP 800-79-2] Ferraiolo H, Chandramouli R, Ghadiali N, Mohler J, Shorter S (2015) Guidelines for the Authorization of Personal Identity Verification Card Issuers (PCI) and Derived PIV Credential Issuers (DPCI). (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-79-2.<br>
+[https://doi.org/10.6028/NIST.SP.800-79-2](https://doi.org/10.6028/NIST.SP.800-79-2)
+
+[SP 800-81-2] Chandramouli R, Rose SW (2013) Secure Domain Name System (DNS) Deployment Guide. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-81-2.<br>
+[https://doi.org/10.6028/NIST.SP.800-81-2](https://doi.org/10.6028/NIST.SP.800-81-2)
+
+[SP 800-82] Stouffer KA, Lightman S, Pillitteri VY, Abrams M, Hahn A (2015) Guide to Industrial Control Systems (ICS) Security. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-82, Rev. 2.<br>
+[https://doi.org/10.6028/NIST.SP.800-82r2](https://doi.org/10.6028/NIST.SP.800-82r2)
+
+[SP 800-83] Souppaya MP, Scarfone KA (2013) Guide to Malware Incident Prevention and Handling for Desktops and Laptops. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-83, Rev. 1.<br>
+[https://doi.org/10.6028/NIST.SP.800-83r1](https://doi.org/10.6028/NIST.SP.800-83r1)
+
+[SP 800-84] Grance T, Nolan T, Burke K, Dudley R, White G, Good T (2006) Guide to Test, Training, and Exercise Programs for IT Plans and Capabilities. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-84.<br>
+[https://doi.org/10.6028/NIST.SP.800-84](https://doi.org/10.6028/NIST.SP.800-84)
+
+[SP 800-86] Kent K, Chevalier S, Grance T, Dang H (2006) Guide to Integrating Forensic Techniques into Incident Response. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-86.<br> [https://doi.org/10.6028/NIST.SP.800-86](https://doi.org/10.6028/NIST.SP.800-86)
+
+[SP 800-88] Kissel RL, Regenscheid AR, Scholl MA, Stine KM (2014) Guidelines for Media Sanitization. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-88, Rev. 1.<br> [https://doi.org/10.6028/NIST.SP.800-88r1](https://doi.org/10.6028/NIST.SP.800-88r1)
+
+[SP 800-92] Kent K, Souppaya MP (2006) Guide to Computer Security Log Management. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-92.<br>
+[https://doi.org/10.6028/NIST.SP.800-92](https://doi.org/10.6028/NIST.SP.800-92)
+
+[SP 800-94] Scarfone KA, Mell PM (2007) Guide to Intrusion Detection and Prevention Systems (IDPS). (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-94.<br>
+[https://doi.org/10.6028/NIST.SP.800-94](https://doi.org/10.6028/NIST.SP.800-94)
+
+[SP 800-95] Singhal A, Winograd T, Scarfone KA (2007) Guide to Secure Web Services. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-95.<br>
+[https://doi.org/10.6028/NIST.SP.800-95](https://doi.org/10.6028/NIST.SP.800-95)
+
+[SP 800-97] Frankel SE, Eydt B, Owens L, Scarfone KA (2007) Establishing Wireless Robust Security Networks: A Guide to IEEE 802.11i. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-97.<br>
+[https://doi.org/10.6028/NIST.SP.800-97](https://doi.org/10.6028/NIST.SP.800-97)
+
+[SP 800-100] Bowen P, Hash J, Wilson M (2006) Information Security Handbook: A Guide for Managers. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-100, Includes updates as of March 7, 2007.<br>
+[https://doi.org/10.6028/NIST.SP.800-100](https://doi.org/10.6028/NIST.SP.800-100)
+
+[SP 800-101] Ayers RP, Brothers S, Jansen W (2014) Guidelines on Mobile Device Forensics. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-101, Rev. 1.<br> 
+[https://doi.org/10.6028/NIST.SP.800-101r1](https://doi.org/10.6028/NIST.SP.800-101r1)
+
+[SP 800-111] Scarfone KA, Souppaya MP, Sexton M (2007) Guide to Storage Encryption Technologies for End User Devices. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-111.<br> [https://doi.org/10.6028/NIST.SP.800-111](https://doi.org/10.6028/NIST.SP.800-111)
+
+[SP 800-113] Frankel SE, Hoffman P, Orebaugh AD, Park R (2008) Guide to SSL VPNs. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-113.<br>
+[https://doi.org/10.6028/NIST.SP.800-113](https://doi.org/10.6028/NIST.SP.800-113)
+
+[SP 800-114] Souppaya MP, Scarfone KA (2016) User's Guide to Telework and Bring Your Own Device (BYOD) Security. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-114, Rev. 1.<br>
+[https://doi.org/10.6028/NIST.SP.800-114r1](https://doi.org/10.6028/NIST.SP.800-114r1)
+
+[SP 800-115] Scarfone KA, Souppaya MP, Cody A, Orebaugh AD (2008) Technical Guide to Information Security Testing and Assessment. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-115.<br>
+[https://doi.org/10.6028/NIST.SP.800-115](https://doi.org/10.6028/NIST.SP.800-115)
+
+[SP 800-116] Ferraiolo H, Mehta KL, Ghadiali N, Mohler J, Johnson V, Brady S (2018) A Recommendation for the Use of PIV Credentials in Physical Access Control Systems (PACS). (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-116, Rev. 1.<br> 
+[https://doi.org/10.6028/NIST.SP.800-116r1](https://doi.org/10.6028/NIST.SP.800-116r1)
+
+[SP 800-121] Padgette J, Bahr J, Holtmann M, Batra M, Chen L, Smithbey R, Scarfone KA (2017) Guide to Bluetooth Security. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-121, Rev. 2.<br>
+[https://doi.org/10.6028/NIST.SP.800-121r2](https://doi.org/10.6028/NIST.SP.800-121r2)
+
+[SP 800-124] Souppaya MP, Scarfone KA (2013) Guidelines for Managing the Security of Mobile Devices in the Enterprise. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-124, Rev. 1.<br>
+[https://doi.org/10.6028/NIST.SP.800-124r1](https://doi.org/10.6028/NIST.SP.800-124r1)
+
+[SP 800-125B] Chandramouli R (2016) Secure Virtual Network Configuration for Virtual Machine (VM) Protection. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-125B. <br>
+[https://doi.org/10.6028/NIST.SP.800-125B](https://doi.org/10.6028/NIST.SP.800-125B)
+
+[SP 800-126] Waltermire DA, Quinn SD, Booth H, III, Scarfone KA, Prisaca D (2018) The Technical Specification for the Security Content Automation Protocol (SCAP): SCAP Version 1.3. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-126, Rev. 3. <br>
+[https://doi.org/10.6028/NIST.SP.800-126r3](https://doi.org/10.6028/NIST.SP.800-126r3)
+
+[SP 800-128] Johnson LA, Dempsey KL, Ross RS, Gupta S, Bailey D (2011) Guide for Security-Focused Configuration Management of Information Systems. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-128, Includes updates as of October 10, 2019. <br>
+[https://doi.org/10.6028/NIST.SP.800-128](https://doi.org/10.6028/NIST.SP.800-128)
+
+[SP 800-130] Barker EB, Smid ME, Branstad DK, Chokhani S (2013) A Framework for Designing Cryptographic Key Management Systems. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-130.<br>
+[https://doi.org/10.6028/NIST.SP.800-130](https://doi.org/10.6028/NIST.SP.800-130)
+
+[SP 800-137] Dempsey KL, Chawla NS, Johnson LA, Johnston R, Jones AC, Orebaugh AD, Scholl MA, Stine KM (2011) Information Security Continuous Monitoring (ISCM) for Federal Information Systems and Organizations. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-137.<br>
+[https://doi.org/10.6028/NIST.SP.800-137](https://doi.org/10.6028/NIST.SP.800-137)
+
+[SP 800-147] Cooper DA, Polk T, Regenscheid AR, Souppaya MP (2011) BIOS Protection Guidelines. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-147. <br>
+[https://doi.org/10.6028/NIST.SP.800-147](https://doi.org/10.6028/NIST.SP.800-147)
+
+[SP 800-150] Johnson CS, Waltermire DA, Badger ML, Skorupka C, Snyder J (2016) Guide to Cyber Threat Information Sharing. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-150.<br> [https://doi.org/10.6028/NIST.SP.800-150](https://doi.org/10.6028/NIST.SP.800-150)
+
+[SP 800-152] Barker EB, Branstad DK, Smid ME (2015) A Profile for U.S. Federal Cryptographic Key Management Systems (CKMS). (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-152.<br>
+[https://doi.org/10.6028/NIST.SP.800-152](https://doi.org/10.6028/NIST.SP.800-152)
+
+[SP 800-154] Souppaya MP, Scarfone KA (2016) Guide to Data-Centric System Threat Modeling. (National Institute of Standards and Technology, Gaithersburg, MD), Draft NIST Special Publication (SP) 800-154.<br> 
+[https://csrc.nist.gov/publications/detail/sp/800-154/draft](https://csrc.nist.gov/publications/detail/sp/800-154/draft)
+
+[SP 800-156] Ferraiolo H, Chandramouli R, Mehta KL, Mohler J, Skordinski S, Brady S (2016) Representation of PIV Chain-of-Trust for Import and Export. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-156.
+[https://doi.org/10.6028/NIST.SP.800-156](https://doi.org/10.6028/NIST.SP.800-156)
+
+[SP 800-160-1] Ross RS, Oren JC, McEvilley M (2016) Systems Security Engineering: Considerations for a Multidisciplinary Approach in the Engineering of Trustworthy Secure Systems. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-160, Vol. 1, Includes updates as of March 21, 2018.<br> 
+[https://doi.org/10.6028/NIST.SP.800-160v1](https://doi.org/10.6028/NIST.SP.800-160v1)
+
+[SP 800-160-2] Ross RS, Pillitteri VY, Graubart R, Bodeau D, McQuaid R (2019) Developing Cyber Resilient Systems: A Systems Security Engineering Approach. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-160, Vol. 2.<br> 
+[https://doi.org/10.6028/NIST.SP.800-160v2](https://doi.org/10.6028/NIST.SP.800-160v2)
+
+[SP 800-161] Boyens JM, Paulsen C, Moorthy R, Bartol N (2015) Supply Chain Risk Management Practices for Federal Information Systems and Organizations. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-161.<br>
+[https://doi.org/10.6028/NIST.SP.800-161](https://doi.org/10.6028/NIST.SP.800-161)
+
+[SP 800-161-1] Boyens JM (2020) Pre-Draft Call for Comments: Supply Chain Risk Management Practices for Federal Information Systems and Organizations. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-161, Rev. 1. <br>
+[https://csrc.nist.gov/publications/detail/sp/800-161/rev-1/draft](https://csrc.nist.gov/publications/detail/sp/800-161/rev-1/draft)
+
+[SP 800-162] Hu VC, Ferraiolo DF, Kuhn R, Schnitzer A, Sandlin K, Miller R, Scarfone KA (2014) Guide to Attribute Based Access Control (ABAC) Definition and Considerations. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-162, Includes updates as of August 2, 2019.<br>
+[https://doi.org/10.6028/NIST.SP.800-162](https://doi.org/10.6028/NIST.SP.800-162)
+
+[SP 800-166] Cooper DA, Ferraiolo H, Chandramouli R, Ghadiali N, Mohler J, Brady S (2016) Derived PIV Application and Data Model Test Guidelines. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-166.<br>
+[https://doi.org/10.6028/NIST.SP.800-166](https://doi.org/10.6028/NIST.SP.800-166)
+
+[SP 800-167] Sedgewick A, Souppaya MP, Scarfone KA (2015) Guide to Application Whitelisting. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-167. <br>
+[https://doi.org/10.6028/NIST.SP.800-167](https://doi.org/10.6028/NIST.SP.800-167)
+
+[SP 800-171] Ross RS, Pillitteri VY, Dempsey KL, Riddle M, Guissanie G (2020) Protecting Controlled Unclassified Information in Nonfederal Systems and Organizations. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-171, Rev. 2. <br>
+[https://doi.org/10.6028/NIST.SP.800-171r2](https://doi.org/10.6028/NIST.SP.800-171r2)
+
+[SP 800-172] Ross RS, Pillitteri VY, Graubart RD, Guissanie G, Wagner R, Bodeau D (2020)
+Enhanced Security Requirements for Protecting Controlled Unclassified Information: A Supplement to NIST Special Publication 800-171 (Final Public Draft). (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-172.<br>
+[https://doi.org/10.6028/NIST.SP.800-172-draft](https://doi.org/10.6028/NIST.SP.800-172-draft)
+
+[SP 800-177] Rose SW, Nightingale S, Garfinkel SL, Chandramouli R (2019) Trustworthy Email. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-177, Rev. 1.<br>
+[https://doi.org/10.6028/NIST.SP.800-177r1](https://doi.org/10.6028/NIST.SP.800-177r1)
+
+[SP 800-178] Ferraiolo DF, Hu VC, Kuhn R, Chandramouli R (2016) A Comparison of Attribute Based Access Control (ABAC) Standards for Data Service Applications: Extensible Access Control Markup Language (XACML) and Next Generation Access Control (NGAC). (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-178.<br> [https://doi.org/10.6028/NIST.SP.800-178](https://doi.org/10.6028/NIST.SP.800-178)
+
+[SP 800-181] Newhouse WD, Witte GA, Scribner B, Keith S (2017) National Initiative for Cybersecurity Education (NICE) Cybersecurity Workforce Framework. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-181.<br>
+[https://doi.org/10.6028/NIST.SP.800-181](https://doi.org/10.6028/NIST.SP.800-181)
+
+[SP 800-184] Bartock M, Scarfone KA, Smith MC, Witte GA, Cichonski JA, Souppaya MP (2016) Guide for Cybersecurity Event Recovery. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-184.<br>
+[https://doi.org/10.6028/NIST.SP.800-184](https://doi.org/10.6028/NIST.SP.800-184)
+
+[SP 800-188] Garfinkel S (2016) De-Identifying Government Datasets. (National Institute of Standards and Technology, Gaithersburg, MD), Second Draft NIST Special Publication (SP) 800-188. <br>
+[https://csrc.nist.gov/publications/detail/sp/800-188/draft](https://csrc.nist.gov/publications/detail/sp/800-188/draft)
+
+[SP 800-189] Sriram K, Montgomery D (2019) Resilient Interdomain Traffic Exchange: BGP Security and DDoS Mitigation. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-189. <br>
+[https://doi.org/10.6028/NIST.SP.800-189](https://doi.org/10.6028/NIST.SP.800-189)
+
+[SP 800-192] Yaga DJ, Kuhn R, Hu VC (2017) Verification and Test Methods for Access Control Policies/Models. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP) 800-192. <br>
+[https://doi.org/10.6028/NIST.SP.800-192](https://doi.org/10.6028/NIST.SP.800-192)
+
+[IR 7539] Cooper DA, MacGregor WI (2008) Symmetric Key Injection onto Smart Cards. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 7539.<br> 
+[https://doi.org/10.6028/NIST.IR.7539](https://doi.org/10.6028/NIST.IR.7539)
+
+[IR 7559] Singhal A, Gunestas M, Wijesekera D (2010) Forensics Web Services (FWS). (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 7559. <br>
+[https://doi.org/10.6028/NIST.IR.7559](https://doi.org/10.6028/NIST.IR.7559)
+
+[IR 7622] Boyens JM, Paulsen C, Bartol N, Shankles S, Moorthy R (2012) Notional Supply Chain Risk Management Practices for Federal Information Systems. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 7622. <br>
+[https://doi.org/10.6028/NIST.IR.7622](https://doi.org/10.6028/NIST.IR.7622)
+
+[IR 7676] Cooper DA (2010) Maintaining and Using Key History on Personal Identity Verification (PIV) Cards. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 7676. <br>
+[https://doi.org/10.6028/NIST.IR.7676](https://doi.org/10.6028/NIST.IR.7676)
+
+[IR 7788] Singhal A, Ou X (2011) Security Risk Analysis of Enterprise Networks Using Probabilistic Attack Graphs. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 7788.<br>
+[https://doi.org/10.6028/NIST.IR.7788](https://doi.org/10.6028/NIST.IR.7788)
+
+[IR 7817] Ferraiolo H (2012) A Credential Reliability and Revocation Model for Federated Identities. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal Report (IR) 7817. <br>
+[https://doi.org/10.6028/NIST.IR.7817](https://doi.org/10.6028/NIST.IR.7817)
