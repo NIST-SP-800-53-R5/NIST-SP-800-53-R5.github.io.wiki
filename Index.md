@@ -12,7 +12,6 @@ This publication is available free of charge from:
 
 **December 2018**
 
-```
 This publication contains comprehensive updates to the
 Risk Management Framework. The updates include an
 alignment with the constructs in the NIST Cybersecurity
@@ -32,4 +31,4 @@ cost-effectiveness of the RMF by establishing a closer
 connection to the organization’s missions and business
 functions and improving the communications among
 senior leaders, managers, and operational personnel.
-```
+
