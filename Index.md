@@ -12,7 +12,7 @@ This publication is available free of charge from:
 
 **December 2018**
 
-<div style="background-color:grey" markdown="1">
+<div style="background-color: lightblue;" markdown="1">
 This publication contains comprehensive updates to the
 Risk Management Framework. The updates include an
 alignment with the constructs in the NIST Cybersecurity
