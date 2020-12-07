@@ -43,7 +43,7 @@ _Walter Copan, NIST Director and Under Secretary of Commerce for Standards and T
 
 ***
 
-### Authority
+## Authority
 
 This publication has been developed by NIST to further its statutory responsibilities under the
 Federal Information Security Modernization Act (FISMA), 44 U.S.C. § 3551 et seq. , Public Law (P.L.) 113-283. NIST is responsible for developing information security standards and guidelines,
@@ -93,3 +93,4 @@ Attn: Computer Security Division, Information Technology Laboratory
 Email: sec-cert@nist.gov
 
 All comments are subject to release under the Freedom of Information Act (FOIA) [FOIA96].
+
