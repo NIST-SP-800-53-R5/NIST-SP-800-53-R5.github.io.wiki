@@ -158,3 +158,90 @@ _Chief Information Officer_
 Essye B. Miller  
 _Principal Deputy CIO and DoD Senior Information Security Officer_
 
+Thomas P. Michelli
+_Acting Deputy Chief Information Officer for Cybersecurity_
+
+Vicki Michetti
+_Director, Cybersecurity Policy, Strategy, International, and Defense Industrial Base Directorate_
+
+### Office of the Director of National Intelligence
+John Sherman
+_Chief Information Officer_
+
+Vacant
+_Deputy Chief Information Officer_
+
+Susan Dorr
+_Director, Cybersecurity Division and Chief Information Security Officer_
+
+Wallace Coggins
+_Director, Security Coordination Center_
+
+### National Institute of Standards and Technology
+Charles H. Romine
+_Director, Information Technology Laboratory_
+
+Donna Dodson
+_Cybersecurity Advisor, Information Technology Laboratory_
+
+Matt Scholl
+_Chief, Computer Security Division_
+
+Kevin Stine
+_Chief, Applied Cybersecurity Division_
+
+Ron Ross
+_FISMA Implementation Project Leader_
+
+### Committee on National Security Systems
+Thomas Michelli
+_Chair—Defense Community_
+
+Susan Dorr—Intelligence Community
+_Co-Chair_
+
+Vicki Michetti
+_Tri-Chair—Defense Community_
+
+Chris Johnson
+_Tri-Chair—Intelligence Community_
+
+Paul Cunningham
+_Tri-Chair—Civil Agencies_
+
+### Joint Task Force Working Group
+Ron Ross
+_NIST, JTF Leader_
+
+Taylor Roberts
+_OMB_
+
+Jordan Burris
+_OMB_
+
+Jeff Marron
+_NIST_
+
+Dorian Pappas
+_CNSS_
+
+Daniel Faigin
+_The Aerospace Corporation_
+
+Kevin Dulany
+_DoD_
+
+Ellen Nadeau
+_NIST_
+
+Charles Cutshall
+_OMB_
+
+Kaitlin Boeckl
+_NIST_
+
+Dominic Cussatt
+_Veterans Affairs_
+
+Christina Sames
+_The MITRE Corporation_
