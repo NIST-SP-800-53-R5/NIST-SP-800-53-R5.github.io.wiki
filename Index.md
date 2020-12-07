@@ -158,90 +158,126 @@ _Chief Information Officer_
 Essye B. Miller  
 _Principal Deputy CIO and DoD Senior Information Security Officer_
 
-Thomas P. Michelli
+Thomas P. Michelli  
 _Acting Deputy Chief Information Officer for Cybersecurity_
 
-Vicki Michetti
+Vicki Michetti  
 _Director, Cybersecurity Policy, Strategy, International, and Defense Industrial Base Directorate_
 
 ### Office of the Director of National Intelligence
-John Sherman
+John Sherman  
 _Chief Information Officer_
 
-Vacant
+Vacant  
 _Deputy Chief Information Officer_
 
-Susan Dorr
+Susan Dorr  
 _Director, Cybersecurity Division and Chief Information Security Officer_
 
-Wallace Coggins
+Wallace Coggins  
 _Director, Security Coordination Center_
 
 ### National Institute of Standards and Technology
-Charles H. Romine
+Charles H. Romine  
 _Director, Information Technology Laboratory_
 
-Donna Dodson
+Donna Dodson  
 _Cybersecurity Advisor, Information Technology Laboratory_
 
-Matt Scholl
+Matt Scholl  
 _Chief, Computer Security Division_
 
-Kevin Stine
+Kevin Stine  
 _Chief, Applied Cybersecurity Division_
 
-Ron Ross
+Ron Ross  
 _FISMA Implementation Project Leader_
 
 ### Committee on National Security Systems
-Thomas Michelli
+Thomas Michelli  
 _Chair—Defense Community_
 
-Susan Dorr—Intelligence Community
+Susan Dorr—Intelligence Community  
 _Co-Chair_
 
-Vicki Michetti
+Vicki Michetti  
 _Tri-Chair—Defense Community_
 
-Chris Johnson
+Chris Johnson  
 _Tri-Chair—Intelligence Community_
 
-Paul Cunningham
+Paul Cunningham  
 _Tri-Chair—Civil Agencies_
 
 ### Joint Task Force Working Group
-Ron Ross
+Ron Ross  
 _NIST, JTF Leader_
 
-Taylor Roberts
+Taylor Roberts  
 _OMB_
 
-Jordan Burris
+Jordan Burris  
 _OMB_
 
-Jeff Marron
+Jeff Marron  
 _NIST_
 
-Dorian Pappas
+Dorian Pappas  
 _CNSS_
 
-Daniel Faigin
+Daniel Faigin  
 _The Aerospace Corporation_
 
-Kevin Dulany
+Kevin Dulany  
 _DoD_
 
-Ellen Nadeau
+Ellen Nadeau  
 _NIST_
 
-Charles Cutshall
+Charles Cutshall  
 _OMB_
 
-Kaitlin Boeckl
+Kaitlin Boeckl  
 _NIST_
 
-Dominic Cussatt
+Dominic Cussatt  
 _Veterans Affairs_
 
-Christina Sames
+Christina Sames  
 _The MITRE Corporation_
+
+Peter Duspiva  
+_Intelligence Community_
+
+Victoria Pillitteri  
+_NIST_
+
+Kevin Herms  
+_OMB_
+
+Kirsten Moncada  
+_OMB_
+
+Esten Porter  
+_The MITRE Corporation_
+
+Julie Snyder  
+_The MITRE Corporation_
+
+Kelley Dempsey  
+_NIST_
+
+Naomi Lefkovitz  
+_NIST_
+
+Carol Bales  
+_OMB_
+
+Jon Boyens  
+_NIST_
+
+Celia Paulsen  
+_NIST_
+
+Martin Stanley  
+_Homeland Security_
