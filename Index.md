@@ -71,7 +71,7 @@ This publication is available free of charge from:
 Certain commercial entities, equipment, or materials may be identified in this document to describe
 an experimental procedure or concept adequately. Such identification is not intended to imply
 recommendation or endorsement by NIST, nor is it intended to imply that the entities, materials, or
-equipment are necessarily the best available for the purpose.  
+equipment are necessarily the best available for the purpose.<br><br>
 
 There may be references in this publication to other publications currently under development by
 NIST in accordance with its assigned statutory responsibilities. The information in this publication,
