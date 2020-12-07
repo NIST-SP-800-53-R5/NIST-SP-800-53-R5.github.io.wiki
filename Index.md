@@ -8,11 +8,11 @@
 **JOINT TASK FORCE**
 
 This publication is available free of charge from:
-[https://doi.org/10.6028/NIST.SP.800-37r](https://doi.org/10.6028/NIST.SP.800-37r)
+[https://doi.org/10.6028/NIST.SP.800-37r2](https://doi.org/10.6028/NIST.SP.800-37r2)
 
 **December 2018**
 
-<div style="width=70%" markdown="1">
+<div style="background-color:grey" markdown="1">
 This publication contains comprehensive updates to the
 Risk Management Framework. The updates include an
 alignment with the constructs in the NIST Cybersecurity
