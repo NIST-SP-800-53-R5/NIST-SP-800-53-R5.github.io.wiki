@@ -12,7 +12,7 @@ This publication is available free of charge from:
 
 **December 2018**
 
-<div style="background-color: lightblue;" markdown="1">
+<div style="background-color:lightblue; padding:20px" markdown="1">
 This publication contains comprehensive updates to the
 Risk Management Framework. The updates include an
 alignment with the constructs in the NIST Cybersecurity
@@ -34,3 +34,13 @@ functions and improving the communications among
 senior leaders, managers, and operational personnel.
 </div>
 
+U.S. Department of Commerce
+Wilbur L. Ross, Jr., Secretary
+
+National Institute of Standards and Technology
+
+_Walter Copan, NIST Director and Under Secretary of Commerce for Standards and Technology_
+
+***
+
+### Authority
